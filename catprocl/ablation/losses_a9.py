@@ -21,7 +21,7 @@ Ghi chú về support_mask():
 import torch
 import torch.nn.functional as F
 
-from catprocl.prototype_bank_v2 import AdaptivePrototypeBank
+from catprocl.ablation.prototype_bank_v2 import AdaptivePrototypeBank
 from catprocl.losses import rec_loss   # dùng lại rec_loss gốc
 
 

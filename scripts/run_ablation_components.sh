@@ -56,12 +56,14 @@ for DS in "${DATASETS[@]}"; do
       echo "── [$COUNT/$TOTAL] ds=$DS  variant=$VARIANT  seed=$SEED ──"
       echo "   config: $CFG"
 
+      # S6 fix: train.py takes --seed/--output_dir/--checkpoint_dir (argparse); the old
+      # positional key=value form stopped at run 1/45 with "unrecognized arguments".
+      # Matches the server driver that produced Table VIII (no --maxlen = Full).
       python catprocl/train.py \
         --config "$CFG" \
-        seed=$SEED \
-        output_dir="~/results_ablation/${DS}/${VARIANT}" \
-        checkpoint_dir="~/checkpoints_ablation/${DS}/${VARIANT}" \
-        log_dir="~/logs_ablation/${DS}/${VARIANT}"
+        --seed "$SEED" \
+        --output_dir "$HOME/results_ablation/${DS}/${VARIANT}" \
+        --checkpoint_dir "$HOME/checkpoints_ablation/${DS}/${VARIANT}"
 
       echo "   ✓ Done: $DS/$VARIANT/seed$SEED"
     done

@@ -63,6 +63,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from catprocl.data_loader import get_dataloaders
 from evaluation.evaluator import evaluate, format_results
+from evaluation import ckpt_rule as CR   # corrected checkpoint rule (only used with --ckpt_rule corrected)
+from catprocl import run_meta
 
 
 # ── Helpers ───────────────────────────────────────────────────────────────────
@@ -261,10 +263,26 @@ def train(args):
     torch.manual_seed(args.seed)
     if device.type == "cuda":
         torch.cuda.manual_seed_all(args.seed)
+    if args.deterministic:
+        # extra seeding only under --deterministic (legacy path unchanged)
+        import random
+        import numpy as np
+        random.seed(args.seed)
+        np.random.seed(args.seed)
+    branch = run_meta.branch_of(args.cat_offset)
+    corrected_rule = args.ckpt_rule == "corrected"
+    if corrected_rule and branch != "corrected":
+        raise SystemExit("--ckpt_rule corrected applies to corrected-branch runs only "
+                         "(protocol.md §1.1.1/§1.5): add --cat_offset.")
+    if run_meta.is_vcp_dir(args.data_dir) and not args.skip_test:
+        raise SystemExit(f"{args.data_dir} is a VCP directory: --skip_test is required.")
+    print(f"Branch: {branch} | cat_offset={args.cat_offset} | skip_test={args.skip_test} "
+          f"| deterministic={args.deterministic} | ckpt_rule={args.ckpt_rule}")
 
     # Data (returns train_loader, val_loader, test_loader, data_dict)
     train_loader, val_loader, test_loader, data_dict = get_dataloaders(
         args.data_dir, batch_size=args.batch_size, num_workers=-1, maxlen=args.maxlen,
+        cat_offset=args.cat_offset,
     )
     n_items    = data_dict["n_items"]
     n_cats     = data_dict["n_cats"]
@@ -299,6 +317,15 @@ def train(args):
     best_epoch    = 0
     patience_cnt  = 0
     best_state    = None
+    best_val      = None
+    selector      = None
+    epoch_logs    = []
+    if corrected_rule:
+        # protocol §1.1.1: strict improvement, patience; first evaluated epoch always the best
+        selector      = CR.Selector(args.patience)
+        best_val_hr20 = -float("inf")
+        rule_id       = CR.corrected_rule_id(args.patience)
+        print(f"[ckpt_rule] {rule_id}")
 
     for epoch in range(1, args.epochs + 1):
         model.train()
@@ -341,17 +368,28 @@ def train(args):
 
         # ── Validation ────────────────────────────────────────────────────
         model.eval()
-        with torch.no_grad():
-            item_W_full = build_item_matrix(model, item2cat_t, cold_items, n_items, device)
+        t_eval = time.time()
+        if corrected_rule:
+            # Selection pass: warm targets only, every cold candidate removed, so the warm
+            # columns of build_item_matrix (= item_emb) are the whole candidate set.
+            def score_fn_sel(b):
+                return model.encode(b) @ model.item_emb.weight.T
 
-            def score_fn(b):
-                h = model.encode(b)
-                return h @ item_W_full.T
+            val_metrics = CR.selection_metrics(score_fn_sel, val_loader, n_items, cold_items,
+                                               device=device, ks=[10, 20])
+        else:
+            with torch.no_grad():
+                item_W_full = build_item_matrix(model, item2cat_t, cold_items, n_items, device)
 
-            val_metrics = evaluate(
-                score_fn, val_loader, item_W_full, cold_items,
-                ks=[10, 20], device=device,
-            )
+                def score_fn(b):
+                    h = model.encode(b)
+                    return h @ item_W_full.T
+
+                val_metrics = evaluate(
+                    score_fn, val_loader, item_W_full, cold_items,
+                    ks=[10, 20], device=device,
+                )
+        eval_t = time.time() - t_eval
 
         val_hr20 = val_metrics.get("HR@20", 0.0)
         print(
@@ -362,14 +400,23 @@ def train(args):
             f"ColdHR@20={val_metrics.get('Cold_HR@20',0):.4f} | "
             f"{epoch_t:.1f}s"
         )
+        if corrected_rule:
+            epoch_logs.append({"epoch": epoch, "rec_loss": total_rec / n_batches,
+                               "mask_loss": total_mask / n_batches, "epoch_time_s": epoch_t,
+                               "eval_time_s": eval_t,
+                               **{f"valsel_{k}": v for k, v in val_metrics.items()}})
 
-        if val_hr20 > best_val_hr20:
+        improved = selector.step(val_hr20, epoch)[0] if corrected_rule else (val_hr20 > best_val_hr20)
+        if improved:
             best_val_hr20 = val_hr20
             best_epoch    = epoch
             patience_cnt  = 0
             best_state    = {k: v.cpu().clone() for k, v in model.state_dict().items()}
+            best_val      = dict(val_metrics)
         else:
             patience_cnt += 1
+            if corrected_rule:
+                assert selector.no_improve == patience_cnt
             if patience_cnt >= args.patience:
                 print(f"  Early stop at epoch {epoch} (patience={args.patience})")
                 break
@@ -378,22 +425,77 @@ def train(args):
     print(f"\nBest epoch={best_epoch} | val HR@20={best_val_hr20:.4f}")
     if best_state is not None:
         model.load_state_dict({k: v.to(device) for k, v in best_state.items()})
+    # [patch 1.1] checkpoint dump (port of revision/g0/scripts/patch_e1b_ckpt_m2trec.diff).
+    # Default off → legacy behaviour unchanged. --ckpt_out = exact path (E1-B);
+    # --checkpoint_dir = <dir>/<run_stem>_best.pt (protocol.md §1.9). Never overwrites.
+    partition_seed = run_meta.infer_partition_seed(args.data_dir, args.partition_seed)
+    stem = run_meta.run_stem(args.dataset, "M2TRec", branch, args.lambda_mask, args.mask_prob, 0.0,
+                             partition_seed, args.seed)   # corrected: mp{mask_prob}_lm{λ_mask} slots
+    ckpt_paths = []
+    if args.ckpt_out:
+        ckpt_paths.append(args.ckpt_out)
+    if args.checkpoint_dir:
+        ckpt_paths.append(os.path.join(os.path.expanduser(args.checkpoint_dir), f"{stem}_best.pt"))
+    saved_ckpt = None
+    if best_state is not None:
+        for cp in ckpt_paths:
+            cp = run_meta.unique_path(os.path.abspath(os.path.expanduser(cp)))
+            os.makedirs(os.path.dirname(cp), exist_ok=True)
+            torch.save({"model": best_state, "epoch": best_epoch, "val_hr": best_val_hr20,
+                        "method": "M2TRec", "args": vars(args), "run_stem": stem}, cp)
+            saved_ckpt = saved_ckpt or cp
+            print(f"Checkpoint → {cp}")
     model.eval()
 
-    with torch.no_grad():
-        item_W_full = build_item_matrix(model, item2cat_t, cold_items, n_items, device)
+    # ── Corrected rule: full-catalogue tie-aware evaluation at the selected checkpoint ──
+    val_at_best = val_npz = test_npz = None
+    if corrected_rule:
+        item_W_sel = build_item_matrix(model, item2cat_t, cold_items, n_items, device)
+        cat_W = model.cat_emb.weight.detach()
 
-        def score_fn_test(b):
+        @torch.no_grad()
+        def scorer(b):
+            # cold rows of item_W_sel = cat_emb[cat(i)]; the category scores h @ cat_emb^T are
+            # returned so full_eval broadcasts them (protocol §1.3.1)
             h = model.encode(b)
-            return h @ item_W_full.T
+            return h @ item_W_sel.T, h @ cat_W.T
 
-        test_metrics = evaluate(
-            score_fn_test, test_loader, item_W_full, cold_items,
-            ks=[10, 20], device=device,
-        )
+        val_at_best, val_arr = CR.full_eval(scorer, val_loader, n_items, cold_items, item2cat,
+                                            device=device, ks=[10, 20])
+        out_dir_abs = os.path.expanduser(args.output_dir)
+        os.makedirs(out_dir_abs, exist_ok=True)
+        val_npz = CR.save_query_npz(
+            run_meta.unique_path(os.path.join(out_dir_abs, f"{stem}_val.npz")), val_arr,
+            {"run_stem": stem, "split": "val", "evaluator_version": CR.EVALUATOR_VERSION,
+             "sigma": 0.0, "best_epoch": best_epoch, "checkpoint_path": saved_ckpt})
+        print(f"[ckpt_rule] best epoch={best_epoch}; validation at the selected checkpoint "
+              f"(full catalogue, sigma=0, tie-aware) written to the JSON key val_at_best.")
 
-    print("\n=== TEST RESULTS ===")
-    print(format_results(test_metrics))
+    if args.skip_test:
+        test_metrics = None
+        print("--skip_test: test metrics NOT computed.")
+    elif corrected_rule:
+        test_metrics, test_arr = CR.full_eval(scorer, test_loader, n_items, cold_items, item2cat,
+                                              device=device, ks=[10, 20])
+        test_npz = CR.save_query_npz(
+            run_meta.unique_path(os.path.join(out_dir_abs, f"{stem}_test.npz")), test_arr,
+            {"run_stem": stem, "split": "test", "evaluator_version": CR.EVALUATOR_VERSION,
+             "sigma": 0.0, "best_epoch": best_epoch, "checkpoint_path": saved_ckpt})
+    else:
+        with torch.no_grad():
+            item_W_full = build_item_matrix(model, item2cat_t, cold_items, n_items, device)
+
+            def score_fn_test(b):
+                h = model.encode(b)
+                return h @ item_W_full.T
+
+            test_metrics = evaluate(
+                score_fn_test, test_loader, item_W_full, cold_items,
+                ks=[10, 20], device=device,
+            )
+
+        print("\n=== TEST RESULTS ===")
+        print(format_results(test_metrics))
 
     # ── Save ─────────────────────────────────────────────────────────────────
     os.makedirs(args.output_dir, exist_ok=True)
@@ -406,6 +508,7 @@ def train(args):
         "seed":       args.seed,
         "best_epoch": best_epoch,
         "test":       test_metrics,
+        "best_val":   best_val,
         "config": {
             "d":           args.d,
             "n_heads":     args.n_heads,
@@ -420,6 +523,34 @@ def train(args):
             "patience":    args.patience,
         },
     }
+    if args.skip_test:
+        del result["test"]
+    if corrected_rule:
+        result["selection"] = {
+            "rule": rule_id,
+            "metric": "tie-aware expected HR@20, validation queries with a warm target, "
+                      "every cold candidate removed (padding id never a candidate)",
+            "best_value": best_val_hr20, "best_epoch": best_epoch, "patience": args.patience,
+            "n_queries": (best_val or {}).get("n"),
+            "n_candidates": (best_val or {}).get("n_candidates"),
+        }
+        result["val_at_best"] = val_at_best
+        result["val_at_best_npz"] = val_npz
+        if not args.skip_test:
+            result["test_npz"] = test_npz
+        result["epoch_logs"] = epoch_logs
+    result.update(run_meta.provenance(
+        dataset=args.dataset, method="M2TRec", method_key="m2trec", script_path=__file__,
+        data_dir=args.data_dir, model_seed=args.seed, partition_seed=partition_seed,
+        lam=args.lambda_mask, rho=args.mask_prob, sigma=0.0, use_amp=False,
+        cat_offset=args.cat_offset,
+        cat_offset_applied=data_dict.get("cat_offset_applied", False),
+        deterministic=args.deterministic, skip_test=args.skip_test,
+        checkpoint_path=saved_ckpt, max_epochs=args.epochs,
+        ckpt_rule=rule_id if corrected_rule else None,
+        evaluator=CR.EVALUATOR_VERSION if corrected_rule else None,
+    ))
+    out_path = run_meta.unique_path(out_path)
     with open(out_path, "w") as f:
         json.dump(result, f, indent=2)
     print(f"Saved → {out_path}")
@@ -448,7 +579,19 @@ def parse_args():
     p.add_argument("--grad_clip",   type=float, default=5.0)
     p.add_argument("--patience",    type=int,   default=5)
     p.add_argument("--seed",        type=int,   default=42)
-    return p.parse_args()
+    # ── Revision-branch flags (plan v4 step 1.1); all OFF by default = legacy ──
+    p.add_argument("--ckpt_out",       default=None, help="[patch 1.1] save best state_dict to this .pt")
+    p.add_argument("--checkpoint_dir", default=None, help="[patch 1.1] save best state_dict as <dir>/<run_stem>_best.pt")
+    p.add_argument("--partition_seed", type=int, default=None, help="Partition seed for the run stem")
+    p.add_argument("--cat_offset",     action="store_true", help="S18 fix at load time (corrected branch)")
+    p.add_argument("--skip_test",      action="store_true", help="Do not compute or write test metrics")
+    p.add_argument("--deterministic",  action="store_true", help="Deterministic kernels")
+    p.add_argument("--ckpt_rule",      choices=list(CR.RULES), default="legacy",
+                   help="Checkpoint rule: legacy (default, original rule) or corrected "
+                        "(protocol.md §1.1.1; requires --cat_offset)")
+    a = p.parse_args()
+    run_meta.setup_determinism(a.deterministic)   # before any CUDA work
+    return a
 
 
 if __name__ == "__main__":

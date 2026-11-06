@@ -1,0 +1,19 @@
+{
+  "n_items": 28,
+  "n_cats": 4,
+  "n_train": 8,
+  "n_val": 8,
+  "n_test": 3,
+  "min_session_len": 2,
+  "max_session_len": 7,
+  "min_item_freq": 1,
+  "dataset": "vcptiny",
+  "cold_ratio": 20,
+  "cold_items": [
+    3,
+    5,
+    26,
+    28
+  ],
+  "n_cold_items": 4
+}

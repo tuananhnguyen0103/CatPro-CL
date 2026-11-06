@@ -33,6 +33,7 @@ Category:
 """
 
 import argparse
+import hashlib
 import json
 import os
 from collections import Counter, defaultdict
@@ -84,6 +85,21 @@ def subset_1over64(df: pd.DataFrame) -> pd.DataFrame:
 
 
 # ─── Step 3: Build item → category mapping ───────────────────────────────────
+def stable_str_cat_id(cat: str) -> int:
+    """Deterministic id for a non-numeric category string (S7).
+
+    Replaces abs(hash(cat)) % 10**6, whose value depends on PYTHONHASHSEED.
+    Same range [0, 10**6). For 'S' this gives 397763. Categories are re-indexed to
+    1..C by sorted raw value in remap_items(), so the output equals the legacy
+    output whenever the legacy hash value did not fall among the small numeric
+    category ids (G0 audit S7: legacy differs only if the hash was in 0..12).
+    """
+    return int(hashlib.sha256(cat.encode("utf-8")).hexdigest(), 16) % (10**6)
+
+
+CAT_MAP = "sha256"   # set from --cat_map in main(); "hash" = legacy Python hash()
+
+
 def build_item2cat(df: pd.DataFrame) -> dict[int, int]:
     """
     For each item, pick the most frequently observed category.
@@ -101,8 +117,11 @@ def build_item2cat(df: pd.DataFrame) -> dict[int, int]:
         try:
             item2cat_raw[int(item_id)] = int(most_common_cat)
         except ValueError:
-            # Non-numeric category string: hash to int
-            item2cat_raw[int(item_id)] = abs(hash(most_common_cat)) % (10**6)
+            # Non-numeric category string: map to int
+            if CAT_MAP == "hash":   # legacy, depends on PYTHONHASHSEED
+                item2cat_raw[int(item_id)] = abs(hash(most_common_cat)) % (10**6)
+            else:                   # deterministic (S7)
+                item2cat_raw[int(item_id)] = stable_str_cat_id(most_common_cat)
 
     print(f"  Items with valid category: {len(item2cat_raw):,}")
     return item2cat_raw
@@ -296,7 +315,13 @@ def main():
     parser.add_argument("--output_dir",   required=True, help="Output dir for unified 7 files")
     parser.add_argument("--skip_subset",  action="store_true",
                         help="Skip 1/64 subsetting (use when file is already 1/64 subset)")
+    parser.add_argument("--cat_map", choices=["sha256", "hash"], default="sha256",
+                        help="Id for non-numeric category strings (e.g. 'S'): sha256 = deterministic "
+                             "(default, S7); hash = legacy Python hash(), depends on PYTHONHASHSEED")
     args = parser.parse_args()
+    global CAT_MAP
+    CAT_MAP = args.cat_map
+    print(f"Category map for non-numeric strings: {CAT_MAP}")
 
     print("=== Preprocess Yoochoose 1/64 ===\n")
 

@@ -127,6 +127,11 @@ def apply_cold_to_sessions(
 
 
 # ─── Write a cold_XX subfolder ────────────────────────────────────────────────
+def cold_dir_name(ratio: int, seed: int, legacy_dirname: bool) -> str:
+    """cold_{ratio}_p{seed}/ (revision, plan v4 step 1.1); cold_{ratio}/ only with --legacy_dirname."""
+    return f"cold_{ratio}" if legacy_dirname else f"cold_{ratio}_p{seed}"
+
+
 def write_cold_split(
     base_dir: str,
     ratio: int,
@@ -134,8 +139,10 @@ def write_cold_split(
     cold_items: set[int],
     item2cat: dict, cat2items: dict, cat_parent: dict,
     meta_root: dict,
+    seed: int = 42,
+    legacy_dirname: bool = False,
 ) -> None:
-    out_dir = os.path.join(base_dir, f"cold_{ratio}")
+    out_dir = os.path.join(base_dir, cold_dir_name(ratio, seed, legacy_dirname))
     os.makedirs(out_dir, exist_ok=True)
 
     # Apply cold protocol
@@ -166,6 +173,7 @@ def write_cold_split(
     meta = {
         **meta_root,
         "cold_ratio": ratio,
+        "partition_seed": seed,
         "cold_items": sorted(cold_items),     # ← KEY: all loaders read from here
         "n_cold_items": len(cold_items),
         "n_train": len(train_clean),
@@ -192,7 +200,7 @@ def write_cold_split(
     # Count cold-target test sessions
     n_cold_test = sum(1 for sess in test_clean if sess[-1] in cold_items)
 
-    print(f"  cold_{ratio}/ → train={len(train_clean):,} | val={len(val_clean):,} | test={len(test_clean):,} | cold_items={len(cold_items):,}")
+    print(f"  {os.path.basename(out_dir)}/ → train={len(train_clean):,} | val={len(val_clean):,} | test={len(test_clean):,} | cold_items={len(cold_items):,}")
     print(f"    Non-leak check: PASS (train={len(leak_train)}, val={len(leak_val)}, test_prefix={len(leak_test_prefix)})")
     print(f"    Cold-target test sessions: {n_cold_test:,} / {len(test_clean):,}")
 
@@ -213,8 +221,19 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--data_dir", required=True, help="Unified data dir with 7 files")
     parser.add_argument("--ratios", nargs="+", type=int, default=[10, 20, 30])
-    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--seed", type=int, default=42,
+                        help="Partition seed: output goes to cold_{ratio}_p{seed}/")
+    parser.add_argument("--legacy_dirname", action="store_true",
+                        help="Write cold_{ratio}/ (submitted layout) instead of cold_{ratio}_p{seed}/")
+    parser.add_argument("--overwrite", action="store_true",
+                        help="Allow writing into an existing non-empty output directory")
     args = parser.parse_args()
+
+    # Never overwrite an existing split (e.g. the submitted cold_20/) unless asked.
+    for ratio in args.ratios:
+        od = os.path.join(args.data_dir, cold_dir_name(ratio, args.seed, args.legacy_dirname))
+        if os.path.isdir(od) and os.listdir(od) and not args.overwrite:
+            raise SystemExit(f"Refusing to overwrite non-empty {od} (use --overwrite).")
 
     print("=== Cold-Start Split ===")
     print(f"Data dir: {args.data_dir}")
@@ -255,10 +274,13 @@ def main():
             cat2items=cat2items,
             cat_parent=cat_parent,
             meta_root=meta_root,
+            seed=args.seed,
+            legacy_dirname=args.legacy_dirname,
         )
 
-    print(f"\n✓ Done. Created: {['cold_' + str(r) for r in sorted(args.ratios)]}")
-    print("  Next: python preprocessing/sanity_check.py --data_dir <data_dir>/cold_20")
+    names = [cold_dir_name(r, args.seed, args.legacy_dirname) for r in sorted(args.ratios)]
+    print(f"\n✓ Done. Created: {names}")
+    print(f"  Next: python preprocessing/sanity_check.py --data_dir <data_dir>/{names[-1]}")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,11 @@
+{
+  "n_items": 19,
+  "n_cats": 4,
+  "n_train": 10,
+  "n_val": 4,
+  "n_test": 6,
+  "min_session_len": 2,
+  "max_session_len": 5,
+  "dataset": "g3tiny",
+  "split": "hand-made test fixture"
+}

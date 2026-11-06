@@ -65,6 +65,8 @@ from catprocl.cold_inference import (
     build_eval_item_embeddings_ecat,
 )
 from evaluation.evaluator import evaluate, format_results
+from evaluation import ckpt_rule as CR   # corrected checkpoint rule (only used with --ckpt_rule corrected)
+from catprocl import run_meta
 
 
 # ─── Seed ─────────────────────────────────────────────────────────────────────
@@ -124,6 +126,22 @@ def train(cfg: dict) -> dict:
     set_seed(seed)
     print(f"Device: {device} | Ablation: {ablation} | Seed: {seed}")
 
+    # ── Revision-branch flags (plan v4 step 1.1). All default OFF = legacy behaviour.
+    cat_offset    = bool(cfg.get("cat_offset", False))     # S18
+    skip_test     = bool(cfg.get("skip_test", False))      # VCP runs: no test metrics
+    deterministic = bool(cfg.get("deterministic", False))  # applied in __main__ before CUDA
+    branch        = run_meta.branch_of(cat_offset)
+    # G2 prep: common checkpoint rule (protocol.md §1.1.1). Default "legacy" = original rule.
+    ckpt_rule_name = cfg.get("ckpt_rule", "legacy")
+    if ckpt_rule_name not in CR.RULES:
+        raise ValueError(f"ckpt_rule={ckpt_rule_name!r} not in {CR.RULES}")
+    corrected_rule = ckpt_rule_name == "corrected"
+    if corrected_rule and branch != "corrected":
+        raise SystemExit("--ckpt_rule corrected applies to corrected-branch runs only "
+                         "(protocol.md §1.1.1/§1.5): add --cat_offset.")
+    print(f"Branch: {branch} | cat_offset={cat_offset} | skip_test={skip_test} "
+          f"| deterministic={deterministic} | ckpt_rule={ckpt_rule_name}")
+
     # ── Data ──────────────────────────────────────────────────────────────────
     data_cfg    = cfg["data"]
     train_cfg   = cfg["train"]
@@ -133,6 +151,9 @@ def train(cfg: dict) -> dict:
 
     data_dir   = data_cfg["data_dir"]
     batch_size = train_cfg["batch_size"]
+    if run_meta.is_vcp_dir(data_dir) and not skip_test:
+        # plan v4 §8.2: every VCP run uses --skip_test (vcp/sessions_test.txt is empty anyway)
+        raise SystemExit(f"{data_dir} is a VCP directory: --skip_test is required.")
 
     # maxlen: CLI arg > config > 0 (full session)
     _maxlen_cfg = data_cfg.get("maxlen", 0)
@@ -145,6 +166,7 @@ def train(cfg: dict) -> dict:
         num_workers=cfg.get("num_workers", 0),
         pin_memory=(device == "cuda"),
         maxlen=maxlen,
+        cat_offset=cat_offset,
     )
 
     # Sanity check cold_items
@@ -188,7 +210,12 @@ def train(cfg: dict) -> dict:
         print(f"[Two-Stage] Fine-tune LR={train_cfg.get('lr', 0.001)} | ablation={ablation}")
 
     # AMP: FP16 matmul trên tensor cores → ~1.5-2x speedup cho z_s @ item_emb.T
-    use_amp = (device == "cuda") and cfg.get("use_amp", True)
+    # Missing key: legacy default True (unchanged); corrected branch default False
+    # (P1-Q6 provisional default, G0 minutes 2026-10-30). --use_amp overrides the config.
+    _amp_cfg = cfg.get("use_amp")
+    if _amp_cfg is None:
+        _amp_cfg = (branch != "corrected")
+    use_amp = (device == "cuda") and bool(_amp_cfg)
     scaler  = torch.cuda.amp.GradScaler(enabled=use_amp)
 
     # ── Ablation flags ────────────────────────────────────────────────────────
@@ -241,6 +268,9 @@ def train(cfg: dict) -> dict:
     tau_proto          = catprocl_cfg.get("tau_proto", 0.1)           # A13: temperature cho proto NCE
     lambda_masked      = catprocl_cfg.get("lambda_masked", 0.3)       # A15: additive masked rec loss weight
     d                  = model_cfg.get("hidden_size", 128)
+    if corrected_rule and float(perturb_std) != 0.0:
+        raise SystemExit("--ckpt_rule corrected evaluates at sigma = 0 (D1, protocol.md §1.3.1): "
+                         "pass --perturbation_std 0 so the run stem and the JSON say s0.00.")
 
     # ── Khởi tạo Prototype Bank ────────────────────────────────────────────────
     proto_bank  = None
@@ -344,12 +374,29 @@ def train(cfg: dict) -> dict:
     best_epoch  = 0
     no_improve  = 0
     best_ckpt   = None
+    selector    = None
+    if corrected_rule:
+        # protocol §1.1.1: strict improvement; the first evaluated epoch always becomes the best
+        selector    = CR.Selector(patience)
+        best_val_hr = -float("inf")
+        rule_id     = CR.corrected_rule_id(patience)
+        print(f"[ckpt_rule] {rule_id}")
 
     # Output dirs  (expanduser để ~ trong config được expand đúng)
     result_dir = os.path.expanduser(cfg.get("output_dir", "../results"))
     ckpt_dir   = os.path.expanduser(cfg.get("checkpoint_dir", "../checkpoints"))
     os.makedirs(result_dir, exist_ok=True)
     os.makedirs(ckpt_dir, exist_ok=True)
+
+    # S6: checkpoint name encodes λ, ρ, σ, partition seed, model seed (protocol.md §1.9).
+    # Never overwrite an existing checkpoint from another run (→ _v2, _v3, ...).
+    partition_seed = run_meta.infer_partition_seed(data_dir, cfg.get("partition_seed"))
+    stem = run_meta.run_stem(data_cfg["dataset"], ablation, branch,
+                             lambda_proto, mask_prob, perturb_std,
+                             partition_seed, seed)
+    ckpt_path = run_meta.unique_path(os.path.join(ckpt_dir, f"{stem}_best.pt"))
+    print(f"Run stem: {stem} | checkpoint → {ckpt_path}")
+    best_val_results = None
 
     all_epoch_logs = []
     epoch_times: list[float] = []   # để tính ETA
@@ -555,8 +602,15 @@ def train(cfg: dict) -> dict:
 
             item_emb_val = model.all_item_embeddings().detach()
             score_fn_val = make_score_fn(model, item_emb_val, device)
-            val_results  = evaluate(score_fn_val, val_loader, item_emb_val,
-                                    cold_items, ks=ks, device=device)
+            t_eval = time.time()
+            if corrected_rule:
+                # tie-aware expected HR on warm-target val queries, cold candidates removed
+                val_results = CR.selection_metrics(score_fn_val, val_loader, n_items, cold_items,
+                                                   device=device, ks=ks)
+            else:
+                val_results  = evaluate(score_fn_val, val_loader, item_emb_val,
+                                        cold_items, ks=ks, device=device)
+            eval_elapsed = time.time() - t_eval
             val_hr = val_results[f"HR@{max(ks)}"]
 
             # Update outer epoch bar
@@ -567,17 +621,23 @@ def train(cfg: dict) -> dict:
                 ETA=eta_str,
             )
 
-            log_entry = {"epoch": epoch, "loss": avg_loss,
-                         "epoch_time_s": elapsed,
-                         **{f"val_{k}": v for k, v in val_results.items()}}
+            if corrected_rule:
+                log_entry = {"epoch": epoch, "loss": avg_loss,
+                             "epoch_time_s": elapsed, "eval_time_s": eval_elapsed,
+                             **{f"valsel_{k}": v for k, v in val_results.items()}}
+            else:
+                log_entry = {"epoch": epoch, "loss": avg_loss,
+                             "epoch_time_s": elapsed,
+                             **{f"val_{k}": v for k, v in val_results.items()}}
             all_epoch_logs.append(log_entry)
 
-            if val_hr > best_val_hr:
+            improved = selector.step(val_hr, epoch)[0] if corrected_rule else (val_hr > best_val_hr)
+            if improved:
                 best_val_hr = val_hr
                 best_epoch  = epoch
                 no_improve  = 0
-                best_ckpt = os.path.join(ckpt_dir,
-                    f"{data_cfg['dataset']}_{ablation}_seed{seed}_best.pt")
+                best_val_results = dict(val_results)
+                best_ckpt = ckpt_path
                 torch.save({
                     "epoch":       epoch,
                     "model":       model.state_dict(),
@@ -596,6 +656,8 @@ def train(cfg: dict) -> dict:
                            f"Val HR@{max(ks)}={val_hr:.4f} | "
                            f"time={elapsed:.1f}s | ETA={eta_str} "
                            f"(no improve {no_improve}/{patience})")
+                if corrected_rule:
+                    assert selector.no_improve == no_improve
                 if no_improve >= patience:
                     tqdm.write(f"\nEarly stopping at epoch {epoch} "
                                f"(best epoch={best_epoch}, "
@@ -604,7 +666,120 @@ def train(cfg: dict) -> dict:
         else:
             epoch_bar.set_postfix(loss=f"{avg_loss:.4f}", ETA=eta_str)
 
+    # ── Corrected rule: full-catalogue tie-aware evaluation at the selected checkpoint ──
+    val_at_best = val_npz = test_npz = None
+    if corrected_rule:
+        scorer = _corrected_scorer(model, proto_bank, best_ckpt, device, use_cold_proto,
+                                   item2cat, cold_items, n_cats)
+        val_at_best, val_arr = CR.full_eval(scorer, val_loader, n_items, cold_items, item2cat,
+                                            device=device, ks=ks)
+        val_npz = CR.save_query_npz(
+            run_meta.unique_path(os.path.join(result_dir, f"{stem}_val.npz")), val_arr,
+            {"run_stem": stem, "split": "val", "evaluator_version": CR.EVALUATOR_VERSION,
+             "sigma": 0.0, "best_epoch": best_epoch, "checkpoint_path": best_ckpt})
+        print(f"[ckpt_rule] best epoch={best_epoch}; validation at the selected checkpoint "
+              f"(full catalogue, sigma=0, tie-aware) written to the JSON key val_at_best.")
+
     # ── Test evaluation (load best checkpoint) ────────────────────────────────
+    if skip_test:
+        test_results = None
+        print(f"\n--skip_test: best epoch={best_epoch}; test metrics NOT computed.")
+    elif corrected_rule:
+        test_results, test_arr = CR.full_eval(scorer, test_loader, n_items, cold_items, item2cat,
+                                              device=device, ks=ks)
+        test_npz = CR.save_query_npz(
+            run_meta.unique_path(os.path.join(result_dir, f"{stem}_test.npz")), test_arr,
+            {"run_stem": stem, "split": "test", "evaluator_version": CR.EVALUATOR_VERSION,
+             "sigma": 0.0, "best_epoch": best_epoch, "checkpoint_path": best_ckpt})
+    else:
+        test_results = _run_test(cfg, model, proto_bank, kmeans_bank, best_ckpt, best_epoch,
+                                 device, use_cold_proto, use_cold_ecat, perturb_std,
+                                 item2cat, cold_items, cat2items_w, test_loader, ks,
+                                 data_cfg, ablation, seed)
+
+    # ── Save results to JSON ──────────────────────────────────────────────────
+    result = {
+        "dataset":    data_cfg["dataset"],
+        "ablation":   ablation,
+        "seed":       seed,
+        "best_epoch": best_epoch,
+    }
+    if not skip_test:
+        result["test"] = test_results
+    result["best_val"]   = best_val_results
+    if corrected_rule:
+        result["selection"] = {
+            "rule": rule_id,
+            "metric": f"tie-aware expected HR@{max(ks)}, validation queries with a warm target, "
+                      "every cold candidate removed (padding id never a candidate)",
+            "best_value": best_val_hr, "best_epoch": best_epoch, "patience": patience,
+            "n_queries": (best_val_results or {}).get("n"),
+            "n_candidates": (best_val_results or {}).get("n_candidates"),
+        }
+        result["val_at_best"] = val_at_best
+        result["val_at_best_npz"] = val_npz
+        if not skip_test:
+            result["test_npz"] = test_npz
+    result["epoch_logs"] = all_epoch_logs
+    result["config"]     = cfg
+    result.update(run_meta.provenance(
+        dataset=data_cfg["dataset"], method=ablation, method_key="catprocl",
+        script_path=__file__, data_dir=data_dir, model_seed=seed,
+        partition_seed=partition_seed, lam=lambda_proto, rho=mask_prob, sigma=perturb_std,
+        use_amp=use_amp, cat_offset=cat_offset,
+        cat_offset_applied=data.get("cat_offset_applied", False),
+        deterministic=deterministic, skip_test=skip_test,
+        checkpoint_path=best_ckpt, max_epochs=n_epochs,
+        ckpt_rule=rule_id if corrected_rule else None,
+        evaluator=CR.EVALUATOR_VERSION if corrected_rule else None,
+    ))
+    base_name    = f"{data_cfg['dataset']}_{ablation}_seed{seed}"
+    result_fname = os.path.join(result_dir, f"{base_name}.json")
+    if os.path.exists(result_fname):
+        v = 2
+        while os.path.exists(os.path.join(result_dir, f"{base_name}_v{v}.json")):
+            v += 1
+        result_fname = os.path.join(result_dir, f"{base_name}_v{v}.json")
+    with open(result_fname, "w") as f:
+        json.dump(result, f, indent=2)
+    print(f"Results saved → {result_fname}")
+
+    return test_results
+
+
+def _corrected_scorer(model, proto_bank, best_ckpt, device, use_cold_proto, item2cat,
+                      cold_items, n_cats):
+    """Load the selected checkpoint and return scorer(batch) -> (item scores, category scores).
+
+    sigma = 0 (D1). Prototype methods: cold rows = prototype of the item's category
+    (build_eval_item_embeddings, sigma 0) and the per-category scores z_s @ P^T are returned so
+    evaluation/ckpt_rule.full_eval can broadcast them (protocol §1.3.1). Other variants (A1 =
+    SR-GNN, ...): raw item embeddings, no category scores. A8 (category mean) is not part of the
+    corrected-branch design and is scored without broadcast."""
+    if best_ckpt and os.path.exists(best_ckpt):
+        ckpt = torch.load(best_ckpt, map_location=device)
+        model.load_state_dict(ckpt["model"])
+        if proto_bank is not None and ckpt.get("proto_bank"):
+            proto_bank.load_state_dict(ckpt["proto_bank"])
+    model.eval()
+    base = model.all_item_embeddings().detach()
+    P = None
+    if use_cold_proto and proto_bank is not None:
+        W = build_eval_item_embeddings(base, proto_bank, item2cat, cold_items, perturbation_std=0.0)
+        P = torch.stack([proto_bank.get(c) for c in range(n_cats + 1)]).detach()
+    else:
+        W = base
+
+    def scorer(batch):
+        z_s, _ = model(batch)
+        return z_s @ W.T, (z_s @ P.T if P is not None else None)
+    return scorer
+
+
+def _run_test(cfg, model, proto_bank, kmeans_bank, best_ckpt, best_epoch, device,
+              use_cold_proto, use_cold_ecat, perturb_std, item2cat, cold_items,
+              cat2items_w, test_loader, ks, data_cfg, ablation, seed):
+    """Legacy test evaluation, unchanged (moved into a function so --skip_test can skip it)."""
     print(f"\nLoading best checkpoint (epoch={best_epoch}) for test evaluation ...")
     if best_ckpt and os.path.exists(best_ckpt):
         ckpt = torch.load(best_ckpt, map_location=device)
@@ -642,28 +817,6 @@ def train(cfg: dict) -> dict:
     print(f"TEST RESULTS — {data_cfg['dataset']} | {ablation} | seed={seed}")
     print(format_results(test_results))
     print("=" * 60)
-
-    # ── Save results to JSON ──────────────────────────────────────────────────
-    result = {
-        "dataset":    data_cfg["dataset"],
-        "ablation":   ablation,
-        "seed":       seed,
-        "best_epoch": best_epoch,
-        "test":       test_results,
-        "epoch_logs": all_epoch_logs,
-        "config":     cfg,
-    }
-    base_name    = f"{data_cfg['dataset']}_{ablation}_seed{seed}"
-    result_fname = os.path.join(result_dir, f"{base_name}.json")
-    if os.path.exists(result_fname):
-        v = 2
-        while os.path.exists(os.path.join(result_dir, f"{base_name}_v{v}.json")):
-            v += 1
-        result_fname = os.path.join(result_dir, f"{base_name}_v{v}.json")
-    with open(result_fname, "w") as f:
-        json.dump(result, f, indent=2)
-    print(f"Results saved → {result_fname}")
-
     return test_results
 
 
@@ -699,7 +852,24 @@ if __name__ == "__main__":
                         help="Two-stage: LR nhỏ hơn cho fine-tune stage (e.g. 0.0001)")
     parser.add_argument("--maxlen",           type=int,   default=None,
                         help="Truncate sessions to last N items (0=full, None=read from config)")
+    # ── Revision-branch flags (plan v4 step 1.1); all OFF by default = legacy ──
+    parser.add_argument("--epochs",           type=int,   default=None,
+                        help="Override train.epochs (smoke tests)")
+    parser.add_argument("--partition_seed",   type=int,   default=None,
+                        help="Partition seed for the run stem (default: from cold_NN_p{seed} dir, else 42)")
+    parser.add_argument("--cat_offset",       action="store_true",
+                        help="S18 fix: shift 0-based category ids by +1 at load time (corrected branch)")
+    parser.add_argument("--skip_test",        action="store_true",
+                        help="Do not compute or write any test metric (VCP runs)")
+    parser.add_argument("--deterministic",    action="store_true",
+                        help="torch.use_deterministic_algorithms + cudnn + CUBLAS_WORKSPACE_CONFIG")
+    parser.add_argument("--ckpt_rule",        choices=list(CR.RULES), default=None,
+                        help="Checkpoint rule: legacy (default, original rule) or corrected "
+                             "(protocol.md §1.1.1; requires --cat_offset and --perturbation_std 0)")
+    parser.add_argument("--use_amp",          choices=["true", "false"], default=None,
+                        help="Override use_amp (corrected branch: false, P1-Q6 provisional default)")
     args = parser.parse_args()
+    run_meta.setup_determinism(args.deterministic)   # before any CUDA work
 
     overrides = {
         "ablation":                     args.ablation,
@@ -717,6 +887,14 @@ if __name__ == "__main__":
         "checkpoint_dir":               args.checkpoint_dir,
         "pretrain_ckpt":                args.pretrain_ckpt,
         "train.lr":                     args.finetune_lr,
+        "train.epochs":                 args.epochs,
+        "partition_seed":               args.partition_seed,
+        # store_true flags: only written when set, so legacy configs stay untouched
+        "cat_offset":                   True if args.cat_offset else None,
+        "skip_test":                    True if args.skip_test else None,
+        "deterministic":                True if args.deterministic else None,
+        "ckpt_rule":                    args.ckpt_rule,
+        "use_amp":                      (None if args.use_amp is None else args.use_amp == "true"),
     }
     cfg = load_config(args.config, overrides)
     train(cfg)

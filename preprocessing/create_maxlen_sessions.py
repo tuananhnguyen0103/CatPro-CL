@@ -203,7 +203,7 @@ def main():
     print(f"\nBước tiếp theo — chạy cold_start_split.py cho từng variant:")
     for v in variants:
         print(f"  python preprocessing/cold_start_split.py "
-              f"--data_dir {filter_root}/{v} --ratios 10 20 30")
+              f"--data_dir {filter_root}/{v} --ratios 10 20 30 --legacy_dirname")
     print(f"{'═'*60}")
 
 
