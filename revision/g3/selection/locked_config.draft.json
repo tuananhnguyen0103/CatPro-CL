@@ -1,0 +1,593 @@
+{
+ "schema": "g3_locked_config@1",
+ "locked": false,
+ "approved_by": null,
+ "approval_record": null,
+ "status": "DRAFT computed by tools/g3/select_e5.py final; not the lock. After th\u1ea7y H\u1eadu confirms (plan v4 step 3.3) a human copies it to revision/locked_config.json and sets locked = true, approved_by and approval_record.",
+ "generated_utc": "2026-11-06T07:44:10Z",
+ "tool": "tools/g3/select_e5.py final",
+ "primary_option": "a",
+ "primary_label": "D2 option (a): S-Cold is the main result; S-Con90 reported next to it if feasible",
+ "rule_variants": {
+  "p2q4_ties": "P2-Q4 (i) draft: exact ties in a stage-1 ranking are broken by smaller lambda, then smaller rho (M2TRec: lambda_mask, then mask_prob)",
+  "p2q4_few_feasible": "P2-Q4 (ii) draft: fewer than 3 S-Con90-feasible configurations at stage 1 -> take all feasible ones; if none, S-Con90 is not feasible unless an S-Cold candidate is feasible on its 3-seed means, which is then reported and not searched further",
+  "p2q5": "P2-Q5 draft: in the M2TRec near-tie rule lambda_mask plays the role of lambda and mask_prob the role of rho"
+ },
+ "srgnn_seeds": [
+  42,
+  0,
+  1
+ ],
+ "datasets_used": [
+  "retailrocket",
+  "diginetica",
+  "yoochoose",
+  "cellphones"
+ ],
+ "include_e5b": true,
+ "values": "fractions (HR@20 in [0, 1]); validation (VCP) only",
+ "n_input_jsons": 196,
+ "train_commit": "9345fbfe91e16ca6a70a3126b724d057cbd24a46",
+ "inputs_listing": "revision/g3/selection/inputs_final.csv",
+ "datasets": {
+  "retailrocket": {
+   "tag": "retailrocket",
+   "srgnn_reference": {
+    "seeds": [
+     42,
+     0,
+     1
+    ],
+    "values": [
+     0.6155535224153705,
+     0.6146386093321135,
+     0.6157822506861849
+    ],
+    "stems": [
+     "retailrocket_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m42",
+     "retailrocket_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m0",
+     "retailrocket_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m1"
+    ],
+    "mean": 0.6153247941445562,
+    "threshold_0.90": 0.5537923147301006
+   },
+   "S-Cold": {
+    "feasible": true,
+    "lambda": 0.3,
+    "rho": 0.5,
+    "s_pooled": 0.0025538597860374577,
+    "leader": {
+     "lambda": 0.5,
+     "rho": 0.5
+    },
+    "near_tie_group": [
+     {
+      "lambda": 0.5,
+      "rho": 0.5
+     },
+     {
+      "lambda": 0.3,
+      "rho": 0.5
+     }
+    ],
+    "val_cold_mean": 0.37495929493512964,
+    "val_overall_mean": 0.17861102417930375,
+    "val_cold_sd": 0.0024152426551117827,
+    "val_overall_sd": 0.004763596435047553,
+    "run_stems": [
+     "retailrocket_A11_corrected_l0.30_r0.50_s0.00_pvcp4242_m42",
+     "retailrocket_A11_corrected_l0.30_r0.50_s0.00_pvcp4242_m0",
+     "retailrocket_A11_corrected_l0.30_r0.50_s0.00_pvcp4242_m1"
+    ]
+   },
+   "S-Con90": {
+    "feasible": true,
+    "lambda": 0.1,
+    "rho": 0.0,
+    "s_pooled": 0.012068976362705607,
+    "leader": {
+     "lambda": 0.1,
+     "rho": 0.0
+    },
+    "near_tie_group": [
+     {
+      "lambda": 0.1,
+      "rho": 0.0
+     }
+    ],
+    "val_cold_mean": 0.12157469637743616,
+    "val_overall_mean": 0.5817565247022997,
+    "val_cold_sd": 0.016128104704804403,
+    "val_overall_sd": 0.01728789753881078,
+    "run_stems": [
+     "retailrocket_A11_corrected_l0.10_r0.00_s0.00_pvcp4242_m42",
+     "retailrocket_A11_corrected_l0.10_r0.00_s0.00_pvcp4242_m0",
+     "retailrocket_A11_corrected_l0.10_r0.00_s0.00_pvcp4242_m1"
+    ],
+    "n_feasible_stage1": 6,
+    "dropped_by_3seed_recheck": [],
+    "pool_origin": "stage-1 S-Con90 candidates feasible on 3-seed means"
+   },
+   "main": {
+    "criterion": "S-Cold",
+    "lambda": 0.3,
+    "rho": 0.5
+   },
+   "e4_catprocl_configs": [
+    {
+     "criteria": [
+      "S-Cold"
+     ],
+     "lambda": 0.3,
+     "rho": 0.5,
+     "role": "main"
+    },
+    {
+     "criteria": [
+      "S-Con90"
+     ],
+     "lambda": 0.1,
+     "rho": 0.0,
+     "role": "secondary"
+    }
+   ],
+   "on_grid_boundary": {
+    "S-Cold": true,
+    "S-Con90": false
+   },
+   "exact_tie_at_stage1_cut": {
+    "S-Cold": false,
+    "S-Con90": false,
+    "M2TRec": false
+   },
+   "M2TRec": {
+    "feasible": true,
+    "lambda_mask": 1.0,
+    "mask_prob": 0.15,
+    "s_pooled": 0.007898276741579023,
+    "leader": {
+     "lambda_mask": 1.0,
+     "mask_prob": 0.15
+    },
+    "near_tie_group": [
+     {
+      "lambda_mask": 1.0,
+      "mask_prob": 0.3
+     },
+     {
+      "lambda_mask": 1.0,
+      "mask_prob": 0.15
+     }
+    ],
+    "val_cold_mean": 0.3085030793952542,
+    "val_overall_mean": 0.11130967216699543,
+    "val_cold_sd": 0.0047924608801042864,
+    "val_overall_sd": 0.01462036276879007,
+    "run_stems": [
+     "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_pvcp4242_m42",
+     "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_pvcp4242_m0",
+     "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_pvcp4242_m1"
+    ],
+    "tie_break_order": "lambda_mask, then mask_prob (P2-Q5 draft)"
+   }
+  },
+  "diginetica": {
+   "tag": "diginetica",
+   "srgnn_reference": {
+    "seeds": [
+     42,
+     0,
+     1
+    ],
+    "values": [
+     0.4329138225255973,
+     0.4275810580204778,
+     0.42619453924914674
+    ],
+    "stems": [
+     "diginetica_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m42",
+     "diginetica_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m0",
+     "diginetica_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m1"
+    ],
+    "mean": 0.42889647326507396,
+    "threshold_0.90": 0.38600682593856656
+   },
+   "S-Cold": {
+    "feasible": true,
+    "lambda": 0.3,
+    "rho": 0.5,
+    "s_pooled": 0.003538107246140181,
+    "leader": {
+     "lambda": 0.5,
+     "rho": 0.5
+    },
+    "near_tie_group": [
+     {
+      "lambda": 0.5,
+      "rho": 0.5
+     },
+     {
+      "lambda": 0.3,
+      "rho": 0.5
+     }
+    ],
+    "val_cold_mean": 0.3614359506357232,
+    "val_overall_mean": 0.07823182425484093,
+    "val_cold_sd": 0.003805231113210923,
+    "val_overall_sd": 0.007206824399057349,
+    "run_stems": [
+     "diginetica_A11_corrected_l0.30_r0.50_s0.00_pvcp4242_m42",
+     "diginetica_A11_corrected_l0.30_r0.50_s0.00_pvcp4242_m0",
+     "diginetica_A11_corrected_l0.30_r0.50_s0.00_pvcp4242_m1"
+    ]
+   },
+   "S-Con90": {
+    "feasible": false,
+    "n_feasible_stage1": 1,
+    "dropped_by_3seed_recheck": [
+     {
+      "lambda": 0.0,
+      "rho": 0.0
+     }
+    ],
+    "pool_origin": "stage-1 S-Con90 candidates feasible on 3-seed means",
+    "note": "every stage-1 S-Con90 candidate failed the 3-seed re-check; S-Cold candidates feasible on 3-seed means (descriptive, not selected): []"
+   },
+   "main": {
+    "criterion": "S-Cold",
+    "lambda": 0.3,
+    "rho": 0.5
+   },
+   "e4_catprocl_configs": [
+    {
+     "criteria": [
+      "S-Cold"
+     ],
+     "lambda": 0.3,
+     "rho": 0.5,
+     "role": "main"
+    }
+   ],
+   "on_grid_boundary": {
+    "S-Cold": true
+   },
+   "exact_tie_at_stage1_cut": {
+    "S-Cold": false,
+    "S-Con90": false,
+    "M2TRec": false
+   },
+   "M2TRec": {
+    "feasible": true,
+    "lambda_mask": 1.0,
+    "mask_prob": 0.15,
+    "s_pooled": 0.007385288813634912,
+    "leader": {
+     "lambda_mask": 1.0,
+     "mask_prob": 0.15
+    },
+    "near_tie_group": [
+     {
+      "lambda_mask": 1.0,
+      "mask_prob": 0.1
+     },
+     {
+      "lambda_mask": 1.0,
+      "mask_prob": 0.15
+     }
+    ],
+    "val_cold_mean": 0.2536989252037865,
+    "val_overall_mean": 0.06099058685387405,
+    "val_cold_sd": 0.009881936147757573,
+    "val_overall_sd": 0.02329570304597446,
+    "run_stems": [
+     "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_pvcp4242_m42",
+     "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_pvcp4242_m0",
+     "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_pvcp4242_m1"
+    ],
+    "tie_break_order": "lambda_mask, then mask_prob (P2-Q5 draft)"
+   }
+  },
+  "yoochoose": {
+   "tag": "yoochoose_1_64",
+   "srgnn_reference": {
+    "seeds": [
+     42,
+     0,
+     1
+    ],
+    "values": [
+     0.5849795337248621,
+     0.5799964406478021,
+     0.5810642463071721
+    ],
+    "stems": [
+     "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m42",
+     "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m0",
+     "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m1"
+    ],
+    "mean": 0.5820134068932789,
+    "threshold_0.90": 0.5238120662039509
+   },
+   "S-Cold": {
+    "feasible": true,
+    "lambda": 0.5,
+    "rho": 0.5,
+    "s_pooled": 0.00410908783154526,
+    "leader": {
+     "lambda": 0.3,
+     "rho": 0.5
+    },
+    "near_tie_group": [
+     {
+      "lambda": 0.1,
+      "rho": 0.5
+     },
+     {
+      "lambda": 0.3,
+      "rho": 0.5
+     },
+     {
+      "lambda": 0.5,
+      "rho": 0.5
+     }
+    ],
+    "val_cold_mean": 0.0556746286035103,
+    "val_overall_mean": 0.3683585415577901,
+    "val_cold_sd": 0.0013625137295325013,
+    "val_overall_sd": 0.007300671147084223,
+    "run_stems": [
+     "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_pvcp4242_m42",
+     "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_pvcp4242_m0",
+     "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_pvcp4242_m1"
+    ]
+   },
+   "S-Con90": {
+    "feasible": true,
+    "lambda": 0.01,
+    "rho": 0.01,
+    "s_pooled": 0.008601360444239703,
+    "leader": {
+     "lambda": 0.05,
+     "rho": 0.01
+    },
+    "near_tie_group": [
+     {
+      "lambda": 0.05,
+      "rho": 0.01
+     },
+     {
+      "lambda": 0.01,
+      "rho": 0.01
+     }
+    ],
+    "val_cold_mean": 0.029771464928891742,
+    "val_overall_mean": 0.5443034885153795,
+    "val_cold_sd": 0.008519398769234776,
+    "val_overall_sd": 0.02394815444395734,
+    "run_stems": [
+     "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_pvcp4242_m42",
+     "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_pvcp4242_m0",
+     "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_pvcp4242_m1"
+    ],
+    "n_feasible_stage1": 8,
+    "dropped_by_3seed_recheck": [],
+    "pool_origin": "stage-1 S-Con90 candidates feasible on 3-seed means"
+   },
+   "main": {
+    "criterion": "S-Cold",
+    "lambda": 0.5,
+    "rho": 0.5
+   },
+   "e4_catprocl_configs": [
+    {
+     "criteria": [
+      "S-Cold"
+     ],
+     "lambda": 0.5,
+     "rho": 0.5,
+     "role": "main"
+    },
+    {
+     "criteria": [
+      "S-Con90"
+     ],
+     "lambda": 0.01,
+     "rho": 0.01,
+     "role": "secondary"
+    }
+   ],
+   "on_grid_boundary": {
+    "S-Cold": true,
+    "S-Con90": false
+   },
+   "exact_tie_at_stage1_cut": {
+    "S-Cold": false,
+    "S-Con90": false,
+    "M2TRec": false
+   },
+   "M2TRec": {
+    "feasible": true,
+    "lambda_mask": 0.25,
+    "mask_prob": 0.3,
+    "s_pooled": 0.028947213167392953,
+    "leader": {
+     "lambda_mask": 1.0,
+     "mask_prob": 0.15
+    },
+    "near_tie_group": [
+     {
+      "lambda_mask": 0.25,
+      "mask_prob": 0.3
+     },
+     {
+      "lambda_mask": 1.0,
+      "mask_prob": 0.15
+     },
+     {
+      "lambda_mask": 0.5,
+      "mask_prob": 0.3
+     }
+    ],
+    "val_cold_mean": 0.029656289360055748,
+    "val_overall_mean": 0.2898545961599833,
+    "val_cold_sd": 0.033427394310257964,
+    "val_overall_sd": 0.11244575654756771,
+    "run_stems": [
+     "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_pvcp4242_m42",
+     "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_pvcp4242_m0",
+     "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_pvcp4242_m1"
+    ],
+    "tie_break_order": "lambda_mask, then mask_prob (P2-Q5 draft)"
+   }
+  },
+  "cellphones": {
+   "tag": "cellphones",
+   "srgnn_reference": {
+    "seeds": [
+     42,
+     0,
+     1
+    ],
+    "values": [
+     0.13260331508287707,
+     0.12990324758118954,
+     0.1287782194554864
+    ],
+    "stems": [
+     "cellphones_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m42",
+     "cellphones_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m0",
+     "cellphones_A1_corrected_l0.00_r0.00_s0.00_pvcp4242_m1"
+    ],
+    "mean": 0.13042826070651767,
+    "threshold_0.90": 0.1173854346358659
+   },
+   "S-Cold": {
+    "feasible": true,
+    "lambda": 0.1,
+    "rho": 0.5,
+    "s_pooled": 0.0011337492673556195,
+    "leader": {
+     "lambda": 0.1,
+     "rho": 0.5
+    },
+    "near_tie_group": [
+     {
+      "lambda": 0.1,
+      "rho": 0.5
+     },
+     {
+      "lambda": 0.5,
+      "rho": 0.5
+     }
+    ],
+    "val_cold_mean": 0.007485382351736118,
+    "val_overall_mean": 0.058050135665047874,
+    "val_cold_sd": 0.0017935837791128852,
+    "val_overall_sd": 0.002307558786206503,
+    "run_stems": [
+     "cellphones_A11_corrected_l0.10_r0.50_s0.00_pvcp4242_m42",
+     "cellphones_A11_corrected_l0.10_r0.50_s0.00_pvcp4242_m0",
+     "cellphones_A11_corrected_l0.10_r0.50_s0.00_pvcp4242_m1"
+    ]
+   },
+   "S-Con90": {
+    "feasible": true,
+    "lambda": 0.3,
+    "rho": 0.0,
+    "s_pooled": 0.0007563617808438348,
+    "leader": {
+     "lambda": 0.05,
+     "rho": 0.01
+    },
+    "near_tie_group": [
+     {
+      "lambda": 0.3,
+      "rho": 0.0
+     },
+     {
+      "lambda": 0.05,
+      "rho": 0.01
+     }
+    ],
+    "val_cold_mean": 0.0010458946342084548,
+    "val_overall_mean": 0.12617228482419937,
+    "val_cold_sd": 0.0004193875556803005,
+    "val_overall_sd": 0.004120637495274685,
+    "run_stems": [
+     "cellphones_A11_corrected_l0.30_r0.00_s0.00_pvcp4242_m42",
+     "cellphones_A11_corrected_l0.30_r0.00_s0.00_pvcp4242_m0",
+     "cellphones_A11_corrected_l0.30_r0.00_s0.00_pvcp4242_m1"
+    ],
+    "n_feasible_stage1": 8,
+    "dropped_by_3seed_recheck": [],
+    "pool_origin": "stage-1 S-Con90 candidates feasible on 3-seed means"
+   },
+   "main": {
+    "criterion": "S-Cold",
+    "lambda": 0.1,
+    "rho": 0.5
+   },
+   "e4_catprocl_configs": [
+    {
+     "criteria": [
+      "S-Cold"
+     ],
+     "lambda": 0.1,
+     "rho": 0.5,
+     "role": "main"
+    },
+    {
+     "criteria": [
+      "S-Con90"
+     ],
+     "lambda": 0.3,
+     "rho": 0.0,
+     "role": "secondary"
+    }
+   ],
+   "on_grid_boundary": {
+    "S-Cold": true,
+    "S-Con90": false
+   },
+   "exact_tie_at_stage1_cut": {
+    "S-Cold": false,
+    "S-Con90": false,
+    "M2TRec": false
+   },
+   "M2TRec": {
+    "feasible": true,
+    "lambda_mask": 0.5,
+    "mask_prob": 0.3,
+    "s_pooled": 0.0011950265330967881,
+    "leader": {
+     "lambda_mask": 0.5,
+     "mask_prob": 0.3
+    },
+    "near_tie_group": [
+     {
+      "lambda_mask": 0.5,
+      "mask_prob": 0.15
+     },
+     {
+      "lambda_mask": 0.5,
+      "mask_prob": 0.3
+     },
+     {
+      "lambda_mask": 1.0,
+      "mask_prob": 0.1
+     }
+    ],
+    "val_cold_mean": 0.00452797880324308,
+    "val_overall_mean": 0.04770871081006214,
+    "val_cold_sd": 0.0013373142531478584,
+    "val_overall_sd": 0.0135386728087599,
+    "run_stems": [
+     "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_pvcp4242_m42",
+     "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_pvcp4242_m0",
+     "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_pvcp4242_m1"
+    ],
+    "tie_break_order": "lambda_mask, then mask_prob (P2-Q5 draft)"
+   }
+  }
+ }
+}

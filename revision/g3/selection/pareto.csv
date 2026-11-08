@@ -1,0 +1,103 @@
+dataset,basis,lambda,rho,val_cold,val_overall,pareto
+retailrocket,"stage 1, seed 42, all 20 configurations",0.5,0.5,0.37884017846083884,0.16854732828258823,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.3,0.5,0.37317768724272077,0.1738645498559804,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.1,0.5,0.36713639496620637,0.17636446200401132,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.5,0.2,0.36433949240044516,0.23311974081591444,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.3,0.2,0.35699366576296326,0.23886670606592256,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.5,0.05,0.35681505404897873,0.26117793703878406,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.3,0.05,0.33844315808873177,0.28297849994150764,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.1,0.2,0.323359351040867,0.23881794489530017,False
+retailrocket,"stage 1, seed 42, all 20 configurations",0.1,0.05,0.2769064831154547,0.316269498438368,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.3,0.0,0.26276782505430757,0.4461465962115311,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.05,0.05,0.25520176402689715,0.33142965831260923,False
+retailrocket,"stage 1, seed 42, all 20 configurations",0.01,0.05,0.22018941019743737,0.3495358283159027,False
+retailrocket,"stage 1, seed 42, all 20 configurations",0.0,0.05,0.18076236041983532,0.4471555413508648,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.05,0.01,0.14927409192354837,0.5434161159331039,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.1,0.0,0.1401195386174885,0.5628501850768468,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.05,0.0,0.10048769124532304,0.5945816535246001,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.01,0.01,0.10007814455963658,0.5875535666870227,False
+retailrocket,"stage 1, seed 42, all 20 configurations",0.0,0.01,0.0850006167297953,0.5970988542862636,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.01,0.0,0.057977403421920426,0.614764365073062,True
+retailrocket,"stage 1, seed 42, all 20 configurations",0.0,0.0,0.04973364557350451,0.6155987046362208,True
+retailrocket,"final candidates, 3-seed means",0.5,0.5,0.3762894125542251,0.1749998175038399,True
+retailrocket,"final candidates, 3-seed means",0.3,0.5,0.37495929493512964,0.17861102417930375,True
+retailrocket,"final candidates, 3-seed means",0.1,0.5,0.36606040374767385,0.17589180413242145,False
+retailrocket,"final candidates, 3-seed means",0.1,0.0,0.12157469637743616,0.5817565247022997,True
+retailrocket,"final candidates, 3-seed means",0.05,0.0,0.08730822967058056,0.6036056635954585,True
+retailrocket,"final candidates, 3-seed means",0.01,0.01,0.09746469587288183,0.5917600800188115,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.5,0.5,0.3676016447875776,0.07637984369851927,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.3,0.5,0.3604151802752408,0.07241436167200374,False
+diginetica,"stage 1, seed 42, all 20 configurations",0.5,0.2,0.35301960016094674,0.0991464223697114,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.1,0.5,0.351088544653964,0.07113226838762896,False
+diginetica,"stage 1, seed 42, all 20 configurations",0.5,0.05,0.34731577887367704,0.1175012339837204,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.3,0.2,0.34323228701826575,0.09760876352769929,False
+diginetica,"stage 1, seed 42, all 20 configurations",0.3,0.05,0.33527971021731945,0.13079570720849987,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.1,0.2,0.3268750241533484,0.08789595997993598,False
+diginetica,"stage 1, seed 42, all 20 configurations",0.3,0.0,0.3220104212994337,0.12200607533249926,False
+diginetica,"stage 1, seed 42, all 20 configurations",0.1,0.05,0.2802279623880927,0.16136903238627986,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.05,0.05,0.2660585733876511,0.18428011658632465,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.01,0.05,0.20206907367633217,0.22757886128003899,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.1,0.0,0.1944480937790836,0.24693103249253537,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.0,0.05,0.1776635387076485,0.2609631658797545,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.05,0.01,0.1699282470356813,0.2844644083245186,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.05,0.0,0.12688225885456447,0.318165394903469,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.01,0.01,0.11495031477514632,0.3388286338210992,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.0,0.01,0.0984603057977185,0.36547310825363033,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.01,0.0,0.08374598860695433,0.3818282370095969,True
+diginetica,"stage 1, seed 42, all 20 configurations",0.0,0.0,0.059216980349025825,0.40976179640573407,True
+diginetica,"final candidates, 3-seed means",0.5,0.5,0.3645947566326965,0.07503748834301609,True
+diginetica,"final candidates, 3-seed means",0.3,0.5,0.3614359506357232,0.07823182425484093,True
+diginetica,"final candidates, 3-seed means",0.5,0.2,0.3557766841352675,0.0995415189515426,True
+diginetica,"final candidates, 3-seed means",0.0,0.0,0.09136660263523481,0.37235942245445486,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.1,0.5,0.06070327456066659,0.35060306489829374,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.3,0.5,0.057661858346789226,0.36534654877520434,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.5,0.5,0.05723252898493546,0.3713432751468801,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.1,0.2,0.04860862758108098,0.4471371270608625,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.3,0.2,0.04408438034043696,0.4533290310840665,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.1,0.05,0.04385359506489595,0.4728763479090605,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.3,0.05,0.042194270109069995,0.4911756073157734,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.01,0.05,0.04076150483719819,0.47889302490293173,False
+yoochoose,"stage 1, seed 42, all 20 configurations",0.0,0.05,0.039725457431280704,0.47377920436354826,False
+yoochoose,"stage 1, seed 42, all 20 configurations",0.5,0.05,0.03905051859036827,0.5002112151059923,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.05,0.05,0.03812881470047277,0.49422198427169167,False
+yoochoose,"stage 1, seed 42, all 20 configurations",0.5,0.2,0.03646013017995079,0.4641128728061194,False
+yoochoose,"stage 1, seed 42, all 20 configurations",0.05,0.01,0.02873930465431053,0.5542580827549219,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.01,0.01,0.020496376700675174,0.5683452448978071,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.0,0.01,0.01636631096969217,0.571205501775674,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.3,0.0,0.0007079790239395309,0.5791959347086622,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.05,0.0,0.00015136399600949464,0.5833969241988202,True
+yoochoose,"stage 1, seed 42, all 20 configurations",0.0,0.0,0.0,0.5849795337248621,False
+yoochoose,"stage 1, seed 42, all 20 configurations",0.01,0.0,0.0,0.5833778252358071,False
+yoochoose,"stage 1, seed 42, all 20 configurations",0.1,0.0,0.0,0.586759209823812,True
+yoochoose,"final candidates, 3-seed means",0.1,0.5,0.0575368254665272,0.36604264268655773,False
+yoochoose,"final candidates, 3-seed means",0.3,0.5,0.05790223518580536,0.36733452300173264,True
+yoochoose,"final candidates, 3-seed means",0.5,0.5,0.0556746286035103,0.3683585415577901,True
+yoochoose,"final candidates, 3-seed means",0.05,0.01,0.035725139420028064,0.5267833761372961,True
+yoochoose,"final candidates, 3-seed means",0.01,0.01,0.029771464928891742,0.5443034885153795,True
+yoochoose,"final candidates, 3-seed means",0.0,0.01,0.026339229612345205,0.5514043745260402,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.1,0.5,0.009007940722953515,0.059162193719908815,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.3,0.2,0.0068266119050809345,0.06586604172250034,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.5,0.5,0.006599628193443394,0.05542035204621106,False
+cellphones,"stage 1, seed 42, all 20 configurations",0.3,0.5,0.006455115964487257,0.056607375621194375,False
+cellphones,"stage 1, seed 42, all 20 configurations",0.1,0.2,0.006378348421715178,0.07317588075497324,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.3,0.05,0.0061233140551731425,0.0850782252205961,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.5,0.2,0.0058992457458760675,0.0675826216826709,False
+cellphones,"stage 1, seed 42, all 20 configurations",0.1,0.05,0.005620532460320451,0.07693277124070987,False
+cellphones,"stage 1, seed 42, all 20 configurations",0.05,0.05,0.005258382126120272,0.07682517502072635,False
+cellphones,"stage 1, seed 42, all 20 configurations",0.01,0.05,0.004554197865767522,0.09281219811287189,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.5,0.05,0.0034808104718216004,0.0815403114502502,False
+cellphones,"stage 1, seed 42, all 20 configurations",0.0,0.05,0.002242603023853024,0.11180462938788148,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.3,0.0,0.0015087523944354718,0.12846399931548208,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.05,0.01,0.0009411453826963086,0.12586284965568406,False
+cellphones,"stage 1, seed 42, all 20 configurations",0.1,0.0,0.00028409090909090913,0.13082883890279076,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.05,0.0,1.1837121212121212e-05,0.1317793598249047,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.0,0.0,0.0,0.13260331508287707,False
+cellphones,"stage 1, seed 42, all 20 configurations",0.0,0.01,0.0,0.13267831695792395,True
+cellphones,"stage 1, seed 42, all 20 configurations",0.01,0.0,0.0,0.13147828695717392,False
+cellphones,"stage 1, seed 42, all 20 configurations",0.01,0.01,0.0,0.13170329258231456,False
+cellphones,"final candidates, 3-seed means",0.1,0.5,0.007485382351736118,0.058050135665047874,True
+cellphones,"final candidates, 3-seed means",0.3,0.2,0.005979800654406922,0.06791487993089489,True
+cellphones,"final candidates, 3-seed means",0.5,0.5,0.00640172180101465,0.05602755565098259,False
+cellphones,"final candidates, 3-seed means",0.3,0.0,0.0010458946342084548,0.12617228482419937,True
+cellphones,"final candidates, 3-seed means",0.05,0.01,0.001284585905179635,0.12346869944895239,True
+cellphones,"final candidates, 3-seed means",0.1,0.0,0.0004245580808080808,0.12806641188756993,True

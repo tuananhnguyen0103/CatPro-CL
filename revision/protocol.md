@@ -751,12 +751,65 @@ Answer (G2 approval 2026-11-06, `revision/meetings/G2_minutes.md`): draft approv
 | P2-Q4 | 2.2.4 | Exact ties at stage 1; fewer than 3 feasible S-Con90 candidates |
 | P2-Q5 | 2.3 | Last tie-break of the M2TRec near-tie rule |
 
-## Part 3 — appended at G3 step 3.3. Placeholder
+## Part 3 — locked at G3 step 3.3 (v3) `[APPROVED — G3 step 3.3, 2026-11-08]`
 
-| Item | Source | Status |
-|---|---|---|
-| Locked configuration (`revision/locked_config.json`) | Plan v4 step 3.3 | Not started |
-| Stability table: values and ranks per seed for every final candidate | Plan v4 §8.3, step 3.3 | Not started |
+Thầy Hậu's confirmation of the configuration below was relayed by the corresponding author on
+2026-11-08 (`revision/decisions.md`). This part is committed, with `revision/locked_config.json`
+and the selection outputs, **before any of the partitions 101–110 is generated** (§2.4).
+
+### 3.1 Locked configuration
+
+- File: `revision/locked_config.json`, schema `g3_locked_config@1`, `locked: true`,
+  sha256 `2b6c61a66f59e52852052eb4604e172c2e961e30b213761aedd29a2cbb3d5ea5`.
+- Source: the draft `revision/g3/selection/locked_config.draft.json` (sha256 `9f3313b4a4218823…`),
+  written by `tools/g3/select_e5.py final` on 2026-11-06 07:44 UTC from the 196 VCP runs listed in
+  `revision/g3/selection/inputs_final.csv` (train commit `9345fbf`, protocol commit `8232bd0`,
+  D2 option (a), rule variants P2-Q4 and P2-Q5 as approved at G2). The configuration was copied
+  unchanged; only `locked`, `approved_by`, `approval_record`, `status` and the `lock_*` fields
+  were set.
+- Every value below is a validation (VCP) value, mean over model seeds 42, 0, 1, HR@20 in %.
+  No test number was read for the selection.
+
+| Dataset | SR-GNN Val-Overall (90% threshold) | S-Cold (λ, ρ): Val-Cold / Val-Overall | S-Con90 (λ, ρ): Val-Cold / Val-Overall | Tuned M2TRec (mask_prob, λ_mask): Val-Cold / Val-Overall |
+|---|---|---|---|---|
+| RetailRocket | 61.53 (55.38) | **(0.30, 0.50)**: 37.50 / 17.86 | (0.10, 0.00): 12.16 / 58.18 | (0.15, 1.0): 30.85 / 11.13 |
+| Diginetica | 42.89 (38.60) | **(0.30, 0.50)**: 36.14 / 7.82 | not feasible | (0.15, 1.0): 25.37 / 6.10 |
+| Yoochoose 1/64 | 58.20 (52.38) | **(0.50, 0.50)**: 5.57 / 36.84 | (0.01, 0.01): 2.98 / 54.43 | (0.30, 0.25): 2.97 / 28.99 |
+| CellPhones | 13.04 (11.74) | **(0.10, 0.50)**: 0.75 / 5.81 | (0.30, 0.00): 0.10 / 12.62 | (0.30, 0.50): 0.45 / 4.77 |
+
+Bold = main configuration (D2 option (a): S-Cold). E4 runs S-Cold and, where feasible and
+different, S-Con90 (§2.2.3).
+
+### 3.2 Facts recorded at the lock
+
+- **Grid boundary.** All four S-Cold configurations have ρ = 0.50, the upper edge of the grid
+  (`on_grid_boundary`). The grid is not extended (§2.2.1); this is reported as a limitation.
+- **Near-tie rule.** The rule of §2.2.5 changed the choice on three datasets: RetailRocket and
+  Diginetica (0.30, 0.50) instead of the leader (0.50, 0.50); Yoochoose (0.50, 0.50) instead of the
+  leader (0.30, 0.50). CellPhones: the leader (0.10, 0.50). No exact tie at a stage-1 cut.
+- **Diginetica S-Con90 is not feasible** (plan v4 K5): the only stage-1 candidate above the 90%
+  threshold, (0, 0), fell below it on the 3-seed re-check (37.24 < 38.60). Answered in R2-Q5.
+- **Tuned M2TRec on Yoochoose is unstable** across seeds (SD 3.34 pp Val-Cold, 11.24 pp Val-Overall).
+- Three VCP runs reached epoch 30 (`check_run` WARN), all M2TRec Yoochoose seed 42 at configurations
+  that were not selected.
+- **G2-34 (E4-LetItGo) was not decided at the lock.** LetItGo may be added later on the same
+  partitions; that does not change this configuration or the other E4 runs.
+
+### 3.3 Stability table and supporting outputs
+
+`revision/g3/selection/` (committed with this part; descriptive, Part 2 §2.2.6):
+`stability_table.csv` (values and ranks per seed for every final candidate), `final_candidates.csv`,
+`pareto.csv`, `stage1_table.csv`, `stage2_candidates.{csv,json}`, `inputs_stage2.csv`,
+`inputs_final.csv`. Report to thầy Hậu: `BaoCao_TienDo/2026-11-06_G3_ChonCauHinh_DeNghiKhoa/`.
+
+### 3.4 What the lock fixes next
+
+- Partitions: seeds 101–110 (§2.4), generated after this commit with `tools/g3/make_partitions.py`.
+- E4: on each partition p, model seed 10 + p, every method: CatPro-CL S-Cold, CatPro-CL S-Con90
+  (RetailRocket, Yoochoose, CellPhones), tuned M2TRec, SR-GNN. 150 runs (RetailRocket 40,
+  Diginetica 30, Yoochoose 40, CellPhones 40), tasks from `tools/g3/make_e4_tasks.py` with the
+  partition data hashes, code `9345fbf`; the tasks record this protocol commit.
+- Statistics: §2.5 on the 10 partitions (`tools/g3/stats_main.py`).
 
 ---
 
@@ -768,3 +821,4 @@ Answer (G2 approval 2026-11-06, `revision/meetings/G2_minutes.md`): draft approv
 | v1 draft | 2026-10-27 | Part 1 filled from plan v4 §3, §8.1, §8.6, §9, §12 and skill `analysis-script`; 9 open questions P1-Q1–P1-Q9; Parts 2 and 3 as structured placeholders | No, awaiting step 0.9 |
 | v1 | 2026-10-30 | G0 approval relayed by the corresponding author: D1, D3, D17 markers set to APPROVED; P1-Q2, Q3, Q5, Q8 drafts approved; P1-Q1, Q4, Q6, Q7, Q9 given provisional defaults to be confirmed at v2 | Yes, `5b63c40` (committed 2026-11-06) |
 | v2 | 2026-11-06 | G2 approval relayed by the corresponding author (`revision/meetings/G2_minutes.md`): Part 2 from `revision/g2/protocol_v2_part2_draft.md` replaces the placeholder; D2 option (a), D4, D15, D18 markers set to APPROVED; P2-Q1–Q5 drafts approved, P2-Q4 case (iii) as implemented in `tools/g3/select_e5.py`; P1-Q1, Q4, Q6, Q7, Q9 provisional defaults confirmed; code table updated to commit `9345fbf`; LetItGo cold vector still pending (G2-34) | On commit (hash in `revision/decisions.md`) |
+| v3 | 2026-11-08 | G3 step 3.3 approval relayed by the corresponding author: Part 3 replaces the placeholder (locked configuration, facts at the lock, stability table, next steps); `revision/locked_config.json` and `revision/g3/selection/` committed with it, before any partition | On commit (hash in `revision/decisions.md`) |
