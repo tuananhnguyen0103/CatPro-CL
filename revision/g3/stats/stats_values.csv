@@ -1,0 +1,311 @@
+dataset,p,partition_seed,series,Cold_HR@20,HR@20,source
+retailrocket,1,101,main,0.4415800490236866,0.2341635761901579,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11/retailrocket_A11_seed11.json
+retailrocket,2,102,main,0.46234472141806343,0.23084980344598735,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12/retailrocket_A11_seed12.json
+retailrocket,3,103,main,0.4398052521799709,0.24040134130891938,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13/retailrocket_A11_seed13.json
+retailrocket,4,104,main,0.45151674140725123,0.2322271181209448,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14/retailrocket_A11_seed14.json
+retailrocket,5,105,main,0.44975260929259614,0.23251795683884033,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15/retailrocket_A11_seed15.json
+retailrocket,6,106,main,0.44645541580970716,0.2394608878308953,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16/retailrocket_A11_seed16.json
+retailrocket,7,107,main,0.4563172465024048,0.23797837624998205,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17/retailrocket_A11_seed17.json
+retailrocket,8,108,main,0.447897080163525,0.227769016254459,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18/retailrocket_A11_seed18.json
+retailrocket,9,109,main,0.4485212041208056,0.20654793165708824,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19/retailrocket_A11_seed19.json
+retailrocket,10,110,main,0.44434733816234445,0.22679091194985365,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20/retailrocket_A11_seed20.json
+retailrocket,1,101,M2TRec,0.3772689556189941,0.16312415815674525,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p101_m11/retailrocket_M2TRec_seed11.json
+retailrocket,2,102,M2TRec,0.3771574316889157,0.16018487416698876,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p102_m12/retailrocket_M2TRec_seed12.json
+retailrocket,3,103,M2TRec,0.3687554215625755,0.13506185643571783,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p103_m13/retailrocket_M2TRec_seed13.json
+retailrocket,4,104,M2TRec,0.36318266911778596,0.15800411460122477,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p104_m14/retailrocket_M2TRec_seed14.json
+retailrocket,5,105,M2TRec,0.36674327504018606,0.1685845593877536,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p105_m15/retailrocket_M2TRec_seed15.json
+retailrocket,6,106,M2TRec,0.38043840115446387,0.156210177662609,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p106_m16/retailrocket_M2TRec_seed16.json
+retailrocket,7,107,M2TRec,0.3793780190544614,0.14842209811200777,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p107_m17/retailrocket_M2TRec_seed17.json
+retailrocket,8,108,M2TRec,0.37162662436864147,0.16777472591141362,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p108_m18/retailrocket_M2TRec_seed18.json
+retailrocket,9,109,M2TRec,0.37541790381844625,0.1617297684743234,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p109_m19/retailrocket_M2TRec_seed19.json
+retailrocket,10,110,M2TRec,0.3657243166777733,0.13805529924111273,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p110_m20/retailrocket_M2TRec_seed20.json
+retailrocket,1,101,SR-GNN,0.0,0.5773846877941637,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11/retailrocket_A1_seed11.json
+retailrocket,2,102,SR-GNN,0.0,0.5786242719974815,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12/retailrocket_A1_seed12.json
+retailrocket,3,103,SR-GNN,0.0,0.5833333333333334,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13/retailrocket_A1_seed13.json
+retailrocket,4,104,SR-GNN,0.0,0.5748462872457828,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14/retailrocket_A1_seed14.json
+retailrocket,5,105,SR-GNN,0.0,0.5736590379066366,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15/retailrocket_A1_seed15.json
+retailrocket,6,106,SR-GNN,0.0,0.5794220287809277,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16/retailrocket_A1_seed16.json
+retailrocket,7,107,SR-GNN,0.0,0.5778270159056739,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17/retailrocket_A1_seed17.json
+retailrocket,8,108,SR-GNN,0.0,0.5788456227561447,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18/retailrocket_A1_seed18.json
+retailrocket,9,109,SR-GNN,0.0,0.581778179389463,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19/retailrocket_A1_seed19.json
+retailrocket,10,110,SR-GNN,0.0,0.5814208506305318,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20/retailrocket_A1_seed20.json
+retailrocket,1,101,secondary,0.12143875659640833,0.5654330071981535,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11/retailrocket_A11_seed11.json
+retailrocket,2,102,secondary,0.14147202312785062,0.5613388592399597,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12/retailrocket_A11_seed12.json
+retailrocket,3,103,secondary,0.11663677094016361,0.5604906311198968,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13/retailrocket_A11_seed13.json
+retailrocket,4,104,secondary,0.10566908919501433,0.5700301733149025,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14/retailrocket_A11_seed14.json
+retailrocket,5,105,secondary,0.1385988520149751,0.5659126010024185,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15/retailrocket_A11_seed15.json
+retailrocket,6,106,secondary,0.1300155519718947,0.5527610723994617,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16/retailrocket_A11_seed16.json
+retailrocket,7,107,secondary,0.17936593661843453,0.5371043227648394,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17/retailrocket_A11_seed17.json
+retailrocket,8,108,secondary,0.12233446221161202,0.5597187367711655,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18/retailrocket_A11_seed18.json
+retailrocket,9,109,secondary,0.12738780596513494,0.5463251956123918,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19/retailrocket_A11_seed19.json
+retailrocket,10,110,secondary,0.15233634558685938,0.5501372408928633,/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20/retailrocket_A11_seed20.json
+retailrocket,1,101,CatPop,0.0,0.006197050517728271,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,2,102,CatPop,0.0,0.005705965685502912,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,3,103,CatPop,0.0,0.0065036828083372515,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,4,104,CatPop,0.0,0.005912029008355668,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,5,105,CatPop,0.0,0.005375706549665995,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,6,106,CatPop,0.0,0.005528761322197389,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,7,107,CatPop,0.0,0.00536124080082298,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,8,108,CatPop,0.0,0.006075669704501519,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,9,109,CatPop,0.0,0.007150434133500963,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,10,110,CatPop,0.0,0.006931933892065482,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,1,101,CatPop-Rand (suppl.),0.0009610104338275673,0.0008142794777697439,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,2,102,CatPop-Rand (suppl.),0.0009873163167649945,0.0008135492304217795,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,3,103,CatPop-Rand (suppl.),0.0010268483269885794,0.0008176447742278368,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,4,104,CatPop-Rand (suppl.),0.0010010662243809974,0.0008242567979765439,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,5,105,CatPop-Rand (suppl.),0.001118244182812645,0.000824057317955513,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,6,106,CatPop-Rand (suppl.),0.0009420087272550475,0.0007970076836655192,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,7,107,CatPop-Rand (suppl.),0.0009303561935140882,0.0007990682984059921,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,8,108,CatPop-Rand (suppl.),0.0008093100189035916,0.0008242121098286222,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,9,109,CatPop-Rand (suppl.),0.0007712330087727754,0.0008276123596945093,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,10,110,CatPop-Rand (suppl.),0.000842983546437933,0.0008292438726199678,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,1,101,SR-GNN + CatMean,0.014408619021469104,0.5793644567962108,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,2,102,SR-GNN + CatMean,0.014170282211519326,0.5805862247307235,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,3,103,SR-GNN + CatMean,0.01184715821812596,0.5849448884709815,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,4,104,SR-GNN + CatMean,0.016729596470740883,0.5770691163111941,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,5,105,SR-GNN + CatMean,0.014466252919078078,0.5756463647160908,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,6,106,SR-GNN + CatMean,0.013905307719956867,0.5811763041883028,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,7,107,SR-GNN + CatMean,0.016107187159818737,0.5800267167086823,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,8,108,SR-GNN + CatMean,0.016394927536231882,0.58110756039505,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,9,109,SR-GNN + CatMean,0.016444937176644494,0.5840699852014826,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,10,110,SR-GNN + CatMean,0.012243068753116872,0.5829973667229874,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,1,101,SessCat,0.03151198974922204,0.371275886413555,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,2,102,SessCat,0.029557908423887808,0.36640980451680116,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,3,103,SessCat,0.02793778801843318,0.37153686013876425,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,4,104,SessCat,0.03137602179836512,0.36486850271140037,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,5,105,SessCat,0.031636460554371006,0.363912292739519,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,6,106,SessCat,0.02786320007455037,0.3678007691594328,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,7,107,SessCat,0.026780967570441256,0.36380358714377864,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,8,108,SessCat,0.029375,0.36957386060238473,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,9,109,SessCat,0.029711751662971176,0.3717680704990649,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+retailrocket,10,110,SessCat,0.029672610623643743,0.37143465787234875,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,1,101,main,0.4312389719911711,0.12204929837401202,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11/diginetica_A11_seed11.json
+diginetica,2,102,main,0.4322273953964595,0.12408770488985386,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12/diginetica_A11_seed12.json
+diginetica,3,103,main,0.4205627153474609,0.1256379569285098,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13/diginetica_A11_seed13.json
+diginetica,4,104,main,0.4265886310160043,0.12335944951326841,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14/diginetica_A11_seed14.json
+diginetica,5,105,main,0.4331309335585453,0.11949735738786053,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15/diginetica_A11_seed15.json
+diginetica,6,106,main,0.4137749187272488,0.1154925535336064,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16/diginetica_A11_seed16.json
+diginetica,7,107,main,0.4172231145049124,0.11390311918690477,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17/diginetica_A11_seed17.json
+diginetica,8,108,main,0.44182828598416035,0.13090108543732465,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18/diginetica_A11_seed18.json
+diginetica,9,109,main,0.4231068114964668,0.11792157161739238,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19/diginetica_A11_seed19.json
+diginetica,10,110,main,0.4328213667960304,0.11805354484815538,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20/diginetica_A11_seed20.json
+diginetica,1,101,M2TRec,0.31020392656322465,0.07407553370238534,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p101_m11/diginetica_M2TRec_seed11.json
+diginetica,2,102,M2TRec,0.28919168388836164,0.08481135095745536,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p102_m12/diginetica_M2TRec_seed12.json
+diginetica,3,103,M2TRec,0.31480086978526484,0.09411497557038387,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p103_m13/diginetica_M2TRec_seed13.json
+diginetica,4,104,M2TRec,0.29166664570718737,0.09586742158445431,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p104_m14/diginetica_M2TRec_seed14.json
+diginetica,5,105,M2TRec,0.3085246800432802,0.0698569655653943,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p105_m15/diginetica_M2TRec_seed15.json
+diginetica,6,106,M2TRec,0.29507178878336365,0.09053392284332196,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p106_m16/diginetica_M2TRec_seed16.json
+diginetica,7,107,M2TRec,0.29622416289894893,0.0791141498606291,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p107_m17/diginetica_M2TRec_seed17.json
+diginetica,8,108,M2TRec,0.344983208790219,0.08580088853359988,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p108_m18/diginetica_M2TRec_seed18.json
+diginetica,9,109,M2TRec,0.3068939661580041,0.08922676084784265,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p109_m19/diginetica_M2TRec_seed19.json
+diginetica,10,110,M2TRec,0.28998212636116616,0.08536046227381493,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p110_m20/diginetica_M2TRec_seed20.json
+diginetica,1,101,SR-GNN,0.0,0.3732791211926671,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p101_m11/diginetica_A1_seed11.json
+diginetica,2,102,SR-GNN,0.0,0.3719412724306688,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p102_m12/diginetica_A1_seed12.json
+diginetica,3,103,SR-GNN,0.0,0.37364352081707924,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p103_m13/diginetica_A1_seed13.json
+diginetica,4,104,SR-GNN,0.0,0.3669156883671291,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p104_m14/diginetica_A1_seed14.json
+diginetica,5,105,SR-GNN,0.0,0.38160691511973927,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p105_m15/diginetica_A1_seed15.json
+diginetica,6,106,SR-GNN,0.0,0.36861599829047653,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p106_m16/diginetica_A1_seed16.json
+diginetica,7,107,SR-GNN,0.0,0.3725992317541613,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p107_m17/diginetica_A1_seed17.json
+diginetica,8,108,SR-GNN,0.0,0.36779324055666,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p108_m18/diginetica_A1_seed18.json
+diginetica,9,109,SR-GNN,0.0,0.3687719549788515,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p109_m19/diginetica_A1_seed19.json
+diginetica,10,110,SR-GNN,0.0,0.37154989384288745,/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p110_m20/diginetica_A1_seed20.json
+diginetica,1,101,CatPop,0.0,0.0064911905271417365,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,2,102,CatPop,0.0,0.007376409674444996,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,3,103,CatPop,0.0,0.008156606851549755,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,4,104,CatPop,0.0,0.008110992529348986,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,5,105,CatPop,0.0,0.008289641490718435,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,6,106,CatPop,0.0,0.008690077640857611,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,7,107,CatPop,0.0,0.008322663252240717,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,8,108,CatPop,0.0,0.008733314399318376,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,9,109,CatPop,0.0,0.0075274213205247685,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,10,110,CatPop,0.0,0.007643312101910828,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,1,101,CatPop-Rand (suppl.),0.0012676927216327882,0.0010513716164023156,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,2,102,CatPop-Rand (suppl.),0.0012019124696737733,0.00105327799714072,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,3,103,CatPop-Rand (suppl.),0.0011633037136101363,0.0010642988431496664,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,4,104,CatPop-Rand (suppl.),0.001181776184813267,0.0010581546808933193,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,5,105,CatPop-Rand (suppl.),0.0011007053686904358,0.0010946224000948671,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,6,106,CatPop-Rand (suppl.),0.0010777135930177526,0.0010767531292050787,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,7,107,CatPop-Rand (suppl.),0.0010113577215854254,0.0010879298368942113,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,8,108,CatPop-Rand (suppl.),0.0009382727632997077,0.001084345362737165,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,9,109,CatPop-Rand (suppl.),0.0013052527750045744,0.0010598303682616131,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,10,110,CatPop-Rand (suppl.),0.001096700504269693,0.0010745314830655252,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,1,101,SR-GNN + CatMean,0.017173104673104674,0.3756475905149134,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,2,102,SR-GNN + CatMean,0.014185643966030184,0.3739601592818133,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,3,103,SR-GNN + CatMean,0.017630847628906633,0.37629740148181173,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,4,104,SR-GNN + CatMean,0.014219675211856896,0.36920626450509053,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,5,105,SR-GNN + CatMean,0.014538708045201552,0.38379926719164353,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,6,106,SR-GNN + CatMean,0.015565352975966451,0.3708495721103457,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,7,107,SR-GNN + CatMean,0.017909512587438746,0.3754870976701963,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,8,108,SR-GNN + CatMean,0.019316436251920123,0.3709952022558527,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,9,109,SR-GNN + CatMean,0.01553688836904319,0.3714063817512093,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,10,110,SR-GNN + CatMean,0.016086702777625795,0.3742393758635797,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,1,101,SessCat,0.022727272727272728,0.27091441660241145,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,2,102,SessCat,0.019121544869367665,0.27060137103047943,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,3,103,SessCat,0.02562111801242236,0.2767982271883258,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,4,104,SessCat,0.02485107967237528,0.27230502155262026,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,5,105,SessCat,0.022333726879181424,0.2770436479820779,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,6,106,SessCat,0.020888219796763266,0.2727114772114416,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,7,107,SessCat,0.027985074626865673,0.2753826833052185,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,8,108,SessCat,0.028735632183908046,0.2682734376056585,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,9,109,SessCat,0.024748790472646075,0.267544325302946,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+diginetica,10,110,SessCat,0.025277671390271927,0.2710420247362923,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,1,101,main,0.07927295377335325,0.3357258980587912,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11/yoochoose_1_64_A11_seed11.json
+yoochoose,2,102,main,0.08613217362973978,0.2660522873993023,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12/yoochoose_1_64_A11_seed12.json
+yoochoose,3,103,main,0.08530740751794684,0.30705730350688576,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13/yoochoose_1_64_A11_seed13.json
+yoochoose,4,104,main,0.08088546503087889,0.3247146085812112,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14/yoochoose_1_64_A11_seed14.json
+yoochoose,5,105,main,0.05905533000582262,0.36153798987206975,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15/yoochoose_1_64_A11_seed15.json
+yoochoose,6,106,main,0.06309528925774889,0.3681179162060401,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16/yoochoose_1_64_A11_seed16.json
+yoochoose,7,107,main,0.05899865407437456,0.34416275460952717,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17/yoochoose_1_64_A11_seed17.json
+yoochoose,8,108,main,0.07915167430349267,0.29328532727015244,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18/yoochoose_1_64_A11_seed18.json
+yoochoose,9,109,main,0.08099676631939103,0.322152855396172,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19/yoochoose_1_64_A11_seed19.json
+yoochoose,10,110,main,0.07564165604095739,0.30134567745312907,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20/yoochoose_1_64_A11_seed20.json
+yoochoose,1,101,M2TRec,0.02321986501835353,0.2969724119873988,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p101_m11/yoochoose_1_64_M2TRec_seed11.json
+yoochoose,2,102,M2TRec,0.06073533426303876,0.2727732917126533,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p102_m12/yoochoose_1_64_M2TRec_seed12.json
+yoochoose,3,103,M2TRec,0.014235010085536723,0.42651298325653814,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p103_m13/yoochoose_1_64_M2TRec_seed13.json
+yoochoose,4,104,M2TRec,0.08380923173905924,0.1565287693026829,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p104_m14/yoochoose_1_64_M2TRec_seed14.json
+yoochoose,5,105,M2TRec,0.04666497363588954,0.3219457777404544,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p105_m15/yoochoose_1_64_M2TRec_seed15.json
+yoochoose,6,106,M2TRec,0.03748287553983006,0.3567019926438737,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p106_m16/yoochoose_1_64_M2TRec_seed16.json
+yoochoose,7,107,M2TRec,0.06363815905273425,0.23379710474548446,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p107_m17/yoochoose_1_64_M2TRec_seed17.json
+yoochoose,8,108,M2TRec,0.02860178401226762,0.2359202817102375,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p108_m18/yoochoose_1_64_M2TRec_seed18.json
+yoochoose,9,109,M2TRec,0.07187404678351297,0.2421701904074427,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p109_m19/yoochoose_1_64_M2TRec_seed19.json
+yoochoose,10,110,M2TRec,0.0740374690369328,0.2536171242644736,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p110_m20/yoochoose_1_64_M2TRec_seed20.json
+yoochoose,1,101,SR-GNN,0.0,0.5526651364447845,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11/yoochoose_1_64_A1_seed11.json
+yoochoose,2,102,SR-GNN,0.0,0.5376681028854942,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12/yoochoose_1_64_A1_seed12.json
+yoochoose,3,103,SR-GNN,0.0,0.5625808119989656,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13/yoochoose_1_64_A1_seed13.json
+yoochoose,4,104,SR-GNN,0.0,0.5454305335446381,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14/yoochoose_1_64_A1_seed14.json
+yoochoose,5,105,SR-GNN,0.0,0.5392438070404172,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15/yoochoose_1_64_A1_seed15.json
+yoochoose,6,106,SR-GNN,0.0,0.5470293853458231,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16/yoochoose_1_64_A1_seed16.json
+yoochoose,7,107,SR-GNN,0.0,0.5437355286853615,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17/yoochoose_1_64_A1_seed17.json
+yoochoose,8,108,SR-GNN,0.0,0.5386243386243387,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18/yoochoose_1_64_A1_seed18.json
+yoochoose,9,109,SR-GNN,0.0,0.5382606424653956,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19/yoochoose_1_64_A1_seed19.json
+yoochoose,10,110,SR-GNN,0.0,0.5368283093053735,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20/yoochoose_1_64_A1_seed20.json
+yoochoose,1,101,secondary,0.013441237228200993,0.5397145342357934,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11/yoochoose_1_64_A11_seed11.json
+yoochoose,2,102,secondary,0.02405574369860084,0.5220986527852399,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12/yoochoose_1_64_A11_seed12.json
+yoochoose,3,103,secondary,0.023280831345347475,0.5408415090339063,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13/yoochoose_1_64_A11_seed13.json
+yoochoose,4,104,secondary,0.024551870825162747,0.5337247804420093,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14/yoochoose_1_64_A11_seed14.json
+yoochoose,5,105,secondary,0.012698749925027297,0.5138379421299891,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15/yoochoose_1_64_A11_seed15.json
+yoochoose,6,106,secondary,0.023922666779809636,0.527891118714385,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16/yoochoose_1_64_A11_seed16.json
+yoochoose,7,107,secondary,0.013507347134398573,0.5260508141540153,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17/yoochoose_1_64_A11_seed17.json
+yoochoose,8,108,secondary,0.021346509861520944,0.5221255755269361,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18/yoochoose_1_64_A11_seed18.json
+yoochoose,9,109,secondary,0.02237869540151503,0.5188928168445387,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19/yoochoose_1_64_A11_seed19.json
+yoochoose,10,110,secondary,0.013717246177094019,0.5287740126908822,/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20/yoochoose_1_64_A11_seed20.json
+yoochoose,1,101,CatPop,0.0,0.061846467737821986,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,2,102,CatPop,0.0,0.05901553727640684,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,3,103,CatPop,0.0,0.06516679596586501,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,4,104,CatPop,0.0,0.05890121500264131,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,5,105,CatPop,0.0,0.06492829204693612,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,6,106,CatPop,0.0,0.041190812267419476,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,7,107,CatPop,0.0,0.061358374067404166,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,8,108,CatPop,0.0,0.06322751322751323,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,9,109,CatPop,0.0,0.06646644032384434,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,10,110,CatPop,0.0,0.05596330275229358,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,1,101,CatPop-Rand (suppl.),0.02085578020027887,0.020340585254427116,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,2,102,CatPop-Rand (suppl.),0.02122447299077734,0.02019860124775059,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,3,103,CatPop-Rand (suppl.),0.019766830294530156,0.02040678652140183,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,4,104,CatPop-Rand (suppl.),0.020289552130289372,0.020136400698224585,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,5,105,CatPop-Rand (suppl.),0.020195608897608266,0.020314891446063153,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,6,106,CatPop-Rand (suppl.),0.02061994843924192,0.020231367057392646,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,7,107,CatPop-Rand (suppl.),0.019317153296905906,0.020462578718358857,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,8,108,CatPop-Rand (suppl.),0.021903936959587908,0.020233063031976077,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,9,109,CatPop-Rand (suppl.),0.02108901785431136,0.020229626307243356,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,10,110,CatPop-Rand (suppl.),0.020360335734499614,0.020239757251125423,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,1,101,SR-GNN + CatMean,0.0,0.5526651364447845,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,2,102,SR-GNN + CatMean,0.0,0.5376681028854942,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,3,103,SR-GNN + CatMean,0.0,0.5625808119989656,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,4,104,SR-GNN + CatMean,0.0,0.5454305335446381,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,5,105,SR-GNN + CatMean,0.0,0.5392438070404172,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,6,106,SR-GNN + CatMean,0.0,0.5470293853458231,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,7,107,SR-GNN + CatMean,0.0,0.5437355286853615,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,8,108,SR-GNN + CatMean,0.0,0.5386243386243387,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,9,109,SR-GNN + CatMean,0.0,0.5382606424653956,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,10,110,SR-GNN + CatMean,0.0,0.5368283093053735,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,1,101,SessCat,0.0,0.09219055513049391,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,2,102,SessCat,0.0,0.0941282897804637,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,3,103,SessCat,0.0,0.09686126196017585,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,4,104,SessCat,0.0,0.09072900158478606,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,5,105,SessCat,0.0,0.09545849630595395,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,6,106,SessCat,0.0,0.07834870121537643,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,7,107,SessCat,0.0,0.09196609781894063,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,8,108,SessCat,0.0,0.1000220458553792,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,9,109,SessCat,0.0,0.10263776442935492,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+yoochoose,10,110,SessCat,0.0,0.09410410035573863,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,1,101,main,0.015052888396901786,0.06286911943357133,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11/cellphones_A11_seed11.json
+cellphones,2,102,main,0.011472456738202848,0.07400449520117748,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12/cellphones_A11_seed12.json
+cellphones,3,103,main,0.027197078113943687,0.05661842594011837,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13/cellphones_A11_seed13.json
+cellphones,4,104,main,0.02706233626621793,0.05824624560924502,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14/cellphones_A11_seed14.json
+cellphones,5,105,main,0.01737225275523738,0.06932895964387939,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15/cellphones_A11_seed15.json
+cellphones,6,106,main,0.010383001829896375,0.0678331941302791,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16/cellphones_A11_seed16.json
+cellphones,7,107,main,0.012508523794897985,0.0594759642186259,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17/cellphones_A11_seed17.json
+cellphones,8,108,main,0.01418215362390611,0.0650209733780982,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18/cellphones_A11_seed18.json
+cellphones,9,109,main,0.01856090827488651,0.04843199177968325,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19/cellphones_A11_seed19.json
+cellphones,10,110,main,0.026892922613239393,0.07124228008043125,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20/cellphones_A11_seed20.json
+cellphones,1,101,M2TRec,0.006197791003935662,0.0396348502251761,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p101_m11/cellphones_M2TRec_seed11.json
+cellphones,2,102,M2TRec,0.005887770355198355,0.04006344016738462,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p102_m12/cellphones_M2TRec_seed12.json
+cellphones,3,103,M2TRec,0.004957908240092329,0.02517114856133468,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p103_m13/cellphones_M2TRec_seed13.json
+cellphones,4,104,M2TRec,0.008360993569862186,0.054766797504387524,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p104_m14/cellphones_M2TRec_seed14.json
+cellphones,5,105,M2TRec,0.005505447699013062,0.03098566270323946,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p105_m15/cellphones_M2TRec_seed15.json
+cellphones,6,106,M2TRec,0.006656691772018103,0.05700370086613963,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p106_m16/cellphones_M2TRec_seed16.json
+cellphones,7,107,M2TRec,0.005788847083668165,0.046449942581246295,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p107_m17/cellphones_M2TRec_seed17.json
+cellphones,8,108,M2TRec,0.008706070876692971,0.02969110965945005,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p108_m18/cellphones_M2TRec_seed18.json
+cellphones,9,109,M2TRec,0.011999534200748174,0.0340425566903584,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p109_m19/cellphones_M2TRec_seed19.json
+cellphones,10,110,M2TRec,0.004559850389053359,0.04334758506371142,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p110_m20/cellphones_M2TRec_seed20.json
+cellphones,1,101,SR-GNN,0.0,0.10378912685337727,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11/cellphones_A1_seed11.json
+cellphones,2,102,SR-GNN,0.0,0.11784808731121155,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12/cellphones_A1_seed12.json
+cellphones,3,103,SR-GNN,0.0,0.10312797269319009,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13/cellphones_A1_seed13.json
+cellphones,4,104,SR-GNN,0.0,0.09849963745886553,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14/cellphones_A1_seed14.json
+cellphones,5,105,SR-GNN,0.0,0.11480548558634202,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15/cellphones_A1_seed15.json
+cellphones,6,106,SR-GNN,0.0,0.1156198798470781,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16/cellphones_A1_seed16.json
+cellphones,7,107,SR-GNN,0.0,0.10639349664945623,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17/cellphones_A1_seed17.json
+cellphones,8,108,SR-GNN,0.0,0.11002894033837934,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18/cellphones_A1_seed18.json
+cellphones,9,109,SR-GNN,0.0,0.0961549224827895,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19/cellphones_A1_seed19.json
+cellphones,10,110,SR-GNN,0.0,0.12084159506499229,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20/cellphones_A1_seed20.json
+cellphones,1,101,secondary,0.0017553114098409555,0.10078643355873676,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11/cellphones_A11_seed11.json
+cellphones,2,102,secondary,0.0019264629719060837,0.12026324694050292,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12/cellphones_A11_seed12.json
+cellphones,3,103,secondary,0.014925527231244252,0.10685955578595409,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13/cellphones_A11_seed13.json
+cellphones,4,104,secondary,0.0026109708522198466,0.09264131160371036,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14/cellphones_A11_seed14.json
+cellphones,5,105,secondary,0.0030500391843326594,0.11482125284580942,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15/cellphones_A11_seed15.json
+cellphones,6,106,secondary,0.004052688012981963,0.11247689161410669,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16/cellphones_A11_seed16.json
+cellphones,7,107,secondary,0.0010924864495011053,0.10919966916293984,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17/cellphones_A11_seed17.json
+cellphones,8,108,secondary,0.0021497917789899132,0.10923729946931247,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18/cellphones_A11_seed18.json
+cellphones,9,109,secondary,0.0068166765771768695,0.09699416250918805,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19/cellphones_A11_seed19.json
+cellphones,10,110,secondary,0.0011541742925096716,0.11440045242837554,/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20/cellphones_A11_seed20.json
+cellphones,1,101,CatPop,0.0,0.004771913878316196,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,2,102,CatPop,0.0,0.001653621430933745,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,3,103,CatPop,0.0,0.0038050472833081527,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,4,104,CatPop,0.0,0.004573595850298399,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,5,105,CatPop,0.0,0.004701931150293871,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,6,106,CatPop,0.0,0.004041507373020207,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,7,107,CatPop,0.0,0.004394155772822147,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,8,108,CatPop,0.0,0.0032836153161175424,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,9,109,CatPop,0.0,0.00444954385179381,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,10,110,CatPop,0.0,0.0014320334875523243,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,1,101,CatPop-Rand (suppl.),0.0006557931924435701,0.0006882972532910084,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,2,102,CatPop-Rand (suppl.),0.0007307850615479232,0.000680581247402417,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,3,103,CatPop-Rand (suppl.),0.0006644561765833045,0.0006859300313417323,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,4,104,CatPop-Rand (suppl.),0.0006300385382624849,0.0006858584972329897,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,5,105,CatPop-Rand (suppl.),0.0006422318955289897,0.0006932889111198891,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,6,106,CatPop-Rand (suppl.),0.0006386725444473319,0.0006877619696584069,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,7,107,CatPop-Rand (suppl.),0.0006258783116113602,0.0006814422675978074,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,8,108,CatPop-Rand (suppl.),0.0007803288033731493,0.0006769525209533865,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,9,109,CatPop-Rand (suppl.),0.0006234602802794718,0.0006628770949533148,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,10,110,CatPop-Rand (suppl.),0.0006449358687153371,0.0006864182204627209,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,1,101,SR-GNN + CatMean,0.0,0.10378912685337727,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,2,102,SR-GNN + CatMean,0.0,0.11784808731121155,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,3,103,SR-GNN + CatMean,0.0,0.10312797269319009,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,4,104,SR-GNN + CatMean,0.0,0.09849963745886553,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,5,105,SR-GNN + CatMean,0.0,0.11480548558634202,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,6,106,SR-GNN + CatMean,0.0,0.1156198798470781,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,7,107,SR-GNN + CatMean,0.0,0.10639349664945623,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,8,108,SR-GNN + CatMean,0.0,0.11002894033837934,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,9,109,SR-GNN + CatMean,0.0,0.0961549224827895,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,10,110,SR-GNN + CatMean,0.0,0.12084159506499229,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,1,101,SessCat,0.0,0.024495824575356474,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,2,102,SessCat,0.0002826455624646693,0.03492815933561166,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,3,103,SessCat,0.0,0.024190028537854624,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,4,104,SessCat,0.0,0.021194712476992582,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,5,105,SessCat,0.0,0.02427465248623939,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,6,106,SessCat,0.0,0.03574549426542873,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,7,107,SessCat,0.0,0.03586729649566077,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,8,108,SessCat,0.0002764722145424385,0.03671341644404868,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,9,109,SessCat,0.0,0.023413742280927595,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv
+cellphones,10,110,SessCat,0.0,0.03322593082176691,/home/ds_server/catprocl_v4/local_machine/CatPro-CL/revision/g3/analysis/heuristics_values.csv

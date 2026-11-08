@@ -1,0 +1,2393 @@
+{
+ "evaluator": "tieaware@1.0",
+ "K": 20,
+ "summary": [
+  {
+   "cp_variant": "scold",
+   "dataset": "retailrocket",
+   "tie_policy": "tie_aware_expected",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.675081552745691,
+   "S_full_std": 0.0021908729643556227,
+   "S_mask_mean": 0.675081552745691,
+   "S_mask_std": 0.0021908729643556227,
+   "C_full_mean": 0.19455222358274366,
+   "C_full_std": 0.011529787006567436,
+   "C_mask_mean": 0.6897443533928247,
+   "C_mask_std": 0.0021619013643910338,
+   "gap_mean": 0.48052932916294744,
+   "gap_std": 0.012508347694430258,
+   "rep_mean": -0.014662800647133534,
+   "rep_std": 0.0032293702363837043,
+   "comp_cp_mean": 0.4951921298100809,
+   "comp_cp_std": 0.010889074562271771,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.030513851615832,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "retailrocket",
+   "tie_policy": "optimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.675081552745691,
+   "S_full_std": 0.0021908729643556227,
+   "S_mask_mean": 0.675081552745691,
+   "S_mask_std": 0.0021908729643556227,
+   "C_full_mean": 0.19455222358274366,
+   "C_full_std": 0.011529787006567436,
+   "C_mask_mean": 0.6897443533928247,
+   "C_mask_std": 0.0021619013643910338,
+   "gap_mean": 0.48052932916294744,
+   "gap_std": 0.012508347694430258,
+   "rep_mean": -0.014662800647133534,
+   "rep_std": 0.0032293702363837043,
+   "comp_cp_mean": 0.4951921298100809,
+   "comp_cp_std": 0.010889074562271771,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.030513851615832,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "retailrocket",
+   "tie_policy": "pessimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.675081552745691,
+   "S_full_std": 0.0021908729643556227,
+   "S_mask_mean": 0.675081552745691,
+   "S_mask_std": 0.0021908729643556227,
+   "C_full_mean": 0.19455222358274366,
+   "C_full_std": 0.011529787006567436,
+   "C_mask_mean": 0.6897443533928247,
+   "C_mask_std": 0.0021619013643910338,
+   "gap_mean": 0.48052932916294744,
+   "gap_std": 0.012508347694430258,
+   "rep_mean": -0.014662800647133534,
+   "rep_std": 0.0032293702363837043,
+   "comp_cp_mean": 0.4951921298100809,
+   "comp_cp_std": 0.010889074562271771,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.030513851615832,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19;retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "diginetica",
+   "tie_policy": "tie_aware_expected",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.4568169245294954,
+   "S_full_std": 0.003293094622726291,
+   "S_mask_mean": 0.4568169245294954,
+   "S_mask_std": 0.003293094622726291,
+   "C_full_mean": 0.05093904938550418,
+   "C_full_std": 0.004934704801328793,
+   "C_mask_mean": 0.46289220120003777,
+   "C_mask_std": 0.004315490179715112,
+   "gap_mean": 0.40587787514399115,
+   "gap_std": 0.005711947531007198,
+   "rep_mean": -0.006075276670542423,
+   "rep_std": 0.004252502858200795,
+   "comp_cp_mean": 0.41195315181453357,
+   "comp_cp_std": 0.006456582659283863,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.0149682380898124,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p101_m11;diginetica_A1_corrected_l0.00_r0.00_s0.00_p102_m12;diginetica_A1_corrected_l0.00_r0.00_s0.00_p103_m13;diginetica_A1_corrected_l0.00_r0.00_s0.00_p104_m14;diginetica_A1_corrected_l0.00_r0.00_s0.00_p105_m15;diginetica_A1_corrected_l0.00_r0.00_s0.00_p106_m16;diginetica_A1_corrected_l0.00_r0.00_s0.00_p107_m17;diginetica_A1_corrected_l0.00_r0.00_s0.00_p108_m18;diginetica_A1_corrected_l0.00_r0.00_s0.00_p109_m19;diginetica_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11;diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12;diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13;diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14;diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15;diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16;diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17;diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18;diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19;diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "diginetica",
+   "tie_policy": "optimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.4568169245294954,
+   "S_full_std": 0.003293094622726291,
+   "S_mask_mean": 0.4568169245294954,
+   "S_mask_std": 0.003293094622726291,
+   "C_full_mean": 0.05093904938550418,
+   "C_full_std": 0.004934704801328793,
+   "C_mask_mean": 0.46289220120003777,
+   "C_mask_std": 0.004315490179715112,
+   "gap_mean": 0.40587787514399115,
+   "gap_std": 0.005711947531007198,
+   "rep_mean": -0.006075276670542423,
+   "rep_std": 0.004252502858200795,
+   "comp_cp_mean": 0.41195315181453357,
+   "comp_cp_std": 0.006456582659283863,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.0149682380898124,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p101_m11;diginetica_A1_corrected_l0.00_r0.00_s0.00_p102_m12;diginetica_A1_corrected_l0.00_r0.00_s0.00_p103_m13;diginetica_A1_corrected_l0.00_r0.00_s0.00_p104_m14;diginetica_A1_corrected_l0.00_r0.00_s0.00_p105_m15;diginetica_A1_corrected_l0.00_r0.00_s0.00_p106_m16;diginetica_A1_corrected_l0.00_r0.00_s0.00_p107_m17;diginetica_A1_corrected_l0.00_r0.00_s0.00_p108_m18;diginetica_A1_corrected_l0.00_r0.00_s0.00_p109_m19;diginetica_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11;diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12;diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13;diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14;diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15;diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16;diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17;diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18;diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19;diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "diginetica",
+   "tie_policy": "pessimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.4568169245294954,
+   "S_full_std": 0.003293094622726291,
+   "S_mask_mean": 0.4568169245294954,
+   "S_mask_std": 0.003293094622726291,
+   "C_full_mean": 0.05093904938550418,
+   "C_full_std": 0.004934704801328793,
+   "C_mask_mean": 0.46289220120003777,
+   "C_mask_std": 0.004315490179715112,
+   "gap_mean": 0.40587787514399115,
+   "gap_std": 0.005711947531007198,
+   "rep_mean": -0.006075276670542423,
+   "rep_std": 0.004252502858200795,
+   "comp_cp_mean": 0.41195315181453357,
+   "comp_cp_std": 0.006456582659283863,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.0149682380898124,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p101_m11;diginetica_A1_corrected_l0.00_r0.00_s0.00_p102_m12;diginetica_A1_corrected_l0.00_r0.00_s0.00_p103_m13;diginetica_A1_corrected_l0.00_r0.00_s0.00_p104_m14;diginetica_A1_corrected_l0.00_r0.00_s0.00_p105_m15;diginetica_A1_corrected_l0.00_r0.00_s0.00_p106_m16;diginetica_A1_corrected_l0.00_r0.00_s0.00_p107_m17;diginetica_A1_corrected_l0.00_r0.00_s0.00_p108_m18;diginetica_A1_corrected_l0.00_r0.00_s0.00_p109_m19;diginetica_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11;diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12;diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13;diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14;diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15;diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16;diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17;diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18;diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19;diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "yoochoose",
+   "tie_policy": "tie_aware_expected",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.6583342303361152,
+   "S_full_std": 0.009221095981499897,
+   "S_mask_mean": 0.6583342303361152,
+   "S_mask_std": 0.009221095981499897,
+   "C_full_mean": 0.3743941032175429,
+   "C_full_std": 0.040359055573759704,
+   "C_mask_mean": 0.66729383148821,
+   "C_mask_std": 0.010344872678139945,
+   "gap_mean": 0.28394012711857236,
+   "gap_std": 0.039170789514043756,
+   "rep_mean": -0.008959601152094631,
+   "rep_std": 0.002876956326599822,
+   "comp_cp_mean": 0.29289972827066696,
+   "comp_cp_std": 0.038714643468961515,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.0315545437096783,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "yoochoose",
+   "tie_policy": "optimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.6583342303361152,
+   "S_full_std": 0.009221095981499897,
+   "S_mask_mean": 0.6583342303361152,
+   "S_mask_std": 0.009221095981499897,
+   "C_full_mean": 0.3743941032175429,
+   "C_full_std": 0.040359055573759704,
+   "C_mask_mean": 0.66729383148821,
+   "C_mask_std": 0.010344872678139945,
+   "gap_mean": 0.28394012711857236,
+   "gap_std": 0.039170789514043756,
+   "rep_mean": -0.008959601152094631,
+   "rep_std": 0.002876956326599822,
+   "comp_cp_mean": 0.29289972827066696,
+   "comp_cp_std": 0.038714643468961515,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.0315545437096783,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "yoochoose",
+   "tie_policy": "pessimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.6583342303361152,
+   "S_full_std": 0.009221095981499897,
+   "S_mask_mean": 0.6583342303361152,
+   "S_mask_std": 0.009221095981499897,
+   "C_full_mean": 0.3743941032175429,
+   "C_full_std": 0.040359055573759704,
+   "C_mask_mean": 0.66729383148821,
+   "C_mask_std": 0.010344872678139945,
+   "gap_mean": 0.28394012711857236,
+   "gap_std": 0.039170789514043756,
+   "rep_mean": -0.008959601152094631,
+   "rep_std": 0.002876956326599822,
+   "comp_cp_mean": 0.29289972827066696,
+   "comp_cp_std": 0.038714643468961515,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.0315545437096783,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19;yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "cellphones",
+   "tie_policy": "tie_aware_expected",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.13565607733508483,
+   "S_full_std": 0.009801558691567607,
+   "S_mask_mean": 0.13565607733508483,
+   "S_mask_std": 0.009801558691567607,
+   "C_full_mean": 0.07448523031114136,
+   "C_full_std": 0.010058324152308076,
+   "C_mask_mean": 0.13178908581136717,
+   "C_mask_std": 0.010376310237572153,
+   "gap_mean": 0.06117084702394343,
+   "gap_std": 0.003899393406412057,
+   "rep_mean": 0.003866991523717625,
+   "rep_std": 0.0025130265255541803,
+   "comp_cp_mean": 0.057303855500225806,
+   "comp_cp_std": 0.004726020522534455,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 0.936783750563336,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11;cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12;cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13;cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14;cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15;cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16;cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17;cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18;cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19;cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11;cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12;cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13;cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14;cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15;cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16;cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17;cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18;cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19;cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "cellphones",
+   "tie_policy": "optimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.13565607733508483,
+   "S_full_std": 0.009801558691567607,
+   "S_mask_mean": 0.13565607733508483,
+   "S_mask_std": 0.009801558691567607,
+   "C_full_mean": 0.07448523031114136,
+   "C_full_std": 0.010058324152308076,
+   "C_mask_mean": 0.13178908581136717,
+   "C_mask_std": 0.010376310237572153,
+   "gap_mean": 0.06117084702394343,
+   "gap_std": 0.003899393406412057,
+   "rep_mean": 0.003866991523717625,
+   "rep_std": 0.0025130265255541803,
+   "comp_cp_mean": 0.057303855500225806,
+   "comp_cp_std": 0.004726020522534455,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 0.936783750563336,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11;cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12;cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13;cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14;cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15;cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16;cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17;cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18;cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19;cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11;cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12;cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13;cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14;cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15;cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16;cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17;cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18;cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19;cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scold",
+   "dataset": "cellphones",
+   "tie_policy": "pessimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.13565607733508483,
+   "S_full_std": 0.009801558691567607,
+   "S_mask_mean": 0.13565607733508483,
+   "S_mask_std": 0.009801558691567607,
+   "C_full_mean": 0.07448523031114136,
+   "C_full_std": 0.010058324152308076,
+   "C_mask_mean": 0.13178908581136717,
+   "C_mask_std": 0.010376310237572153,
+   "gap_mean": 0.06117084702394343,
+   "gap_std": 0.003899393406412057,
+   "rep_mean": 0.003866991523717625,
+   "rep_std": 0.0025130265255541803,
+   "comp_cp_mean": 0.057303855500225806,
+   "comp_cp_std": 0.004726020522534455,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 0.936783750563336,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11;cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12;cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13;cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14;cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15;cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16;cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17;cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18;cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19;cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11;cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12;cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13;cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14;cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15;cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16;cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17;cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18;cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19;cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scon90",
+   "dataset": "retailrocket",
+   "tie_policy": "tie_aware_expected",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.675081552745691,
+   "S_full_std": 0.0021908729643556227,
+   "S_mask_mean": 0.675081552745691,
+   "S_mask_std": 0.0021908729643556227,
+   "C_full_mean": 0.6274002322647394,
+   "C_full_std": 0.014690440674516804,
+   "C_mask_mean": 0.6882207117144091,
+   "C_mask_std": 0.0015813740874481826,
+   "gap_mean": 0.047681320480951604,
+   "gap_std": 0.01641203664071373,
+   "rep_mean": -0.013139158968718001,
+   "rep_std": 0.0017549533518533091,
+   "comp_cp_mean": 0.060820479449669604,
+   "comp_cp_std": 0.015277653812337196,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.2755619776504934,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scon90",
+   "dataset": "retailrocket",
+   "tie_policy": "optimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.675081552745691,
+   "S_full_std": 0.0021908729643556227,
+   "S_mask_mean": 0.675081552745691,
+   "S_mask_std": 0.0021908729643556227,
+   "C_full_mean": 0.6274002322647394,
+   "C_full_std": 0.014690440674516804,
+   "C_mask_mean": 0.6882207117144091,
+   "C_mask_std": 0.0015813740874481826,
+   "gap_mean": 0.047681320480951604,
+   "gap_std": 0.01641203664071373,
+   "rep_mean": -0.013139158968718001,
+   "rep_std": 0.0017549533518533091,
+   "comp_cp_mean": 0.060820479449669604,
+   "comp_cp_std": 0.015277653812337196,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.2755619776504934,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scon90",
+   "dataset": "retailrocket",
+   "tie_policy": "pessimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.675081552745691,
+   "S_full_std": 0.0021908729643556227,
+   "S_mask_mean": 0.675081552745691,
+   "S_mask_std": 0.0021908729643556227,
+   "C_full_mean": 0.6274002322647394,
+   "C_full_std": 0.014690440674516804,
+   "C_mask_mean": 0.6882207117144091,
+   "C_mask_std": 0.0015813740874481826,
+   "gap_mean": 0.047681320480951604,
+   "gap_std": 0.01641203664071373,
+   "rep_mean": -0.013139158968718001,
+   "rep_std": 0.0017549533518533091,
+   "comp_cp_mean": 0.060820479449669604,
+   "comp_cp_std": 0.015277653812337196,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.2755619776504934,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19;retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19;retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scon90",
+   "dataset": "yoochoose",
+   "tie_policy": "tie_aware_expected",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.6583342303361152,
+   "S_full_std": 0.009221095981499897,
+   "S_mask_mean": 0.6583342303361152,
+   "S_mask_std": 0.009221095981499897,
+   "C_full_mean": 0.6339678032532906,
+   "C_full_std": 0.008491323514369693,
+   "C_mask_mean": 0.6581982339515645,
+   "C_mask_std": 0.009684015012125654,
+   "gap_mean": 0.02436642708282466,
+   "gap_std": 0.006439407000249756,
+   "rep_mean": 0.0001359963845507739,
+   "rep_std": 0.0022146639687788128,
+   "comp_cp_mean": 0.024230430698273887,
+   "comp_cp_std": 0.005806258165855257,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 0.9944186981501841,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scon90",
+   "dataset": "yoochoose",
+   "tie_policy": "optimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.6583342303361152,
+   "S_full_std": 0.009221095981499897,
+   "S_mask_mean": 0.6583342303361152,
+   "S_mask_std": 0.009221095981499897,
+   "C_full_mean": 0.6339678032532906,
+   "C_full_std": 0.008491323514369693,
+   "C_mask_mean": 0.6581982339515645,
+   "C_mask_std": 0.009684015012125654,
+   "gap_mean": 0.02436642708282466,
+   "gap_std": 0.006439407000249756,
+   "rep_mean": 0.0001359963845507739,
+   "rep_std": 0.0022146639687788128,
+   "comp_cp_mean": 0.024230430698273887,
+   "comp_cp_std": 0.005806258165855257,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 0.9944186981501841,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scon90",
+   "dataset": "yoochoose",
+   "tie_policy": "pessimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.6583342303361152,
+   "S_full_std": 0.009221095981499897,
+   "S_mask_mean": 0.6583342303361152,
+   "S_mask_std": 0.009221095981499897,
+   "C_full_mean": 0.6339678032532906,
+   "C_full_std": 0.008491323514369693,
+   "C_mask_mean": 0.6581982339515645,
+   "C_mask_std": 0.009684015012125654,
+   "gap_mean": 0.02436642708282466,
+   "gap_std": 0.006439407000249756,
+   "rep_mean": 0.0001359963845507739,
+   "rep_std": 0.0022146639687788128,
+   "comp_cp_mean": 0.024230430698273887,
+   "comp_cp_std": 0.005806258165855257,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 0.9944186981501841,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19;yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19;yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scon90",
+   "dataset": "cellphones",
+   "tie_policy": "tie_aware_expected",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.13565607733508483,
+   "S_full_std": 0.009801558691567607,
+   "S_mask_mean": 0.13565607733508483,
+   "S_mask_std": 0.009801558691567607,
+   "C_full_mean": 0.13349252240452025,
+   "C_full_std": 0.010340727261105466,
+   "C_mask_mean": 0.13658750725171262,
+   "C_mask_std": 0.00982456199094214,
+   "gap_mean": 0.002163554930564561,
+   "gap_std": 0.00408598946108714,
+   "rep_mean": -0.000931429916627842,
+   "rep_std": 0.0036917253193603397,
+   "comp_cp_mean": 0.003094984847192403,
+   "comp_cp_std": 0.0013649144920989936,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.4305090217352574,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11;cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12;cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13;cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14;cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15;cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16;cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17;cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18;cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19;cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11;cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12;cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13;cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14;cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15;cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16;cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17;cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18;cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19;cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scon90",
+   "dataset": "cellphones",
+   "tie_policy": "optimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.13565607733508483,
+   "S_full_std": 0.009801558691567607,
+   "S_mask_mean": 0.13565607733508483,
+   "S_mask_std": 0.009801558691567607,
+   "C_full_mean": 0.13349252240452025,
+   "C_full_std": 0.010340727261105466,
+   "C_mask_mean": 0.13658750725171262,
+   "C_mask_std": 0.00982456199094214,
+   "gap_mean": 0.002163554930564561,
+   "gap_std": 0.00408598946108714,
+   "rep_mean": -0.000931429916627842,
+   "rep_std": 0.0036917253193603397,
+   "comp_cp_mean": 0.003094984847192403,
+   "comp_cp_std": 0.0013649144920989936,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.4305090217352574,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11;cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12;cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13;cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14;cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15;cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16;cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17;cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18;cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19;cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11;cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12;cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13;cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14;cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15;cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16;cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17;cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18;cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19;cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20"
+  },
+  {
+   "cp_variant": "scon90",
+   "dataset": "cellphones",
+   "tie_policy": "pessimistic",
+   "sigma": 0,
+   "n_seeds": 10,
+   "seeds": "11,12,13,14,15,16,17,18,19,20",
+   "branch": "corrected",
+   "split": "partition seeds 101;102;103;104;105;106;107;108;109;110",
+   "evaluator": "tieaware@1.0",
+   "S_full_mean": 0.13565607733508483,
+   "S_full_std": 0.009801558691567607,
+   "S_mask_mean": 0.13565607733508483,
+   "S_mask_std": 0.009801558691567607,
+   "C_full_mean": 0.13349252240452025,
+   "C_full_std": 0.010340727261105466,
+   "C_mask_mean": 0.13658750725171262,
+   "C_mask_std": 0.00982456199094214,
+   "gap_mean": 0.002163554930564561,
+   "gap_std": 0.00408598946108714,
+   "rep_mean": -0.000931429916627842,
+   "rep_std": 0.0036917253193603397,
+   "comp_cp_mean": 0.003094984847192403,
+   "comp_cp_std": 0.0013649144920989936,
+   "comp_srgnn_mean": 0.0,
+   "comp_srgnn_std": 0.0,
+   "competition_share_of_gap": 1.4305090217352574,
+   "srgnn_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20_best.pt",
+   "cp_ckpt_paths": "/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19_best.pt;/home/ds_server/catprocl_v4/checkpoints/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20_best.pt",
+   "unit": "partition",
+   "n_partitions": 10,
+   "partitions": "1;2;3;4;5;6;7;8;9;10",
+   "srgnn_run_stems": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11;cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12;cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13;cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14;cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15;cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16;cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17;cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18;cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19;cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "cp_run_stems": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11;cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12;cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13;cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14;cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15;cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16;cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17;cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18;cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19;cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20"
+  }
+ ],
+ "run_json_checks": [
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p101_m11/retailrocket_A1_seed11.json",
+   "expected": [
+    0.5773846877941637,
+    0.0
+   ],
+   "got": [
+    0.5773846877941637,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11/retailrocket_A11_seed11.json",
+   "expected": [
+    0.2341635761901579,
+    0.4415800490236866
+   ],
+   "got": [
+    0.2341635761901579,
+    0.4415800490236866
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11/retailrocket_A11_seed11.json",
+   "expected": [
+    0.5654330071981535,
+    0.12143875659640833
+   ],
+   "got": [
+    0.5654330071981535,
+    0.12143875659640833
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p102_m12/retailrocket_A1_seed12.json",
+   "expected": [
+    0.5786242719974815,
+    0.0
+   ],
+   "got": [
+    0.5786242719974815,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12/retailrocket_A11_seed12.json",
+   "expected": [
+    0.23084980344598735,
+    0.46234472141806343
+   ],
+   "got": [
+    0.23084980344598735,
+    0.46234472141806343
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12/retailrocket_A11_seed12.json",
+   "expected": [
+    0.5613388592399597,
+    0.14147202312785062
+   ],
+   "got": [
+    0.5613388592399597,
+    0.14147202312785062
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p103_m13/retailrocket_A1_seed13.json",
+   "expected": [
+    0.5833333333333334,
+    0.0
+   ],
+   "got": [
+    0.5833333333333334,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13/retailrocket_A11_seed13.json",
+   "expected": [
+    0.24040134130891938,
+    0.4398052521799709
+   ],
+   "got": [
+    0.24040134130891938,
+    0.4398052521799709
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13/retailrocket_A11_seed13.json",
+   "expected": [
+    0.5604906311198968,
+    0.11663677094016361
+   ],
+   "got": [
+    0.5604906311198968,
+    0.11663677094016361
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p104_m14/retailrocket_A1_seed14.json",
+   "expected": [
+    0.5748462872457828,
+    0.0
+   ],
+   "got": [
+    0.5748462872457828,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14/retailrocket_A11_seed14.json",
+   "expected": [
+    0.2322271181209448,
+    0.45151674140725123
+   ],
+   "got": [
+    0.2322271181209448,
+    0.45151674140725123
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14/retailrocket_A11_seed14.json",
+   "expected": [
+    0.5700301733149025,
+    0.10566908919501433
+   ],
+   "got": [
+    0.5700301733149025,
+    0.10566908919501433
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p105_m15/retailrocket_A1_seed15.json",
+   "expected": [
+    0.5736590379066366,
+    0.0
+   ],
+   "got": [
+    0.5736590379066366,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15/retailrocket_A11_seed15.json",
+   "expected": [
+    0.23251795683884033,
+    0.44975260929259614
+   ],
+   "got": [
+    0.23251795683884033,
+    0.44975260929259614
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15/retailrocket_A11_seed15.json",
+   "expected": [
+    0.5659126010024185,
+    0.1385988520149751
+   ],
+   "got": [
+    0.5659126010024185,
+    0.1385988520149751
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p106_m16/retailrocket_A1_seed16.json",
+   "expected": [
+    0.5794220287809277,
+    0.0
+   ],
+   "got": [
+    0.5794220287809277,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16/retailrocket_A11_seed16.json",
+   "expected": [
+    0.2394608878308953,
+    0.44645541580970716
+   ],
+   "got": [
+    0.2394608878308953,
+    0.44645541580970716
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16/retailrocket_A11_seed16.json",
+   "expected": [
+    0.5527610723994617,
+    0.1300155519718947
+   ],
+   "got": [
+    0.5527610723994617,
+    0.1300155519718947
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p107_m17/retailrocket_A1_seed17.json",
+   "expected": [
+    0.5778270159056739,
+    0.0
+   ],
+   "got": [
+    0.5778270159056739,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17/retailrocket_A11_seed17.json",
+   "expected": [
+    0.23797837624998205,
+    0.4563172465024048
+   ],
+   "got": [
+    0.23797837624998205,
+    0.4563172465024048
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17/retailrocket_A11_seed17.json",
+   "expected": [
+    0.5371043227648394,
+    0.17936593661843453
+   ],
+   "got": [
+    0.5371043227648394,
+    0.17936593661843453
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p108_m18/retailrocket_A1_seed18.json",
+   "expected": [
+    0.5788456227561447,
+    0.0
+   ],
+   "got": [
+    0.5788456227561447,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18/retailrocket_A11_seed18.json",
+   "expected": [
+    0.227769016254459,
+    0.447897080163525
+   ],
+   "got": [
+    0.227769016254459,
+    0.447897080163525
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18/retailrocket_A11_seed18.json",
+   "expected": [
+    0.5597187367711655,
+    0.12233446221161202
+   ],
+   "got": [
+    0.5597187367711655,
+    0.12233446221161202
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p109_m19/retailrocket_A1_seed19.json",
+   "expected": [
+    0.581778179389463,
+    0.0
+   ],
+   "got": [
+    0.581778179389463,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19/retailrocket_A11_seed19.json",
+   "expected": [
+    0.20654793165708824,
+    0.4485212041208056
+   ],
+   "got": [
+    0.20654793165708824,
+    0.4485212041208056
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19/retailrocket_A11_seed19.json",
+   "expected": [
+    0.5463251956123918,
+    0.12738780596513494
+   ],
+   "got": [
+    0.5463251956123918,
+    0.12738780596513494
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A1_corrected_l0.00_r0.00_s0.00_p110_m20/retailrocket_A1_seed20.json",
+   "expected": [
+    0.5814208506305318,
+    0.0
+   ],
+   "got": [
+    0.5814208506305318,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20/retailrocket_A11_seed20.json",
+   "expected": [
+    0.22679091194985365,
+    0.44434733816234445
+   ],
+   "got": [
+    0.22679091194985365,
+    0.44434733816234445
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20/retailrocket_A11_seed20.json",
+   "expected": [
+    0.5501372408928633,
+    0.15233634558685938
+   ],
+   "got": [
+    0.5501372408928633,
+    0.15233634558685938
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p101_m11/diginetica_A1_seed11.json",
+   "expected": [
+    0.3732791211926671,
+    0.0
+   ],
+   "got": [
+    0.3732791211926671,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11/diginetica_A11_seed11.json",
+   "expected": [
+    0.12204929837401202,
+    0.4312389719911711
+   ],
+   "got": [
+    0.12204929837401202,
+    0.4312389719911711
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p102_m12/diginetica_A1_seed12.json",
+   "expected": [
+    0.3719412724306688,
+    0.0
+   ],
+   "got": [
+    0.3719412724306688,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12/diginetica_A11_seed12.json",
+   "expected": [
+    0.12408770488985386,
+    0.4322273953964595
+   ],
+   "got": [
+    0.12408770488985386,
+    0.4322273953964595
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p103_m13/diginetica_A1_seed13.json",
+   "expected": [
+    0.37364352081707924,
+    0.0
+   ],
+   "got": [
+    0.37364352081707924,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13/diginetica_A11_seed13.json",
+   "expected": [
+    0.1256379569285098,
+    0.4205627153474609
+   ],
+   "got": [
+    0.1256379569285098,
+    0.4205627153474609
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p104_m14/diginetica_A1_seed14.json",
+   "expected": [
+    0.3669156883671291,
+    0.0
+   ],
+   "got": [
+    0.3669156883671291,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14/diginetica_A11_seed14.json",
+   "expected": [
+    0.12335944951326841,
+    0.4265886310160043
+   ],
+   "got": [
+    0.12335944951326841,
+    0.4265886310160043
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p105_m15/diginetica_A1_seed15.json",
+   "expected": [
+    0.38160691511973927,
+    0.0
+   ],
+   "got": [
+    0.38160691511973927,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15/diginetica_A11_seed15.json",
+   "expected": [
+    0.11949735738786053,
+    0.4331309335585453
+   ],
+   "got": [
+    0.11949735738786053,
+    0.4331309335585453
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p106_m16/diginetica_A1_seed16.json",
+   "expected": [
+    0.36861599829047653,
+    0.0
+   ],
+   "got": [
+    0.36861599829047653,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16/diginetica_A11_seed16.json",
+   "expected": [
+    0.1154925535336064,
+    0.4137749187272488
+   ],
+   "got": [
+    0.1154925535336064,
+    0.4137749187272488
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p107_m17/diginetica_A1_seed17.json",
+   "expected": [
+    0.3725992317541613,
+    0.0
+   ],
+   "got": [
+    0.3725992317541613,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17/diginetica_A11_seed17.json",
+   "expected": [
+    0.11390311918690477,
+    0.4172231145049124
+   ],
+   "got": [
+    0.11390311918690477,
+    0.4172231145049124
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p108_m18/diginetica_A1_seed18.json",
+   "expected": [
+    0.36779324055666,
+    0.0
+   ],
+   "got": [
+    0.36779324055666,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18/diginetica_A11_seed18.json",
+   "expected": [
+    0.13090108543732465,
+    0.44182828598416035
+   ],
+   "got": [
+    0.13090108543732465,
+    0.44182828598416035
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p109_m19/diginetica_A1_seed19.json",
+   "expected": [
+    0.3687719549788515,
+    0.0
+   ],
+   "got": [
+    0.3687719549788515,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19/diginetica_A11_seed19.json",
+   "expected": [
+    0.11792157161739238,
+    0.4231068114964668
+   ],
+   "got": [
+    0.11792157161739238,
+    0.4231068114964668
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A1_corrected_l0.00_r0.00_s0.00_p110_m20/diginetica_A1_seed20.json",
+   "expected": [
+    0.37154989384288745,
+    0.0
+   ],
+   "got": [
+    0.37154989384288745,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20/diginetica_A11_seed20.json",
+   "expected": [
+    0.11805354484815538,
+    0.4328213667960304
+   ],
+   "got": [
+    0.11805354484815538,
+    0.4328213667960304
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p101_m11/yoochoose_1_64_A1_seed11.json",
+   "expected": [
+    0.5526651364447845,
+    0.0
+   ],
+   "got": [
+    0.5526651364447845,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11/yoochoose_1_64_A11_seed11.json",
+   "expected": [
+    0.3357258980587912,
+    0.07927295377335325
+   ],
+   "got": [
+    0.3357258980587912,
+    0.07927295377335325
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11/yoochoose_1_64_A11_seed11.json",
+   "expected": [
+    0.5397145342357934,
+    0.013441237228200993
+   ],
+   "got": [
+    0.5397145342357934,
+    0.013441237228200993
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p102_m12/yoochoose_1_64_A1_seed12.json",
+   "expected": [
+    0.5376681028854942,
+    0.0
+   ],
+   "got": [
+    0.5376681028854942,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12/yoochoose_1_64_A11_seed12.json",
+   "expected": [
+    0.2660522873993023,
+    0.08613217362973978
+   ],
+   "got": [
+    0.2660522873993023,
+    0.08613217362973978
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12/yoochoose_1_64_A11_seed12.json",
+   "expected": [
+    0.5220986527852399,
+    0.02405574369860084
+   ],
+   "got": [
+    0.5220986527852399,
+    0.02405574369860084
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p103_m13/yoochoose_1_64_A1_seed13.json",
+   "expected": [
+    0.5625808119989656,
+    0.0
+   ],
+   "got": [
+    0.5625808119989656,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13/yoochoose_1_64_A11_seed13.json",
+   "expected": [
+    0.30705730350688576,
+    0.08530740751794684
+   ],
+   "got": [
+    0.30705730350688576,
+    0.08530740751794684
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13/yoochoose_1_64_A11_seed13.json",
+   "expected": [
+    0.5408415090339063,
+    0.023280831345347475
+   ],
+   "got": [
+    0.5408415090339063,
+    0.023280831345347475
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p104_m14/yoochoose_1_64_A1_seed14.json",
+   "expected": [
+    0.5454305335446381,
+    0.0
+   ],
+   "got": [
+    0.5454305335446381,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14/yoochoose_1_64_A11_seed14.json",
+   "expected": [
+    0.3247146085812112,
+    0.08088546503087889
+   ],
+   "got": [
+    0.3247146085812112,
+    0.08088546503087889
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14/yoochoose_1_64_A11_seed14.json",
+   "expected": [
+    0.5337247804420093,
+    0.024551870825162747
+   ],
+   "got": [
+    0.5337247804420093,
+    0.024551870825162747
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p105_m15/yoochoose_1_64_A1_seed15.json",
+   "expected": [
+    0.5392438070404172,
+    0.0
+   ],
+   "got": [
+    0.5392438070404172,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15/yoochoose_1_64_A11_seed15.json",
+   "expected": [
+    0.36153798987206975,
+    0.05905533000582262
+   ],
+   "got": [
+    0.36153798987206975,
+    0.05905533000582262
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15/yoochoose_1_64_A11_seed15.json",
+   "expected": [
+    0.5138379421299891,
+    0.012698749925027297
+   ],
+   "got": [
+    0.5138379421299891,
+    0.012698749925027297
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p106_m16/yoochoose_1_64_A1_seed16.json",
+   "expected": [
+    0.5470293853458231,
+    0.0
+   ],
+   "got": [
+    0.5470293853458231,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16/yoochoose_1_64_A11_seed16.json",
+   "expected": [
+    0.3681179162060401,
+    0.06309528925774889
+   ],
+   "got": [
+    0.3681179162060401,
+    0.06309528925774889
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16/yoochoose_1_64_A11_seed16.json",
+   "expected": [
+    0.527891118714385,
+    0.023922666779809636
+   ],
+   "got": [
+    0.527891118714385,
+    0.023922666779809636
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p107_m17/yoochoose_1_64_A1_seed17.json",
+   "expected": [
+    0.5437355286853615,
+    0.0
+   ],
+   "got": [
+    0.5437355286853615,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17/yoochoose_1_64_A11_seed17.json",
+   "expected": [
+    0.34416275460952717,
+    0.05899865407437456
+   ],
+   "got": [
+    0.34416275460952717,
+    0.05899865407437456
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17/yoochoose_1_64_A11_seed17.json",
+   "expected": [
+    0.5260508141540153,
+    0.013507347134398573
+   ],
+   "got": [
+    0.5260508141540153,
+    0.013507347134398573
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p108_m18/yoochoose_1_64_A1_seed18.json",
+   "expected": [
+    0.5386243386243387,
+    0.0
+   ],
+   "got": [
+    0.5386243386243387,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18/yoochoose_1_64_A11_seed18.json",
+   "expected": [
+    0.29328532727015244,
+    0.07915167430349267
+   ],
+   "got": [
+    0.29328532727015244,
+    0.07915167430349267
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18/yoochoose_1_64_A11_seed18.json",
+   "expected": [
+    0.5221255755269361,
+    0.021346509861520944
+   ],
+   "got": [
+    0.5221255755269361,
+    0.021346509861520944
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p109_m19/yoochoose_1_64_A1_seed19.json",
+   "expected": [
+    0.5382606424653956,
+    0.0
+   ],
+   "got": [
+    0.5382606424653956,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19/yoochoose_1_64_A11_seed19.json",
+   "expected": [
+    0.322152855396172,
+    0.08099676631939103
+   ],
+   "got": [
+    0.322152855396172,
+    0.08099676631939103
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19/yoochoose_1_64_A11_seed19.json",
+   "expected": [
+    0.5188928168445387,
+    0.02237869540151503
+   ],
+   "got": [
+    0.5188928168445387,
+    0.02237869540151503
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A1_corrected_l0.00_r0.00_s0.00_p110_m20/yoochoose_1_64_A1_seed20.json",
+   "expected": [
+    0.5368283093053735,
+    0.0
+   ],
+   "got": [
+    0.5368283093053735,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20/yoochoose_1_64_A11_seed20.json",
+   "expected": [
+    0.30134567745312907,
+    0.07564165604095739
+   ],
+   "got": [
+    0.30134567745312907,
+    0.07564165604095739
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20/yoochoose_1_64_A11_seed20.json",
+   "expected": [
+    0.5287740126908822,
+    0.013717246177094019
+   ],
+   "got": [
+    0.5287740126908822,
+    0.013717246177094019
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p101_m11/cellphones_A1_seed11.json",
+   "expected": [
+    0.10378912685337727,
+    0.0
+   ],
+   "got": [
+    0.10378912685337727,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11/cellphones_A11_seed11.json",
+   "expected": [
+    0.06286911943357133,
+    0.015052888396901786
+   ],
+   "got": [
+    0.06286911943357133,
+    0.015052888396901786
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11/cellphones_A11_seed11.json",
+   "expected": [
+    0.10078643355873676,
+    0.0017553114098409555
+   ],
+   "got": [
+    0.10078643355873676,
+    0.0017553114098409555
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p102_m12/cellphones_A1_seed12.json",
+   "expected": [
+    0.11784808731121155,
+    0.0
+   ],
+   "got": [
+    0.11784808731121155,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12/cellphones_A11_seed12.json",
+   "expected": [
+    0.07400449520117748,
+    0.011472456738202848
+   ],
+   "got": [
+    0.07400449520117748,
+    0.011472456738202848
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12/cellphones_A11_seed12.json",
+   "expected": [
+    0.12026324694050292,
+    0.0019264629719060837
+   ],
+   "got": [
+    0.12026324694050292,
+    0.0019264629719060837
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p103_m13/cellphones_A1_seed13.json",
+   "expected": [
+    0.10312797269319009,
+    0.0
+   ],
+   "got": [
+    0.10312797269319009,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13/cellphones_A11_seed13.json",
+   "expected": [
+    0.05661842594011837,
+    0.027197078113943687
+   ],
+   "got": [
+    0.05661842594011837,
+    0.027197078113943687
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13/cellphones_A11_seed13.json",
+   "expected": [
+    0.10685955578595409,
+    0.014925527231244252
+   ],
+   "got": [
+    0.10685955578595409,
+    0.014925527231244252
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p104_m14/cellphones_A1_seed14.json",
+   "expected": [
+    0.09849963745886553,
+    0.0
+   ],
+   "got": [
+    0.09849963745886553,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14/cellphones_A11_seed14.json",
+   "expected": [
+    0.05824624560924502,
+    0.02706233626621793
+   ],
+   "got": [
+    0.05824624560924502,
+    0.02706233626621793
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14/cellphones_A11_seed14.json",
+   "expected": [
+    0.09264131160371036,
+    0.0026109708522198466
+   ],
+   "got": [
+    0.09264131160371036,
+    0.0026109708522198466
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p105_m15/cellphones_A1_seed15.json",
+   "expected": [
+    0.11480548558634202,
+    0.0
+   ],
+   "got": [
+    0.11480548558634202,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15/cellphones_A11_seed15.json",
+   "expected": [
+    0.06932895964387939,
+    0.01737225275523738
+   ],
+   "got": [
+    0.06932895964387939,
+    0.01737225275523738
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15/cellphones_A11_seed15.json",
+   "expected": [
+    0.11482125284580942,
+    0.0030500391843326594
+   ],
+   "got": [
+    0.11482125284580942,
+    0.0030500391843326594
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p106_m16/cellphones_A1_seed16.json",
+   "expected": [
+    0.1156198798470781,
+    0.0
+   ],
+   "got": [
+    0.1156198798470781,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16/cellphones_A11_seed16.json",
+   "expected": [
+    0.0678331941302791,
+    0.010383001829896375
+   ],
+   "got": [
+    0.0678331941302791,
+    0.010383001829896375
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16/cellphones_A11_seed16.json",
+   "expected": [
+    0.11247689161410669,
+    0.004052688012981963
+   ],
+   "got": [
+    0.11247689161410669,
+    0.004052688012981963
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p107_m17/cellphones_A1_seed17.json",
+   "expected": [
+    0.10639349664945623,
+    0.0
+   ],
+   "got": [
+    0.10639349664945623,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17/cellphones_A11_seed17.json",
+   "expected": [
+    0.0594759642186259,
+    0.012508523794897985
+   ],
+   "got": [
+    0.0594759642186259,
+    0.012508523794897985
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17/cellphones_A11_seed17.json",
+   "expected": [
+    0.10919966916293984,
+    0.0010924864495011053
+   ],
+   "got": [
+    0.10919966916293984,
+    0.0010924864495011053
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p108_m18/cellphones_A1_seed18.json",
+   "expected": [
+    0.11002894033837934,
+    0.0
+   ],
+   "got": [
+    0.11002894033837934,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18/cellphones_A11_seed18.json",
+   "expected": [
+    0.0650209733780982,
+    0.01418215362390611
+   ],
+   "got": [
+    0.0650209733780982,
+    0.01418215362390611
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18/cellphones_A11_seed18.json",
+   "expected": [
+    0.10923729946931247,
+    0.0021497917789899132
+   ],
+   "got": [
+    0.10923729946931247,
+    0.0021497917789899132
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p109_m19/cellphones_A1_seed19.json",
+   "expected": [
+    0.0961549224827895,
+    0.0
+   ],
+   "got": [
+    0.0961549224827895,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19/cellphones_A11_seed19.json",
+   "expected": [
+    0.04843199177968325,
+    0.01856090827488651
+   ],
+   "got": [
+    0.04843199177968325,
+    0.01856090827488651
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19/cellphones_A11_seed19.json",
+   "expected": [
+    0.09699416250918805,
+    0.0068166765771768695
+   ],
+   "got": [
+    0.09699416250918805,
+    0.0068166765771768695
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A1_corrected_l0.00_r0.00_s0.00_p110_m20/cellphones_A1_seed20.json",
+   "expected": [
+    0.12084159506499229,
+    0.0
+   ],
+   "got": [
+    0.12084159506499229,
+    0.0
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20/cellphones_A11_seed20.json",
+   "expected": [
+    0.07124228008043125,
+    0.026892922613239393
+   ],
+   "got": [
+    0.07124228008043125,
+    0.026892922613239393
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20/cellphones_A11_seed20.json",
+   "expected": [
+    0.11440045242837554,
+    0.0011541742925096716
+   ],
+   "got": [
+    0.11440045242837554,
+    0.0011541742925096716
+   ],
+   "tol": 1e-09,
+   "pass": true
+  }
+ ]
+}

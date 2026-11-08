@@ -1,0 +1,2210 @@
+{
+ "sanity": [
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p101_m11/retailrocket_A11_seed11.json",
+   "expected": [
+    0.2341635761901579,
+    0.4415800490236866
+   ],
+   "got": [
+    0.2341635761901579,
+    0.4415800490236866
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p101_m11/retailrocket_A11_seed11.json",
+   "expected": [
+    0.5654330071981535,
+    0.12143875659640833
+   ],
+   "got": [
+    0.5654330071981535,
+    0.12143875659640833
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p101_m11/retailrocket_M2TRec_seed11.json",
+   "expected": [
+    0.16312415815674525,
+    0.3772689556189941
+   ],
+   "got": [
+    0.16312415815674525,
+    0.3772689556189941
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p102_m12/retailrocket_A11_seed12.json",
+   "expected": [
+    0.23084980344598735,
+    0.46234472141806343
+   ],
+   "got": [
+    0.23084980344598735,
+    0.46234472141806343
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p102_m12/retailrocket_A11_seed12.json",
+   "expected": [
+    0.5613388592399597,
+    0.14147202312785062
+   ],
+   "got": [
+    0.5613388592399597,
+    0.14147202312785062
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p102_m12/retailrocket_M2TRec_seed12.json",
+   "expected": [
+    0.16018487416698876,
+    0.3771574316889157
+   ],
+   "got": [
+    0.16018487416698876,
+    0.3771574316889157
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p103_m13/retailrocket_A11_seed13.json",
+   "expected": [
+    0.24040134130891938,
+    0.4398052521799709
+   ],
+   "got": [
+    0.24040134130891938,
+    0.4398052521799709
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p103_m13/retailrocket_A11_seed13.json",
+   "expected": [
+    0.5604906311198968,
+    0.11663677094016361
+   ],
+   "got": [
+    0.5604906311198968,
+    0.11663677094016361
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p103_m13/retailrocket_M2TRec_seed13.json",
+   "expected": [
+    0.13506185643571783,
+    0.3687554215625755
+   ],
+   "got": [
+    0.13506185643571783,
+    0.3687554215625755
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p104_m14/retailrocket_A11_seed14.json",
+   "expected": [
+    0.2322271181209448,
+    0.45151674140725123
+   ],
+   "got": [
+    0.2322271181209448,
+    0.45151674140725123
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p104_m14/retailrocket_A11_seed14.json",
+   "expected": [
+    0.5700301733149025,
+    0.10566908919501433
+   ],
+   "got": [
+    0.5700301733149025,
+    0.10566908919501433
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p104_m14/retailrocket_M2TRec_seed14.json",
+   "expected": [
+    0.15800411460122477,
+    0.36318266911778596
+   ],
+   "got": [
+    0.15800411460122477,
+    0.36318266911778596
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p105_m15/retailrocket_A11_seed15.json",
+   "expected": [
+    0.23251795683884033,
+    0.44975260929259614
+   ],
+   "got": [
+    0.23251795683884033,
+    0.44975260929259614
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p105_m15/retailrocket_A11_seed15.json",
+   "expected": [
+    0.5659126010024185,
+    0.1385988520149751
+   ],
+   "got": [
+    0.5659126010024185,
+    0.1385988520149751
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p105_m15/retailrocket_M2TRec_seed15.json",
+   "expected": [
+    0.1685845593877536,
+    0.36674327504018606
+   ],
+   "got": [
+    0.1685845593877536,
+    0.36674327504018606
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p106_m16/retailrocket_A11_seed16.json",
+   "expected": [
+    0.2394608878308953,
+    0.44645541580970716
+   ],
+   "got": [
+    0.2394608878308953,
+    0.44645541580970716
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p106_m16/retailrocket_A11_seed16.json",
+   "expected": [
+    0.5527610723994617,
+    0.1300155519718947
+   ],
+   "got": [
+    0.5527610723994617,
+    0.1300155519718947
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p106_m16/retailrocket_M2TRec_seed16.json",
+   "expected": [
+    0.156210177662609,
+    0.38043840115446387
+   ],
+   "got": [
+    0.156210177662609,
+    0.38043840115446387
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p107_m17/retailrocket_A11_seed17.json",
+   "expected": [
+    0.23797837624998205,
+    0.4563172465024048
+   ],
+   "got": [
+    0.23797837624998205,
+    0.4563172465024048
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p107_m17/retailrocket_A11_seed17.json",
+   "expected": [
+    0.5371043227648394,
+    0.17936593661843453
+   ],
+   "got": [
+    0.5371043227648394,
+    0.17936593661843453
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p107_m17/retailrocket_M2TRec_seed17.json",
+   "expected": [
+    0.14842209811200777,
+    0.3793780190544614
+   ],
+   "got": [
+    0.14842209811200777,
+    0.3793780190544614
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p108_m18/retailrocket_A11_seed18.json",
+   "expected": [
+    0.227769016254459,
+    0.447897080163525
+   ],
+   "got": [
+    0.227769016254459,
+    0.447897080163525
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p108_m18/retailrocket_A11_seed18.json",
+   "expected": [
+    0.5597187367711655,
+    0.12233446221161202
+   ],
+   "got": [
+    0.5597187367711655,
+    0.12233446221161202
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p108_m18/retailrocket_M2TRec_seed18.json",
+   "expected": [
+    0.16777472591141362,
+    0.37162662436864147
+   ],
+   "got": [
+    0.16777472591141362,
+    0.37162662436864147
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p109_m19/retailrocket_A11_seed19.json",
+   "expected": [
+    0.20654793165708824,
+    0.4485212041208056
+   ],
+   "got": [
+    0.20654793165708824,
+    0.4485212041208056
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p109_m19/retailrocket_A11_seed19.json",
+   "expected": [
+    0.5463251956123918,
+    0.12738780596513494
+   ],
+   "got": [
+    0.5463251956123918,
+    0.12738780596513494
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p109_m19/retailrocket_M2TRec_seed19.json",
+   "expected": [
+    0.1617297684743234,
+    0.37541790381844625
+   ],
+   "got": [
+    0.1617297684743234,
+    0.37541790381844625
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.30_r0.50_s0.00_p110_m20/retailrocket_A11_seed20.json",
+   "expected": [
+    0.22679091194985365,
+    0.44434733816234445
+   ],
+   "got": [
+    0.22679091194985365,
+    0.44434733816234445
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_A11_corrected_l0.10_r0.00_s0.00_p110_m20/retailrocket_A11_seed20.json",
+   "expected": [
+    0.5501372408928633,
+    0.15233634558685938
+   ],
+   "got": [
+    0.5501372408928633,
+    0.15233634558685938
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/retailrocket/retailrocket_M2TRec_corrected_mp0.15_lm1.00_s0.00_p110_m20/retailrocket_M2TRec_seed20.json",
+   "expected": [
+    0.13805529924111273,
+    0.3657243166777733
+   ],
+   "got": [
+    0.13805529924111273,
+    0.3657243166777733
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p101_m11/diginetica_A11_seed11.json",
+   "expected": [
+    0.12204929837401202,
+    0.4312389719911711
+   ],
+   "got": [
+    0.12204929837401202,
+    0.4312389719911711
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p101_m11/diginetica_M2TRec_seed11.json",
+   "expected": [
+    0.07407553370238534,
+    0.31020392656322465
+   ],
+   "got": [
+    0.07407553370238534,
+    0.31020392656322465
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p102_m12/diginetica_A11_seed12.json",
+   "expected": [
+    0.12408770488985386,
+    0.4322273953964595
+   ],
+   "got": [
+    0.12408770488985386,
+    0.4322273953964595
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p102_m12/diginetica_M2TRec_seed12.json",
+   "expected": [
+    0.08481135095745536,
+    0.28919168388836164
+   ],
+   "got": [
+    0.08481135095745536,
+    0.28919168388836164
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p103_m13/diginetica_A11_seed13.json",
+   "expected": [
+    0.1256379569285098,
+    0.4205627153474609
+   ],
+   "got": [
+    0.1256379569285098,
+    0.4205627153474609
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p103_m13/diginetica_M2TRec_seed13.json",
+   "expected": [
+    0.09411497557038387,
+    0.31480086978526484
+   ],
+   "got": [
+    0.09411497557038387,
+    0.31480086978526484
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p104_m14/diginetica_A11_seed14.json",
+   "expected": [
+    0.12335944951326841,
+    0.4265886310160043
+   ],
+   "got": [
+    0.12335944951326841,
+    0.4265886310160043
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p104_m14/diginetica_M2TRec_seed14.json",
+   "expected": [
+    0.09586742158445431,
+    0.29166664570718737
+   ],
+   "got": [
+    0.09586742158445431,
+    0.29166664570718737
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p105_m15/diginetica_A11_seed15.json",
+   "expected": [
+    0.11949735738786053,
+    0.4331309335585453
+   ],
+   "got": [
+    0.11949735738786053,
+    0.4331309335585453
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p105_m15/diginetica_M2TRec_seed15.json",
+   "expected": [
+    0.0698569655653943,
+    0.3085246800432802
+   ],
+   "got": [
+    0.0698569655653943,
+    0.3085246800432802
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p106_m16/diginetica_A11_seed16.json",
+   "expected": [
+    0.1154925535336064,
+    0.4137749187272488
+   ],
+   "got": [
+    0.1154925535336064,
+    0.4137749187272488
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p106_m16/diginetica_M2TRec_seed16.json",
+   "expected": [
+    0.09053392284332196,
+    0.29507178878336365
+   ],
+   "got": [
+    0.09053392284332196,
+    0.29507178878336365
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p107_m17/diginetica_A11_seed17.json",
+   "expected": [
+    0.11390311918690477,
+    0.4172231145049124
+   ],
+   "got": [
+    0.11390311918690477,
+    0.4172231145049124
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p107_m17/diginetica_M2TRec_seed17.json",
+   "expected": [
+    0.0791141498606291,
+    0.29622416289894893
+   ],
+   "got": [
+    0.0791141498606291,
+    0.29622416289894893
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p108_m18/diginetica_A11_seed18.json",
+   "expected": [
+    0.13090108543732465,
+    0.44182828598416035
+   ],
+   "got": [
+    0.13090108543732465,
+    0.44182828598416035
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p108_m18/diginetica_M2TRec_seed18.json",
+   "expected": [
+    0.08580088853359988,
+    0.344983208790219
+   ],
+   "got": [
+    0.08580088853359988,
+    0.344983208790219
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p109_m19/diginetica_A11_seed19.json",
+   "expected": [
+    0.11792157161739238,
+    0.4231068114964668
+   ],
+   "got": [
+    0.11792157161739238,
+    0.4231068114964668
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p109_m19/diginetica_M2TRec_seed19.json",
+   "expected": [
+    0.08922676084784265,
+    0.3068939661580041
+   ],
+   "got": [
+    0.08922676084784265,
+    0.3068939661580041
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_A11_corrected_l0.30_r0.50_s0.00_p110_m20/diginetica_A11_seed20.json",
+   "expected": [
+    0.11805354484815538,
+    0.4328213667960304
+   ],
+   "got": [
+    0.11805354484815538,
+    0.4328213667960304
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/diginetica/diginetica_M2TRec_corrected_mp0.15_lm1.00_s0.00_p110_m20/diginetica_M2TRec_seed20.json",
+   "expected": [
+    0.08536046227381493,
+    0.28998212636116616
+   ],
+   "got": [
+    0.08536046227381493,
+    0.28998212636116616
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p101_m11/yoochoose_1_64_A11_seed11.json",
+   "expected": [
+    0.3357258980587912,
+    0.07927295377335325
+   ],
+   "got": [
+    0.3357258980587912,
+    0.07927295377335325
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p101_m11/yoochoose_1_64_A11_seed11.json",
+   "expected": [
+    0.5397145342357934,
+    0.013441237228200993
+   ],
+   "got": [
+    0.5397145342357934,
+    0.013441237228200993
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p101_m11/yoochoose_1_64_M2TRec_seed11.json",
+   "expected": [
+    0.2969724119873988,
+    0.02321986501835353
+   ],
+   "got": [
+    0.2969724119873988,
+    0.02321986501835353
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p102_m12/yoochoose_1_64_A11_seed12.json",
+   "expected": [
+    0.2660522873993023,
+    0.08613217362973978
+   ],
+   "got": [
+    0.2660522873993023,
+    0.08613217362973978
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p102_m12/yoochoose_1_64_A11_seed12.json",
+   "expected": [
+    0.5220986527852399,
+    0.02405574369860084
+   ],
+   "got": [
+    0.5220986527852399,
+    0.02405574369860084
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p102_m12/yoochoose_1_64_M2TRec_seed12.json",
+   "expected": [
+    0.2727732917126533,
+    0.06073533426303876
+   ],
+   "got": [
+    0.2727732917126533,
+    0.06073533426303876
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p103_m13/yoochoose_1_64_A11_seed13.json",
+   "expected": [
+    0.30705730350688576,
+    0.08530740751794684
+   ],
+   "got": [
+    0.30705730350688576,
+    0.08530740751794684
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p103_m13/yoochoose_1_64_A11_seed13.json",
+   "expected": [
+    0.5408415090339063,
+    0.023280831345347475
+   ],
+   "got": [
+    0.5408415090339063,
+    0.023280831345347475
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p103_m13/yoochoose_1_64_M2TRec_seed13.json",
+   "expected": [
+    0.42651298325653814,
+    0.014235010085536723
+   ],
+   "got": [
+    0.42651298325653814,
+    0.014235010085536723
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p104_m14/yoochoose_1_64_A11_seed14.json",
+   "expected": [
+    0.3247146085812112,
+    0.08088546503087889
+   ],
+   "got": [
+    0.3247146085812112,
+    0.08088546503087889
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p104_m14/yoochoose_1_64_A11_seed14.json",
+   "expected": [
+    0.5337247804420093,
+    0.024551870825162747
+   ],
+   "got": [
+    0.5337247804420093,
+    0.024551870825162747
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p104_m14/yoochoose_1_64_M2TRec_seed14.json",
+   "expected": [
+    0.1565287693026829,
+    0.08380923173905924
+   ],
+   "got": [
+    0.1565287693026829,
+    0.08380923173905924
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p105_m15/yoochoose_1_64_A11_seed15.json",
+   "expected": [
+    0.36153798987206975,
+    0.05905533000582262
+   ],
+   "got": [
+    0.36153798987206975,
+    0.05905533000582262
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p105_m15/yoochoose_1_64_A11_seed15.json",
+   "expected": [
+    0.5138379421299891,
+    0.012698749925027297
+   ],
+   "got": [
+    0.5138379421299891,
+    0.012698749925027297
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p105_m15/yoochoose_1_64_M2TRec_seed15.json",
+   "expected": [
+    0.3219457777404544,
+    0.04666497363588954
+   ],
+   "got": [
+    0.3219457777404544,
+    0.04666497363588954
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p106_m16/yoochoose_1_64_A11_seed16.json",
+   "expected": [
+    0.3681179162060401,
+    0.06309528925774889
+   ],
+   "got": [
+    0.3681179162060401,
+    0.06309528925774889
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p106_m16/yoochoose_1_64_A11_seed16.json",
+   "expected": [
+    0.527891118714385,
+    0.023922666779809636
+   ],
+   "got": [
+    0.527891118714385,
+    0.023922666779809636
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p106_m16/yoochoose_1_64_M2TRec_seed16.json",
+   "expected": [
+    0.3567019926438737,
+    0.03748287553983006
+   ],
+   "got": [
+    0.3567019926438737,
+    0.03748287553983006
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p107_m17/yoochoose_1_64_A11_seed17.json",
+   "expected": [
+    0.34416275460952717,
+    0.05899865407437456
+   ],
+   "got": [
+    0.34416275460952717,
+    0.05899865407437456
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p107_m17/yoochoose_1_64_A11_seed17.json",
+   "expected": [
+    0.5260508141540153,
+    0.013507347134398573
+   ],
+   "got": [
+    0.5260508141540153,
+    0.013507347134398573
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p107_m17/yoochoose_1_64_M2TRec_seed17.json",
+   "expected": [
+    0.23379710474548446,
+    0.06363815905273425
+   ],
+   "got": [
+    0.23379710474548446,
+    0.06363815905273425
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p108_m18/yoochoose_1_64_A11_seed18.json",
+   "expected": [
+    0.29328532727015244,
+    0.07915167430349267
+   ],
+   "got": [
+    0.29328532727015244,
+    0.07915167430349267
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p108_m18/yoochoose_1_64_A11_seed18.json",
+   "expected": [
+    0.5221255755269361,
+    0.021346509861520944
+   ],
+   "got": [
+    0.5221255755269361,
+    0.021346509861520944
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p108_m18/yoochoose_1_64_M2TRec_seed18.json",
+   "expected": [
+    0.2359202817102375,
+    0.02860178401226762
+   ],
+   "got": [
+    0.2359202817102375,
+    0.02860178401226762
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p109_m19/yoochoose_1_64_A11_seed19.json",
+   "expected": [
+    0.322152855396172,
+    0.08099676631939103
+   ],
+   "got": [
+    0.322152855396172,
+    0.08099676631939103
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p109_m19/yoochoose_1_64_A11_seed19.json",
+   "expected": [
+    0.5188928168445387,
+    0.02237869540151503
+   ],
+   "got": [
+    0.5188928168445387,
+    0.02237869540151503
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p109_m19/yoochoose_1_64_M2TRec_seed19.json",
+   "expected": [
+    0.2421701904074427,
+    0.07187404678351297
+   ],
+   "got": [
+    0.2421701904074427,
+    0.07187404678351297
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.50_r0.50_s0.00_p110_m20/yoochoose_1_64_A11_seed20.json",
+   "expected": [
+    0.30134567745312907,
+    0.07564165604095739
+   ],
+   "got": [
+    0.30134567745312907,
+    0.07564165604095739
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_A11_corrected_l0.01_r0.01_s0.00_p110_m20/yoochoose_1_64_A11_seed20.json",
+   "expected": [
+    0.5287740126908822,
+    0.013717246177094019
+   ],
+   "got": [
+    0.5287740126908822,
+    0.013717246177094019
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/yoochoose/yoochoose_1_64_M2TRec_corrected_mp0.30_lm0.25_s0.00_p110_m20/yoochoose_1_64_M2TRec_seed20.json",
+   "expected": [
+    0.2536171242644736,
+    0.0740374690369328
+   ],
+   "got": [
+    0.2536171242644736,
+    0.0740374690369328
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p101_m11/cellphones_A11_seed11.json",
+   "expected": [
+    0.06286911943357133,
+    0.015052888396901786
+   ],
+   "got": [
+    0.06286911943357133,
+    0.015052888396901786
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p101_m11/cellphones_A11_seed11.json",
+   "expected": [
+    0.10078643355873676,
+    0.0017553114098409555
+   ],
+   "got": [
+    0.10078643355873676,
+    0.0017553114098409555
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p101_m11",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p101_m11/cellphones_M2TRec_seed11.json",
+   "expected": [
+    0.0396348502251761,
+    0.006197791003935662
+   ],
+   "got": [
+    0.0396348502251761,
+    0.006197791003935662
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p102_m12/cellphones_A11_seed12.json",
+   "expected": [
+    0.07400449520117748,
+    0.011472456738202848
+   ],
+   "got": [
+    0.07400449520117748,
+    0.011472456738202848
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p102_m12/cellphones_A11_seed12.json",
+   "expected": [
+    0.12026324694050292,
+    0.0019264629719060837
+   ],
+   "got": [
+    0.12026324694050292,
+    0.0019264629719060837
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p102_m12",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p102_m12/cellphones_M2TRec_seed12.json",
+   "expected": [
+    0.04006344016738462,
+    0.005887770355198355
+   ],
+   "got": [
+    0.04006344016738462,
+    0.005887770355198355
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p103_m13/cellphones_A11_seed13.json",
+   "expected": [
+    0.05661842594011837,
+    0.027197078113943687
+   ],
+   "got": [
+    0.05661842594011837,
+    0.027197078113943687
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p103_m13/cellphones_A11_seed13.json",
+   "expected": [
+    0.10685955578595409,
+    0.014925527231244252
+   ],
+   "got": [
+    0.10685955578595409,
+    0.014925527231244252
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p103_m13",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p103_m13/cellphones_M2TRec_seed13.json",
+   "expected": [
+    0.02517114856133468,
+    0.004957908240092329
+   ],
+   "got": [
+    0.02517114856133468,
+    0.004957908240092329
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p104_m14/cellphones_A11_seed14.json",
+   "expected": [
+    0.05824624560924502,
+    0.02706233626621793
+   ],
+   "got": [
+    0.05824624560924502,
+    0.02706233626621793
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p104_m14/cellphones_A11_seed14.json",
+   "expected": [
+    0.09264131160371036,
+    0.0026109708522198466
+   ],
+   "got": [
+    0.09264131160371036,
+    0.0026109708522198466
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p104_m14",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p104_m14/cellphones_M2TRec_seed14.json",
+   "expected": [
+    0.054766797504387524,
+    0.008360993569862186
+   ],
+   "got": [
+    0.054766797504387524,
+    0.008360993569862186
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p105_m15/cellphones_A11_seed15.json",
+   "expected": [
+    0.06932895964387939,
+    0.01737225275523738
+   ],
+   "got": [
+    0.06932895964387939,
+    0.01737225275523738
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p105_m15/cellphones_A11_seed15.json",
+   "expected": [
+    0.11482125284580942,
+    0.0030500391843326594
+   ],
+   "got": [
+    0.11482125284580942,
+    0.0030500391843326594
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p105_m15",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p105_m15/cellphones_M2TRec_seed15.json",
+   "expected": [
+    0.03098566270323946,
+    0.005505447699013062
+   ],
+   "got": [
+    0.03098566270323946,
+    0.005505447699013062
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p106_m16/cellphones_A11_seed16.json",
+   "expected": [
+    0.0678331941302791,
+    0.010383001829896375
+   ],
+   "got": [
+    0.0678331941302791,
+    0.010383001829896375
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p106_m16/cellphones_A11_seed16.json",
+   "expected": [
+    0.11247689161410669,
+    0.004052688012981963
+   ],
+   "got": [
+    0.11247689161410669,
+    0.004052688012981963
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p106_m16",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p106_m16/cellphones_M2TRec_seed16.json",
+   "expected": [
+    0.05700370086613963,
+    0.006656691772018103
+   ],
+   "got": [
+    0.05700370086613963,
+    0.006656691772018103
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p107_m17/cellphones_A11_seed17.json",
+   "expected": [
+    0.0594759642186259,
+    0.012508523794897985
+   ],
+   "got": [
+    0.0594759642186259,
+    0.012508523794897985
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p107_m17/cellphones_A11_seed17.json",
+   "expected": [
+    0.10919966916293984,
+    0.0010924864495011053
+   ],
+   "got": [
+    0.10919966916293984,
+    0.0010924864495011053
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p107_m17",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p107_m17/cellphones_M2TRec_seed17.json",
+   "expected": [
+    0.046449942581246295,
+    0.005788847083668165
+   ],
+   "got": [
+    0.046449942581246295,
+    0.005788847083668165
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p108_m18/cellphones_A11_seed18.json",
+   "expected": [
+    0.0650209733780982,
+    0.01418215362390611
+   ],
+   "got": [
+    0.0650209733780982,
+    0.01418215362390611
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p108_m18/cellphones_A11_seed18.json",
+   "expected": [
+    0.10923729946931247,
+    0.0021497917789899132
+   ],
+   "got": [
+    0.10923729946931247,
+    0.0021497917789899132
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p108_m18",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p108_m18/cellphones_M2TRec_seed18.json",
+   "expected": [
+    0.02969110965945005,
+    0.008706070876692971
+   ],
+   "got": [
+    0.02969110965945005,
+    0.008706070876692971
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p109_m19/cellphones_A11_seed19.json",
+   "expected": [
+    0.04843199177968325,
+    0.01856090827488651
+   ],
+   "got": [
+    0.04843199177968325,
+    0.01856090827488651
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p109_m19/cellphones_A11_seed19.json",
+   "expected": [
+    0.09699416250918805,
+    0.0068166765771768695
+   ],
+   "got": [
+    0.09699416250918805,
+    0.0068166765771768695
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p109_m19",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p109_m19/cellphones_M2TRec_seed19.json",
+   "expected": [
+    0.0340425566903584,
+    0.011999534200748174
+   ],
+   "got": [
+    0.0340425566903584,
+    0.011999534200748174
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.10_r0.50_s0.00_p110_m20/cellphones_A11_seed20.json",
+   "expected": [
+    0.07124228008043125,
+    0.026892922613239393
+   ],
+   "got": [
+    0.07124228008043125,
+    0.026892922613239393
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode proto_s0 == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_A11_corrected_l0.30_r0.00_s0.00_p110_m20/cellphones_A11_seed20.json",
+   "expected": [
+    0.11440045242837554,
+    0.0011541742925096716
+   ],
+   "got": [
+    0.11440045242837554,
+    0.0011541742925096716
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "tie-aware expected HR@20, Cold HR@20 of mode base == run JSON test HR@20, Cold_HR@20",
+   "run_stem": "cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p110_m20",
+   "run_json": "/home/ds_server/catprocl_v4/results/g3/E4/cellphones/cellphones_M2TRec_corrected_mp0.30_lm0.50_s0.00_p110_m20/cellphones_M2TRec_seed20.json",
+   "expected": [
+    0.04334758506371142,
+    0.004559850389053359
+   ],
+   "got": [
+    0.04334758506371142,
+    0.004559850389053359
+   ],
+   "tol": 1e-09,
+   "pass": true
+  },
+  {
+   "check": "item Cold HR@20 sigma0 tie-aware equals revision/g3/analysis/partition_e3_per_seed.csv Cold_HR@20, same Cold_n",
+   "expected": "max |diff| < 1e-12, 0 count mismatches",
+   "got": [
+    0.0,
+    0,
+    110
+   ],
+   "tol": 1e-12
+  },
+  {
+   "check": "tieaware protocol case g=3,e=5,K=20 (HARNESS 5)",
+   "expected": "HR 1.0, MRR 0.165939, NDCG 0.353927",
+   "got": [
+    1.0,
+    0.16593915343915344,
+    0.35392745969983336
+   ],
+   "tol": 5e-07
+  },
+  {
+   "check": "tieaware protocol case g=20,e=4,K=20 (HARNESS 5)",
+   "expected": "HR 0.0, MRR 0.0, NDCG 0.0",
+   "got": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tol": 5e-07
+  },
+  {
+   "check": "tieaware protocol case g=19,e=3,K=20 (HARNESS 5)",
+   "expected": "HR 0.25, MRR 0.0125, NDCG 0.056918",
+   "got": [
+    0.25,
+    0.0125,
+    0.05691756217423825
+   ],
+   "tol": 5e-07
+  }
+ ],
+ "extra": {
+  "retailrocket/p1": {
+   "n_cold_queries_all": 3642,
+   "n_cold_queries_used": 3642,
+   "n_train_samples": 186760,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 166.0,
+   "catpop_zero_count_categories": 109,
+   "catpop_target_cat_tied_frac": 0.2583745194947831
+  },
+  "cp_block": {
+   "retailrocket/p1/scold": 1.0,
+   "retailrocket/p1/scon90": 1.0,
+   "retailrocket/p2/scold": 1.0,
+   "retailrocket/p2/scon90": 1.0,
+   "retailrocket/p3/scold": 1.0,
+   "retailrocket/p3/scon90": 1.0,
+   "retailrocket/p4/scold": 1.0,
+   "retailrocket/p4/scon90": 1.0,
+   "retailrocket/p5/scold": 1.0,
+   "retailrocket/p5/scon90": 1.0,
+   "retailrocket/p6/scold": 1.0,
+   "retailrocket/p6/scon90": 1.0,
+   "retailrocket/p7/scold": 1.0,
+   "retailrocket/p7/scon90": 1.0,
+   "retailrocket/p8/scold": 1.0,
+   "retailrocket/p8/scon90": 1.0,
+   "retailrocket/p9/scold": 1.0,
+   "retailrocket/p9/scon90": 1.0,
+   "retailrocket/p10/scold": 1.0,
+   "retailrocket/p10/scon90": 1.0,
+   "diginetica/p1/scold": 1.0,
+   "diginetica/p2/scold": 1.0,
+   "diginetica/p3/scold": 1.0,
+   "diginetica/p4/scold": 1.0,
+   "diginetica/p5/scold": 1.0,
+   "diginetica/p6/scold": 1.0,
+   "diginetica/p7/scold": 1.0,
+   "diginetica/p8/scold": 1.0,
+   "diginetica/p9/scold": 1.0,
+   "diginetica/p10/scold": 1.0,
+   "yoochoose/p1/scold": 1.0,
+   "yoochoose/p1/scon90": 1.0,
+   "yoochoose/p2/scold": 1.0,
+   "yoochoose/p2/scon90": 1.0,
+   "yoochoose/p3/scold": 1.0,
+   "yoochoose/p3/scon90": 1.0,
+   "yoochoose/p4/scold": 1.0,
+   "yoochoose/p4/scon90": 1.0,
+   "yoochoose/p5/scold": 1.0,
+   "yoochoose/p5/scon90": 1.0,
+   "yoochoose/p6/scold": 1.0,
+   "yoochoose/p6/scon90": 1.0,
+   "yoochoose/p7/scold": 1.0,
+   "yoochoose/p7/scon90": 1.0,
+   "yoochoose/p8/scold": 1.0,
+   "yoochoose/p8/scon90": 1.0,
+   "yoochoose/p9/scold": 1.0,
+   "yoochoose/p9/scon90": 1.0,
+   "yoochoose/p10/scold": 1.0,
+   "yoochoose/p10/scon90": 1.0,
+   "cellphones/p1/scold": 1.0,
+   "cellphones/p1/scon90": 1.0,
+   "cellphones/p2/scold": 1.0,
+   "cellphones/p2/scon90": 1.0,
+   "cellphones/p3/scold": 1.0,
+   "cellphones/p3/scon90": 1.0,
+   "cellphones/p4/scold": 1.0,
+   "cellphones/p4/scon90": 1.0,
+   "cellphones/p5/scold": 1.0,
+   "cellphones/p5/scon90": 1.0,
+   "cellphones/p6/scold": 1.0,
+   "cellphones/p6/scon90": 1.0,
+   "cellphones/p7/scold": 1.0,
+   "cellphones/p7/scon90": 1.0,
+   "cellphones/p8/scold": 1.0,
+   "cellphones/p8/scon90": 1.0,
+   "cellphones/p9/scold": 1.0,
+   "cellphones/p9/scon90": 1.0,
+   "cellphones/p10/scold": 1.0,
+   "cellphones/p10/scon90": 1.0
+  },
+  "m2_empty_categories": {
+   "retailrocket/p1": 0,
+   "retailrocket/p2": 0,
+   "retailrocket/p3": 0,
+   "retailrocket/p4": 0,
+   "retailrocket/p5": 0,
+   "retailrocket/p6": 0,
+   "retailrocket/p7": 0,
+   "retailrocket/p8": 0,
+   "retailrocket/p9": 0,
+   "retailrocket/p10": 0,
+   "diginetica/p1": 0,
+   "diginetica/p2": 0,
+   "diginetica/p3": 0,
+   "diginetica/p4": 0,
+   "diginetica/p5": 0,
+   "diginetica/p6": 0,
+   "diginetica/p7": 0,
+   "diginetica/p8": 0,
+   "diginetica/p9": 0,
+   "diginetica/p10": 0,
+   "yoochoose/p1": 0,
+   "yoochoose/p2": 0,
+   "yoochoose/p3": 0,
+   "yoochoose/p4": 0,
+   "yoochoose/p5": 0,
+   "yoochoose/p6": 0,
+   "yoochoose/p7": 0,
+   "yoochoose/p8": 0,
+   "yoochoose/p9": 0,
+   "yoochoose/p10": 0,
+   "cellphones/p1": 0,
+   "cellphones/p2": 0,
+   "cellphones/p3": 0,
+   "cellphones/p4": 0,
+   "cellphones/p5": 0,
+   "cellphones/p6": 0,
+   "cellphones/p7": 0,
+   "cellphones/p8": 0,
+   "cellphones/p9": 0,
+   "cellphones/p10": 0
+  },
+  "retailrocket/p2": {
+   "n_cold_queries_all": 3589,
+   "n_cold_queries_used": 3589,
+   "n_train_samples": 187111,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 165.0,
+   "catpop_zero_count_categories": 109,
+   "catpop_target_cat_tied_frac": 0.21677347450543327
+  },
+  "retailrocket/p3": {
+   "n_cold_queries_all": 3472,
+   "n_cold_queries_used": 3472,
+   "n_train_samples": 188261,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 167.0,
+   "catpop_zero_count_categories": 105,
+   "catpop_target_cat_tied_frac": 0.2206221198156682
+  },
+  "retailrocket/p4": {
+   "n_cold_queries_all": 3670,
+   "n_cold_queries_used": 3670,
+   "n_train_samples": 186676,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 165.0,
+   "catpop_zero_count_categories": 109,
+   "catpop_target_cat_tied_frac": 0.2722070844686649
+  },
+  "retailrocket/p5": {
+   "n_cold_queries_all": 3752,
+   "n_cold_queries_used": 3752,
+   "n_train_samples": 185702,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 167.0,
+   "catpop_zero_count_categories": 111,
+   "catpop_target_cat_tied_frac": 0.2515991471215352
+  },
+  "retailrocket/p6": {
+   "n_cold_queries_all": 3577,
+   "n_cold_queries_used": 3577,
+   "n_train_samples": 187506,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 165.0,
+   "catpop_zero_count_categories": 108,
+   "catpop_target_cat_tied_frac": 0.224769359798714
+  },
+  "retailrocket/p7": {
+   "n_cold_queries_all": 3762,
+   "n_cold_queries_used": 3762,
+   "n_train_samples": 186188,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 165.0,
+   "catpop_zero_count_categories": 108,
+   "catpop_target_cat_tied_frac": 0.22939925571504519
+  },
+  "retailrocket/p8": {
+   "n_cold_queries_all": 3680,
+   "n_cold_queries_used": 3680,
+   "n_train_samples": 187155,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 165.0,
+   "catpop_zero_count_categories": 107,
+   "catpop_target_cat_tied_frac": 0.20869565217391303
+  },
+  "retailrocket/p9": {
+   "n_cold_queries_all": 3608,
+   "n_cold_queries_used": 3608,
+   "n_train_samples": 188393,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 166.0,
+   "catpop_zero_count_categories": 107,
+   "catpop_target_cat_tied_frac": 0.24057649667405764
+  },
+  "retailrocket/p10": {
+   "n_cold_queries_all": 3533,
+   "n_cold_queries_used": 3533,
+   "n_train_samples": 188657,
+   "n_categories_cp": 941,
+   "n_categories_m2_catpop": 941,
+   "median_target_cat_size": 166.0,
+   "catpop_zero_count_categories": 107,
+   "catpop_target_cat_tied_frac": 0.24794791961505802
+  },
+  "diginetica/p1": {
+   "n_cold_queries_all": 2574,
+   "n_cold_queries_used": 2574,
+   "n_train_samples": 152438,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 207.0,
+   "catpop_zero_count_categories": 145,
+   "catpop_target_cat_tied_frac": 0.1989121989121989
+  },
+  "diginetica/p2": {
+   "n_cold_queries_all": 2641,
+   "n_cold_queries_used": 2641,
+   "n_train_samples": 153326,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 209.0,
+   "catpop_zero_count_categories": 151,
+   "catpop_target_cat_tied_frac": 0.18970087088224158
+  },
+  "diginetica/p3": {
+   "n_cold_queries_all": 2576,
+   "n_cold_queries_used": 2576,
+   "n_train_samples": 152994,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 209.0,
+   "catpop_zero_count_categories": 152,
+   "catpop_target_cat_tied_frac": 0.24378881987577639
+  },
+  "diginetica/p4": {
+   "n_cold_queries_all": 2686,
+   "n_cold_queries_used": 2686,
+   "n_train_samples": 152558,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 207.0,
+   "catpop_zero_count_categories": 148,
+   "catpop_target_cat_tied_frac": 0.20439314966492927
+  },
+  "diginetica/p5": {
+   "n_cold_queries_all": 2541,
+   "n_cold_queries_used": 2541,
+   "n_train_samples": 153545,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 194.0,
+   "catpop_zero_count_categories": 152,
+   "catpop_target_cat_tied_frac": 0.19086973632428178
+  },
+  "diginetica/p6": {
+   "n_cold_queries_all": 2657,
+   "n_cold_queries_used": 2657,
+   "n_train_samples": 153451,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 213.0,
+   "catpop_zero_count_categories": 151,
+   "catpop_target_cat_tied_frac": 0.19382762514113663
+  },
+  "diginetica/p7": {
+   "n_cold_queries_all": 2546,
+   "n_cold_queries_used": 2546,
+   "n_train_samples": 153329,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 206.0,
+   "catpop_zero_count_categories": 145,
+   "catpop_target_cat_tied_frac": 0.19010212097407697
+  },
+  "diginetica/p8": {
+   "n_cold_queries_all": 2697,
+   "n_cold_queries_used": 2697,
+   "n_train_samples": 152633,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 206.0,
+   "catpop_zero_count_categories": 152,
+   "catpop_target_cat_tied_frac": 0.24619948090470894
+  },
+  "diginetica/p9": {
+   "n_cold_queries_all": 2687,
+   "n_cold_queries_used": 2687,
+   "n_train_samples": 151911,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 213.0,
+   "catpop_zero_count_categories": 147,
+   "catpop_target_cat_tied_frac": 0.2005954596203945
+  },
+  "diginetica/p10": {
+   "n_cold_queries_all": 2611,
+   "n_cold_queries_used": 2611,
+   "n_train_samples": 152561,
+   "n_categories_cp": 997,
+   "n_categories_m2_catpop": 997,
+   "median_target_cat_size": 213.0,
+   "catpop_zero_count_categories": 153,
+   "catpop_target_cat_tied_frac": 0.2064343163538874
+  },
+  "yoochoose/p1": {
+   "n_cold_queries_all": 1372,
+   "n_cold_queries_used": 1372,
+   "n_train_samples": 69458,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0007288629737609329
+  },
+  "yoochoose/p2": {
+   "n_cold_queries_all": 1320,
+   "n_cold_queries_used": 1320,
+   "n_train_samples": 67339,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0007575757575757576
+  },
+  "yoochoose/p3": {
+   "n_cold_queries_all": 1240,
+   "n_cold_queries_used": 1240,
+   "n_train_samples": 67835,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0008064516129032258
+  },
+  "yoochoose/p4": {
+   "n_cold_queries_all": 1196,
+   "n_cold_queries_used": 1196,
+   "n_train_samples": 68048,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0008361204013377926
+  },
+  "yoochoose/p5": {
+   "n_cold_queries_all": 1507,
+   "n_cold_queries_used": 1507,
+   "n_train_samples": 69257,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0006635700066357001
+  },
+  "yoochoose/p6": {
+   "n_cold_queries_all": 1248,
+   "n_cold_queries_used": 1248,
+   "n_train_samples": 70203,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0008012820512820513
+  },
+  "yoochoose/p7": {
+   "n_cold_queries_all": 1297,
+   "n_cold_queries_used": 1297,
+   "n_train_samples": 69047,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0007710100231303007
+  },
+  "yoochoose/p8": {
+   "n_cold_queries_all": 1418,
+   "n_cold_queries_used": 1418,
+   "n_train_samples": 68223,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0007052186177715092
+  },
+  "yoochoose/p9": {
+   "n_cold_queries_all": 1371,
+   "n_cold_queries_used": 1371,
+   "n_train_samples": 71869,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0007293946024799417
+  },
+  "yoochoose/p10": {
+   "n_cold_queries_all": 1352,
+   "n_cold_queries_used": 1352,
+   "n_train_samples": 66664,
+   "n_categories_cp": 17,
+   "n_categories_m2_catpop": 17,
+   "median_target_cat_size": 736.0,
+   "catpop_zero_count_categories": 4,
+   "catpop_target_cat_tied_frac": 0.0007396449704142012
+  },
+  "cellphones/p1": {
+   "n_cold_queries_all": 3500,
+   "n_cold_queries_used": 3500,
+   "n_train_samples": 128345,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1414.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.004285714285714286
+  },
+  "cellphones/p2": {
+   "n_cold_queries_all": 3538,
+   "n_cold_queries_used": 3538,
+   "n_train_samples": 130389,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1414.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.0031091011871113624
+  },
+  "cellphones/p3": {
+   "n_cold_queries_all": 3597,
+   "n_cold_queries_used": 3597,
+   "n_train_samples": 128310,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1406.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.009174311926605505
+  },
+  "cellphones/p4": {
+   "n_cold_queries_all": 3817,
+   "n_cold_queries_used": 3817,
+   "n_train_samples": 129684,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1263.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.004191773644223212
+  },
+  "cellphones/p5": {
+   "n_cold_queries_all": 3371,
+   "n_cold_queries_used": 3371,
+   "n_train_samples": 128082,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1414.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.011865915158706615
+  },
+  "cellphones/p6": {
+   "n_cold_queries_all": 3566,
+   "n_cold_queries_used": 3566,
+   "n_train_samples": 130793,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1406.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.006730229949523275
+  },
+  "cellphones/p7": {
+   "n_cold_queries_all": 3743,
+   "n_cold_queries_used": 3743,
+   "n_train_samples": 131106,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1406.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.004007480630510286
+  },
+  "cellphones/p8": {
+   "n_cold_queries_all": 3617,
+   "n_cold_queries_used": 3617,
+   "n_train_samples": 130319,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1584.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.003870611003594139
+  },
+  "cellphones/p9": {
+   "n_cold_queries_all": 3520,
+   "n_cold_queries_used": 3520,
+   "n_train_samples": 129724,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1406.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.009659090909090909
+  },
+  "cellphones/p10": {
+   "n_cold_queries_all": 3513,
+   "n_cold_queries_used": 3513,
+   "n_train_samples": 130066,
+   "n_categories_cp": 93,
+   "n_categories_m2_catpop": 93,
+   "median_target_cat_size": 1414.0,
+   "catpop_zero_count_categories": 42,
+   "catpop_target_cat_tied_frac": 0.004554511813265016
+  }
+ }
+}
