@@ -42,8 +42,11 @@ def extract_metrics(result):
     """
     metrics = {}
 
-    # Thử lấy từ test_metrics hoặc từ root
-    src = result.get("test_metrics", result.get("eval_metrics", result))
+    # S6 fix: train.py writes metrics under result["test"] (catprocl/train.py result dict).
+    # A --skip_test run has no "test" key and yields no metrics.
+    if result.get("skip_test"):
+        return metrics
+    src = result.get("test", result.get("test_metrics", result.get("eval_metrics", result)))
 
     for k in ["HR@10", "HR@20", "MRR@10", "MRR@20"]:
         # Overall
@@ -55,7 +58,7 @@ def extract_metrics(result):
             metrics[f"{k}_overall"] = float(src[k])
 
         # Cold
-        for cold_key in [f"{k}_cold", f"cold_{k}", f"cold/{k}"]:
+        for cold_key in [f"Cold_{k}", f"{k}_cold", f"cold_{k}", f"cold/{k}"]:
             if cold_key in src:
                 metrics[f"{k}_cold"] = float(src[cold_key])
                 break

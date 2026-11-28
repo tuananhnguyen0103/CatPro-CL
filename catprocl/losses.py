@@ -9,7 +9,7 @@ import torch
 import torch.nn.functional as F
 
 from catprocl.prototype_bank import PrototypeBank
-from catprocl.kmeans_bank import KMeansPrototypeBank
+from catprocl.ablation.kmeans_bank import KMeansPrototypeBank
 
 
 # ─── Recommendation loss (cross-entropy trên full item set) ───────────────────

@@ -96,6 +96,7 @@ def get_dataloaders(
     cache_dir: Optional[str] = None,
     pin_memory: bool = True,
     maxlen: int = 0,           # 0 = full session; N = keep last N items
+    cat_offset: bool = False,  # S18 fix (corrected branch). False = legacy behaviour
 ) -> tuple[DataLoader, DataLoader, DataLoader, dict]:
     """
     Returns: (train_loader, val_loader, test_loader, data_dict)
@@ -106,6 +107,12 @@ def get_dataloaders(
       cold_items  : set[int]
       item2cat    : dict[int, int]   {item_id: cat_id}
       cat2items   : dict[int, list]  {cat_id: [item_ids]}  (warm items only in train)
+      cat_offset_applied : bool  True when --cat_offset shifted 0-based category ids
+
+    cat_offset (S18, protocol.md §1.5.1): off by default (legacy). When on, every
+    category id is shifted by +1 only if the minimum id is 0 (RetailRocket Full); the
+    loader then requires 1 <= id <= n_cats for every item and raises before any
+    training otherwise. Files on disk are never changed.
     """
     data_dir = os.path.expanduser(data_dir)
     if cache_dir is None:
@@ -175,6 +182,22 @@ def get_dataloaders(
     cold_items = set(meta["cold_items"])
     item2cat   = {int(k): int(v) for k, v in meta["item2cat"].items()}
 
+    # S18 fix (plan v4 step 1.1, protocol.md §1.5.1) — applied BEFORE cat2items_warm.
+    cat_offset_applied = False
+    if cat_offset:
+        n_cats_meta = int(meta.get("n_cats", 0))
+        min_cat = min(item2cat.values()) if item2cat else 1
+        if min_cat == 0:
+            item2cat = {k: v + 1 for k, v in item2cat.items()}
+            cat_offset_applied = True
+        bad = [(k, v) for k, v in item2cat.items() if not (1 <= v <= n_cats_meta)]
+        if bad:
+            raise ValueError(
+                f"--cat_offset guard failed: {len(bad)} items have category id outside "
+                f"1..n_cats={n_cats_meta} (first: {bad[:3]}). Run stopped before training.")
+        print(f"  [cat_offset] requested | min_cat_before={min_cat} | "
+              f"applied={cat_offset_applied} | range check 1..{n_cats_meta}: PASS")
+
     # cat2items: only warm (non-cold) items — used for prototype bank warm_start
     cat2items_warm: dict[int, list[int]] = {}
     for item_id, cat_id in item2cat.items():
@@ -187,6 +210,7 @@ def get_dataloaders(
         "cold_items":     cold_items,
         "item2cat":       item2cat,
         "cat2items_warm": cat2items_warm,
+        "cat_offset_applied": cat_offset_applied,
     }
 
     # ── Sanity check ──────────────────────────────────────────────────────────

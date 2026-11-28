@@ -145,7 +145,7 @@ preprocess_diginetica() {
     echo "Running cold-start split for Diginetica..."
     python preprocessing/cold_start_split.py \
         --data_dir "$UNIFIED" \
-        --ratios 10 20 30
+        --ratios 10 20 30 --legacy_dirname   # submitted layout cold_NN/ (partition seed 42)
 
     echo "Running sanity check..."
     python preprocessing/sanity_check.py \
@@ -168,7 +168,7 @@ preprocess_yoochoose() {
     echo "Running cold-start split for Yoochoose..."
     python preprocessing/cold_start_split.py \
         --data_dir "$UNIFIED" \
-        --ratios 10 20 30
+        --ratios 10 20 30 --legacy_dirname   # submitted layout cold_NN/ (partition seed 42)
 
     echo "Running sanity check..."
     python preprocessing/sanity_check.py \

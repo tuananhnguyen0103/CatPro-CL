@@ -16,7 +16,7 @@ import torch
 import torch.nn.functional as F
 
 from catprocl.prototype_bank import PrototypeBank
-from catprocl.kmeans_bank import KMeansPrototypeBank
+from catprocl.ablation.kmeans_bank import KMeansPrototypeBank
 from catprocl.losses import rec_loss  # dùng lại rec_loss gốc, không thay đổi
 
 

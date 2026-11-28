@@ -4,7 +4,7 @@
 
 ## Overview
 
-CatPro-CL addresses the cold-start problem in session-based recommendation. Cold items (items with no interaction history) receive zero score from standard session graph models. Our approach:
+CatPro-CL addresses the cold-start problem in session-based recommendation. Cold items here are designated train-excluded items: retained catalogue items whose interactions are removed from training and validation (they appear only as test targets). Standard session graph models have no learned embedding for them. Our approach:
 
 1. **SR-GNN backbone** — models each session as a directed graph with a gated GNN
 2. **EMA Category Prototype Bank** — maintains one prototype vector per item category, updated online with momentum 0.99
@@ -48,12 +48,18 @@ We use four datasets: **RetailRocket**, **Diginetica**, **Yoochoose 1/64**, and 
 bash prepare_datasets.sh both
 
 # Or individually:
-python preprocessing/preprocess_retailrocket.py   --raw_dir ~/data/raw/retailrocket   --out_dir ~/data/retailrocket_unified
-python preprocessing/preprocess_diginetica.py     --raw_dir ~/data/raw/diginetica      --out_dir ~/data/diginetica_unified
-python preprocessing/preprocess_yoochoose.py      --raw_dir ~/data/raw/yoochoose       --out_dir ~/data/yoochoose_unified
-python preprocessing/preprocess_amazon_cellphones.py --raw_dir ~/data/raw/cellphones   --out_dir ~/data/cellphones_unified
+python preprocessing/preprocess_retailrocket.py   --input_dir ~/data/raw/retailrocket --output_dir ~/data/retailrocket_unified
+python preprocessing/preprocess_diginetica.py     --input_dir ~/data/raw/diginetica   --output_dir ~/data/diginetica_unified
+python preprocessing/preprocess_yoochoose.py      --input_dir ~/data/raw/yoochoose    --output_dir ~/data/yoochoose_unified
+python preprocessing/preprocess_amazon_cellphones.py \
+    --review_file ~/data/raw/cellphones/Cell_Phones_and_Accessories_5.json.gz \
+    --meta_file   ~/data/raw/cellphones/meta_Cell_Phones_and_Accessories.json.gz \
+    --output_dir  ~/data/amazon_cellphones_unified
 
-python preprocessing/cold_start_split.py --data_dir ~/data/retailrocket_unified --cold_ratio 0.2
+# Submitted layout (partition seed 42 → cold_20/):
+python preprocessing/cold_start_split.py --data_dir ~/data/retailrocket_unified --ratios 20 --legacy_dirname
+# New partitions (revision): writes cold_20_p{seed}/
+python preprocessing/cold_start_split.py --data_dir ~/data/retailrocket_unified --ratios 20 --seed 7
 python preprocessing/sanity_check.py --data_dir ~/data/retailrocket_unified/cold_20
 ```
 
@@ -73,6 +79,10 @@ meta.json            # dataset statistics
 
 Cold items are **non-leaking**: they are removed from all training/validation sessions and appear only as prediction targets in the test set.
 
+Yoochoose: the non-numeric category string (`S`) is mapped to an integer with a deterministic
+sha256-based id (`--cat_map sha256`, default). The legacy `--cat_map hash` used Python `hash()`,
+which depends on `PYTHONHASHSEED`.
+
 ---
 
 ## Training
@@ -83,12 +93,12 @@ All hyperparameters come from the YAML config. No script edits needed.
 # CatPro-CL full model — single seed
 python catprocl/train.py \
     --config configs/catprocl_retailrocket_a11.yaml \
-    --ablation CatPro-CL --seed 42
+    --ablation A11 --seed 42   # A11 = CatPro-CL full model
 
 # Override hyperparameters
 python catprocl/train.py \
     --config configs/catprocl_diginetica_a11.yaml \
-    --ablation CatPro-CL --seed 0 \
+    --ablation A11 --seed 0 \
     --lambda_proto 0.5 --mask_prob 0.05 --temperature 0.1 \
     --output_dir ~/results/diginetica
 
@@ -100,6 +110,35 @@ python catprocl/train.py \
 # 5-seed sweep (seeds 42, 0, 1, 2, 3)
 bash scripts/run_catprocl_5seeds.sh
 ```
+
+### Revision-branch flags (all off by default = submitted behaviour)
+
+| Flag | Scripts | Effect |
+|---|---|---|
+| `--cat_offset` | `train.py`, `m2trec.py`, `letitgo.py` | Shifts 0-based category ids by +1 at load time (RetailRocket Full only); checks 1 ≤ id ≤ n_cats. Marks the run `branch=corrected` |
+| `--skip_test` | same | No test metric is computed or written (validation-only runs) |
+| `--deterministic` | same | `torch.use_deterministic_algorithms(True)`, cuDNN deterministic, `CUBLAS_WORKSPACE_CONFIG=:4096:8` |
+| `--partition_seed` | same | Partition seed for the run name (default: from `cold_NN_p{seed}`, else 42) |
+| `--checkpoint_dir` / `--ckpt_out` | `m2trec.py`, `letitgo.py` | Save the best checkpoint (`train.py` always saves) |
+| `--ckpt_rule {legacy,corrected}` | `train.py`, `m2trec.py`, `letitgo.py` | `legacy` (default): original checkpoint selection. `corrected`: common rule — tie-aware expected HR@20 on validation queries with a warm target, every cold candidate removed, strict improvement, patience from the config (5); then a full-catalogue tie-aware evaluation (σ = 0, cold scores broadcast per category) of the selected checkpoint (`val_at_best` + per-query `.npz`). Requires `--cat_offset` (and `--perturbation_std 0` in `train.py`). LetItGo: the cold vector of category c is the row `cat_emb[c] + δ` of its lowest-id cold item (cold δ are identical within a category, plan v4 S12); JSON key `cold_vector` |
+| `--use_amp {true,false}` | `train.py` | Overrides the config; when the config has no `use_amp` key the corrected branch defaults to `false` |
+
+Checkpoints are named `{dataset}_{method}_{branch}_l{λ}_r{ρ}_s{σ}_p{partition_seed}_m{model_seed}_best.pt`
+(corrected-branch M2TRec: `mp{mask_prob}_lm{λ_mask}` instead of `l…_r…`; LetItGo: `l` = λ_delta, `r` = 0.00,
+both branches; validation-cold runs:
+`p` = `vcp4242`) and never overwrite an existing file. Every result JSON carries `branch`,
+`data_hash` (+ `data_hash_full`), `use_amp`, `ckpt_rule`, `evaluator_version`, `protocol_version`,
+`commit` and `train_commit`; check it with `python tools/check_run.py <result.json>`.
+
+Validation-cold protocol (VCP) directory, built next to the development split (never overwrites,
+never writes into the source):
+
+```bash
+python preprocessing/build_vcp.py --src_dir ~/data/retailrocket_unified/cold_20 \
+    --out_dir ~/data/retailrocket_unified/vcp      # C_val seed 4242; sessions_test.txt is empty
+```
+
+Tests (no pytest needed): `python tools/run_tests.py` (CPU only).
 
 **Graph cache**: on first run, `data_loader.py` builds a session-graph cache under `data_dir/cache/` (~5–10 min). Subsequent runs load it in seconds.
 
@@ -142,7 +181,7 @@ python scripts/collect_ablation_results.py
 
 | `--ablation` | Description |
 |---|---|
-| `CatPro-CL` | Full model (EMA bank + InfoNCE + PSM + cold inference) |
+| `A11` | CatPro-CL full model (EMA bank + InfoNCE + PSM + cold inference) |
 | `A1` | Plain SR-GNN backbone only |
 | `A4` | + EMA prototype bank + InfoNCE (no cold inference) |
 | `A7` | A4 + cold inference at eval |
@@ -177,4 +216,4 @@ CatPro-CL/
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+The license file is not yet included in this repository; the license will be stated here when the file is added.
