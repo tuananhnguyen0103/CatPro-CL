@@ -1,0 +1,200 @@
+{
+  "model": "DC2R_official",
+  "dataset": "diginetica",
+  "use_cat_as_attr": true,
+  "seed": 1,
+  "best_epoch": 15,
+  "best_val_hr20": 0.2848753348444261,
+  "n_epochs_run": 20,
+  "hparams": {
+    "hiddenSize": 128,
+    "n_attr1": 998,
+    "n_taxo": 998,
+    "n_node": 40474,
+    "temperature": 0.005,
+    "sentinel": false,
+    "lr": 0.001,
+    "l2": 1e-05,
+    "gama": 1.0,
+    "n_layers": 2,
+    "n_heads": 2
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "loss": 9.747201,
+      "val_hr20": 0.174943,
+      "val_mrr20": 0.055943,
+      "elapsed_s": 77.8,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "loss": 8.490917,
+      "val_hr20": 0.264166,
+      "val_mrr20": 0.083686,
+      "elapsed_s": 77.9,
+      "best": true
+    },
+    {
+      "epoch": 3,
+      "loss": 7.930148,
+      "val_hr20": 0.276427,
+      "val_mrr20": 0.089051,
+      "elapsed_s": 78.0,
+      "best": true
+    },
+    {
+      "epoch": 4,
+      "loss": 7.86297,
+      "val_hr20": 0.280651,
+      "val_mrr20": 0.091848,
+      "elapsed_s": 77.9,
+      "best": true
+    },
+    {
+      "epoch": 5,
+      "loss": 7.808194,
+      "val_hr20": 0.284463,
+      "val_mrr20": 0.093708,
+      "elapsed_s": 77.8,
+      "best": true
+    },
+    {
+      "epoch": 6,
+      "loss": 7.755254,
+      "val_hr20": 0.284051,
+      "val_mrr20": 0.093838,
+      "elapsed_s": 78.3,
+      "best": false
+    },
+    {
+      "epoch": 7,
+      "loss": 7.749244,
+      "val_hr20": 0.284463,
+      "val_mrr20": 0.094147,
+      "elapsed_s": 78.1,
+      "best": false
+    },
+    {
+      "epoch": 8,
+      "loss": 7.744064,
+      "val_hr20": 0.284257,
+      "val_mrr20": 0.094098,
+      "elapsed_s": 78.1,
+      "best": false
+    },
+    {
+      "epoch": 9,
+      "loss": 7.738586,
+      "val_hr20": 0.284566,
+      "val_mrr20": 0.094405,
+      "elapsed_s": 78.0,
+      "best": true
+    },
+    {
+      "epoch": 10,
+      "loss": 7.737964,
+      "val_hr20": 0.284669,
+      "val_mrr20": 0.094574,
+      "elapsed_s": 78.1,
+      "best": true
+    },
+    {
+      "epoch": 11,
+      "loss": 7.737449,
+      "val_hr20": 0.284154,
+      "val_mrr20": 0.094551,
+      "elapsed_s": 78.0,
+      "best": false
+    },
+    {
+      "epoch": 12,
+      "loss": 7.736784,
+      "val_hr20": 0.284566,
+      "val_mrr20": 0.094509,
+      "elapsed_s": 78.0,
+      "best": false
+    },
+    {
+      "epoch": 13,
+      "loss": 7.736672,
+      "val_hr20": 0.284566,
+      "val_mrr20": 0.094509,
+      "elapsed_s": 78.0,
+      "best": false
+    },
+    {
+      "epoch": 14,
+      "loss": 7.736545,
+      "val_hr20": 0.284463,
+      "val_mrr20": 0.094487,
+      "elapsed_s": 78.0,
+      "best": false
+    },
+    {
+      "epoch": 15,
+      "loss": 7.736443,
+      "val_hr20": 0.284875,
+      "val_mrr20": 0.094558,
+      "elapsed_s": 77.9,
+      "best": true
+    },
+    {
+      "epoch": 16,
+      "loss": 7.736438,
+      "val_hr20": 0.284566,
+      "val_mrr20": 0.094473,
+      "elapsed_s": 78.0,
+      "best": false
+    },
+    {
+      "epoch": 17,
+      "loss": 7.736426,
+      "val_hr20": 0.284257,
+      "val_mrr20": 0.0943,
+      "elapsed_s": 78.0,
+      "best": false
+    },
+    {
+      "epoch": 18,
+      "loss": 7.736417,
+      "val_hr20": 0.284463,
+      "val_mrr20": 0.094516,
+      "elapsed_s": 78.1,
+      "best": false
+    },
+    {
+      "epoch": 19,
+      "loss": 7.736409,
+      "val_hr20": 0.284566,
+      "val_mrr20": 0.094558,
+      "elapsed_s": 78.1,
+      "best": false
+    },
+    {
+      "epoch": 20,
+      "loss": 7.736414,
+      "val_hr20": 0.284669,
+      "val_mrr20": 0.094438,
+      "elapsed_s": 78.1,
+      "best": false
+    }
+  ],
+  "results": {
+    "overall": {
+      "HR@10": 0.17000358808754934,
+      "MRR@10": 0.07434360779355396,
+      "HR@20": 0.22856117689271618,
+      "MRR@20": 0.07837180350826468
+    },
+    "cold": {
+      "HR@10": 0.0,
+      "MRR@10": 0.0,
+      "HR@20": 0.0011307953260459858,
+      "MRR@20": 7.947668614837858e-05
+    },
+    "n_total": 13935,
+    "n_cold": 2653
+  }
+}

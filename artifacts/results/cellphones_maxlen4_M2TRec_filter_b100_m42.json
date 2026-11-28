@@ -1,0 +1,41 @@
+{
+  "dataset": "cellphones_maxlen4",
+  "ablation": "M2TRec",
+  "seed": 42,
+  "best_epoch": 10,
+  "test": {
+    "HR@10": 0.038199722424162315,
+    "MRR@10": 0.03559456408739337,
+    "Cold_HR@10": 0.0008955223880597015,
+    "Cold_MRR@10": 0.0002416488983653163,
+    "StrictCold_HR@10": 0.0008955223880597015,
+    "StrictCold_MRR@10": 0.0002416488983653163,
+    "RevisitCold_HR@10": 0.0,
+    "RevisitCold_MRR@10": 0.0,
+    "HR@20": 0.045337386821756656,
+    "MRR@20": 0.03606106325553341,
+    "Cold_HR@20": 0.00208955223880597,
+    "Cold_MRR@20": 0.00032345789847753714,
+    "StrictCold_HR@20": 0.00208955223880597,
+    "StrictCold_MRR@20": 0.00032345789847753714,
+    "RevisitCold_HR@20": 0.0,
+    "RevisitCold_MRR@20": 0.0,
+    "n_overall": 15131,
+    "n_cold": 3350,
+    "n_strict_cold": 3350,
+    "n_revisit_cold": 0
+  },
+  "config": {
+    "d": 128,
+    "n_heads": 2,
+    "n_layers": 2,
+    "dropout": 0.1,
+    "mask_prob": 0.15,
+    "lambda_mask": 0.5,
+    "epochs": 30,
+    "batch_size": 100,
+    "lr": 0.001,
+    "wd": 1e-05,
+    "patience": 5
+  }
+}

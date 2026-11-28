@@ -1,5 +1,43 @@
 # CatPro-CL: Category-Prototype Alignment for Cold-Start Session-Based Recommendation via Contrastive Learning
 
+## Resubmission release (`v2.0-resubmission`)
+
+This release accompanies the revised manuscript *Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information* (IEEE Access, manuscript Access-2026-44737). The public commit `d81d8b7` of the original submission did not run (wrong import paths) and contained no result files. This release fixes both and adds everything that Section V of the manuscript lists.
+
+| Item (manuscript Section V; Supplementary Material, Section S12) | Where |
+|---|---|
+| CatPro-CL and baseline code with corrected import paths; run and checkpoint names that encode λ, ρ, σ, the partition seed and the model seed | `catprocl/`, `baselines/`, `catprocl/run_meta.py` |
+| Preprocessing, with the fixed Yoochoose 1/64 category mapping, and the validation-cold protocol (VCP) builder | `preprocessing/`, `preprocessing/build_vcp.py` |
+| Cold-item lists of the development split (seed 42) and of the ten partitions (seeds 101–110): field `cold_items` of each `meta.json` | `artifacts/partitions/<dataset>/<split>/meta.json`, `artifacts/partitions/SHA256SUMS`; partition hashes in `revision/g3/partitions/partition_hashes.csv` |
+| Tie-aware evaluator (Section IV-D) with its 12 unit tests (70 tests in total) | `evaluation/evaluator.py`, `tests/test_tieaware.py`, `tests/` |
+| Evaluation and selection protocol in three versions | `revision/protocol.md` at commits `5b63c40` (v1), `8232bd0` (v2, before any selection run) and `dfe9f1f` (v3, locked configurations, before the partitions were generated); `revision/locked_config.json` |
+| Selection and statistics tables | `revision/g3/selection/`, `revision/g3/stats/`, `revision/g3/analysis/` |
+| Run manifest, with one result file (or one result folder for the re-evaluations of archived checkpoints) per run | `revision/runs_manifest.csv` (columns `release_file`, `release_sha256`) and `artifacts/results/` |
+| G3 tooling (partitions, task generation, selection, statistics) | `tools/g3/` (see `tools/g3/README.md`) |
+
+**Corrected pipeline.** The default options follow the original code path, which produced the development-split numbers. The ten-partition results use the corrected pipeline, enabled by explicit options:
+- category ids shifted by one (`--cat_offset`);
+- one checkpoint-selection rule for every method (`--ckpt_rule corrected`);
+- mixed precision disabled (`--use_amp false`);
+- no inference-time perturbation (`--perturbation_std 0`).
+
+Example, CatPro-CL on CellPhones, partition 101, model seed 11 (the `command` column of the manifest lists every run):
+
+```bash
+python catprocl/train.py --config configs/catprocl_cellphones_a11.yaml \
+  --data_dir <data>/amazon_cellphones_unified/cold_20_p101 --ablation A11 --seed 11 \
+  --lambda_proto 0.1 --mask_prob 0.5 --perturbation_std 0 --use_amp false \
+  --cat_offset --ckpt_rule corrected --output_dir <out> --checkpoint_dir <ckpt>
+```
+
+**Configurations selected on the validation-cold protocol** (`revision/locked_config.json`): (λ, ρ) = (0.30, 0.50) on RetailRocket and Diginetica, (0.50, 0.50) on Yoochoose 1/64 and (0.10, 0.50) on CellPhones. The values λ = 0.5, ρ = 0.05 used below are the former operating point of the development analyses.
+
+**Tests.** `python tools/run_tests.py` (standard library runner; the evaluator tests need NumPy and PyTorch).
+
+**Data.** The raw datasets are not redistributed. Build the unified bases with the scripts below. `tools/g3/make_partitions.py` regenerates the partitions from `revision/locked_config.json`; their files can be checked against `revision/g3/partitions/partition_hashes.csv`.
+
+---
+
 ---
 
 ## Overview
@@ -12,7 +50,7 @@ CatPro-CL addresses the cold-start problem in session-based recommendation. Cold
 4. **Prototype Simulation Masking (PSM)** — during training, randomly replaces a warm target's embedding with its category prototype (probability ρ = 0.05, restricted to categories containing cold items), so the model learns to score prototype-represented cold items correctly
 5. **Cold inference** — at test time, substitutes cold item embeddings with their category prototype
 
-The full CatPro-CL model uses λ = 0.5, ρ = 0.05, τ = 0.1.
+The former development operating point was λ = 0.5, ρ = 0.05, τ = 0.1; see "Resubmission release" above for the configurations selected on the validation-cold protocol.
 
 ---
 

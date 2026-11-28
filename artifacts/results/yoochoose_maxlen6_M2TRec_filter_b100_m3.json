@@ -1,0 +1,41 @@
+{
+  "dataset": "yoochoose_maxlen6",
+  "ablation": "M2TRec",
+  "seed": 3,
+  "best_epoch": 12,
+  "test": {
+    "HR@10": 0.3612489991993595,
+    "MRR@10": 0.20963882216884616,
+    "Cold_HR@10": 0.04702495201535509,
+    "Cold_MRR@10": 0.042189166133503944,
+    "StrictCold_HR@10": 0.04702495201535509,
+    "StrictCold_MRR@10": 0.042189166133503944,
+    "RevisitCold_HR@10": 0.0,
+    "RevisitCold_MRR@10": 0.0,
+    "HR@20": 0.4076861489191353,
+    "MRR@20": 0.2128357286949114,
+    "Cold_HR@20": 0.04990403071017274,
+    "Cold_MRR@20": 0.04234097720308448,
+    "StrictCold_HR@20": 0.04990403071017274,
+    "StrictCold_MRR@20": 0.04234097720308448,
+    "RevisitCold_HR@20": 0.0,
+    "RevisitCold_MRR@20": 0.0,
+    "n_overall": 6245,
+    "n_cold": 1042,
+    "n_strict_cold": 1042,
+    "n_revisit_cold": 0
+  },
+  "config": {
+    "d": 128,
+    "n_heads": 2,
+    "n_layers": 2,
+    "dropout": 0.1,
+    "mask_prob": 0.15,
+    "lambda_mask": 0.5,
+    "epochs": 30,
+    "batch_size": 100,
+    "lr": 0.001,
+    "wd": 1e-05,
+    "patience": 5
+  }
+}

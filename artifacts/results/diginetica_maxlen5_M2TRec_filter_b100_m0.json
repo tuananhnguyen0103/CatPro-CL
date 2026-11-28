@@ -1,0 +1,41 @@
+{
+  "dataset": "diginetica_maxlen5",
+  "ablation": "M2TRec",
+  "seed": 0,
+  "best_epoch": 10,
+  "test": {
+    "HR@10": 0.05669737774627923,
+    "MRR@10": 0.02293849266614276,
+    "Cold_HR@10": 0.16967706622879036,
+    "Cold_MRR@10": 0.04506042519178808,
+    "StrictCold_HR@10": 0.16967706622879036,
+    "StrictCold_MRR@10": 0.04506042519178808,
+    "RevisitCold_HR@10": 0.0,
+    "RevisitCold_MRR@10": 0.0,
+    "HR@20": 0.09051331375923863,
+    "MRR@20": 0.02521280350364463,
+    "Cold_HR@20": 0.29009304871373837,
+    "Cold_MRR@20": 0.05327944295164577,
+    "StrictCold_HR@20": 0.29009304871373837,
+    "StrictCold_MRR@20": 0.05327944295164577,
+    "RevisitCold_HR@20": 0.0,
+    "RevisitCold_MRR@20": 0.0,
+    "n_overall": 9877,
+    "n_cold": 1827,
+    "n_strict_cold": 1827,
+    "n_revisit_cold": 0
+  },
+  "config": {
+    "d": 128,
+    "n_heads": 2,
+    "n_layers": 2,
+    "dropout": 0.1,
+    "mask_prob": 0.15,
+    "lambda_mask": 0.5,
+    "epochs": 30,
+    "batch_size": 100,
+    "lr": 0.001,
+    "wd": 1e-05,
+    "patience": 5
+  }
+}

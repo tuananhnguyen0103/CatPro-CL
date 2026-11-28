@@ -1,0 +1,41 @@
+{
+  "dataset": "retailrocket_fullen",
+  "ablation": "M2TRec",
+  "seed": 1,
+  "best_epoch": 3,
+  "test": {
+    "HR@10": 0.12239490647368213,
+    "MRR@10": 0.07397999536746719,
+    "Cold_HR@10": 0.12616954919194784,
+    "Cold_MRR@10": 0.03583500974343049,
+    "StrictCold_HR@10": 0.12616954919194784,
+    "StrictCold_MRR@10": 0.03583500974343049,
+    "RevisitCold_HR@10": 0.0,
+    "RevisitCold_MRR@10": 0.0,
+    "HR@20": 0.16648870961363546,
+    "MRR@20": 0.07696513872596959,
+    "Cold_HR@20": 0.2248369719308194,
+    "Cold_MRR@20": 0.04255081950158235,
+    "StrictCold_HR@20": 0.2248369719308194,
+    "StrictCold_MRR@20": 0.04255081950158235,
+    "RevisitCold_HR@20": 0.0,
+    "RevisitCold_MRR@20": 0.0,
+    "n_overall": 25287,
+    "n_cold": 3527,
+    "n_strict_cold": 3527,
+    "n_revisit_cold": 0
+  },
+  "config": {
+    "d": 128,
+    "n_heads": 2,
+    "n_layers": 2,
+    "dropout": 0.1,
+    "mask_prob": 0.15,
+    "lambda_mask": 0.5,
+    "epochs": 30,
+    "batch_size": 100,
+    "lr": 0.001,
+    "wd": 1e-05,
+    "patience": 5
+  }
+}

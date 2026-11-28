@@ -1,0 +1,40 @@
+{
+  "dataset": "retailrocket_maxlen4",
+  "ablation": "LetItGo",
+  "seed": 1,
+  "best_epoch": 21,
+  "test": {
+    "HR@10": 0.5570234190955702,
+    "MRR@10": 0.3963752129025352,
+    "Cold_HR@10": 0.007992007992007992,
+    "Cold_MRR@10": 0.0012253619396476539,
+    "StrictCold_HR@10": 0.007992007992007992,
+    "StrictCold_MRR@10": 0.0012253619396476539,
+    "RevisitCold_HR@10": 0.0,
+    "RevisitCold_MRR@10": 0.0,
+    "HR@20": 0.6142546999861426,
+    "MRR@20": 0.40035213993790825,
+    "Cold_HR@20": 0.03263403263403263,
+    "Cold_MRR@20": 0.0028576204864313036,
+    "StrictCold_HR@20": 0.03263403263403263,
+    "StrictCold_MRR@20": 0.0028576204864313036,
+    "RevisitCold_HR@20": 0.0,
+    "RevisitCold_MRR@20": 0.0,
+    "n_overall": 21649,
+    "n_cold": 3003,
+    "n_strict_cold": 3003,
+    "n_revisit_cold": 0
+  },
+  "config": {
+    "d": 128,
+    "n_heads": 2,
+    "n_layers": 2,
+    "dropout": 0.1,
+    "lambda_delta": 0.01,
+    "epochs": 30,
+    "batch_size": 100,
+    "lr": 0.001,
+    "wd": 1e-05,
+    "patience": 5
+  }
+}

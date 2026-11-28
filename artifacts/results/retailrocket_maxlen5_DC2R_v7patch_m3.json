@@ -1,0 +1,208 @@
+{
+  "model": "DC2R_official",
+  "dataset": "retailrocket_maxlen5",
+  "use_cat_as_attr": true,
+  "seed": 3,
+  "best_epoch": 16,
+  "best_val_hr20": 0.2732925196097188,
+  "n_epochs_run": 21,
+  "hparams": {
+    "hiddenSize": 100,
+    "n_attr1": 942,
+    "n_taxo": 942,
+    "n_node": 44185,
+    "temperature": 0.005,
+    "sentinel": false,
+    "lr": 0.001,
+    "l2": 1e-05,
+    "gama": 1.0,
+    "n_layers": 2,
+    "n_heads": 2
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "loss": 10.200095,
+      "val_hr20": 0.101205,
+      "val_mrr20": 0.05116,
+      "elapsed_s": 40.7,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "loss": 9.012453,
+      "val_hr20": 0.236465,
+      "val_mrr20": 0.123665,
+      "elapsed_s": 40.6,
+      "best": true
+    },
+    {
+      "epoch": 3,
+      "loss": 8.363798,
+      "val_hr20": 0.25067,
+      "val_mrr20": 0.132825,
+      "elapsed_s": 40.6,
+      "best": true
+    },
+    {
+      "epoch": 4,
+      "loss": 8.271932,
+      "val_hr20": 0.262053,
+      "val_mrr20": 0.138767,
+      "elapsed_s": 40.5,
+      "best": true
+    },
+    {
+      "epoch": 5,
+      "loss": 8.186806,
+      "val_hr20": 0.27071,
+      "val_mrr20": 0.143907,
+      "elapsed_s": 40.4,
+      "best": true
+    },
+    {
+      "epoch": 6,
+      "loss": 8.125103,
+      "val_hr20": 0.271523,
+      "val_mrr20": 0.144479,
+      "elapsed_s": 40.5,
+      "best": true
+    },
+    {
+      "epoch": 7,
+      "loss": 8.116312,
+      "val_hr20": 0.272336,
+      "val_mrr20": 0.145185,
+      "elapsed_s": 40.4,
+      "best": true
+    },
+    {
+      "epoch": 8,
+      "loss": 8.10796,
+      "val_hr20": 0.273053,
+      "val_mrr20": 0.145293,
+      "elapsed_s": 40.5,
+      "best": true
+    },
+    {
+      "epoch": 9,
+      "loss": 8.101639,
+      "val_hr20": 0.27291,
+      "val_mrr20": 0.145456,
+      "elapsed_s": 40.6,
+      "best": false
+    },
+    {
+      "epoch": 10,
+      "loss": 8.100747,
+      "val_hr20": 0.273149,
+      "val_mrr20": 0.14546,
+      "elapsed_s": 40.6,
+      "best": true
+    },
+    {
+      "epoch": 11,
+      "loss": 8.099876,
+      "val_hr20": 0.273149,
+      "val_mrr20": 0.145549,
+      "elapsed_s": 40.4,
+      "best": false
+    },
+    {
+      "epoch": 12,
+      "loss": 8.099192,
+      "val_hr20": 0.273197,
+      "val_mrr20": 0.145515,
+      "elapsed_s": 40.4,
+      "best": true
+    },
+    {
+      "epoch": 13,
+      "loss": 8.099093,
+      "val_hr20": 0.273245,
+      "val_mrr20": 0.145533,
+      "elapsed_s": 40.4,
+      "best": true
+    },
+    {
+      "epoch": 14,
+      "loss": 8.098987,
+      "val_hr20": 0.273245,
+      "val_mrr20": 0.145518,
+      "elapsed_s": 40.4,
+      "best": false
+    },
+    {
+      "epoch": 15,
+      "loss": 8.098904,
+      "val_hr20": 0.273197,
+      "val_mrr20": 0.145482,
+      "elapsed_s": 40.5,
+      "best": false
+    },
+    {
+      "epoch": 16,
+      "loss": 8.098922,
+      "val_hr20": 0.273293,
+      "val_mrr20": 0.145494,
+      "elapsed_s": 40.4,
+      "best": true
+    },
+    {
+      "epoch": 17,
+      "loss": 8.098891,
+      "val_hr20": 0.273293,
+      "val_mrr20": 0.145561,
+      "elapsed_s": 40.6,
+      "best": false
+    },
+    {
+      "epoch": 18,
+      "loss": 8.098889,
+      "val_hr20": 0.273293,
+      "val_mrr20": 0.145475,
+      "elapsed_s": 40.5,
+      "best": false
+    },
+    {
+      "epoch": 19,
+      "loss": 8.098899,
+      "val_hr20": 0.273245,
+      "val_mrr20": 0.145487,
+      "elapsed_s": 40.4,
+      "best": false
+    },
+    {
+      "epoch": 20,
+      "loss": 8.098906,
+      "val_hr20": 0.273197,
+      "val_mrr20": 0.145492,
+      "elapsed_s": 40.5,
+      "best": false
+    },
+    {
+      "epoch": 21,
+      "loss": 8.098875,
+      "val_hr20": 0.273197,
+      "val_mrr20": 0.145488,
+      "elapsed_s": 40.5,
+      "best": false
+    }
+  ],
+  "results": {
+    "overall": {
+      "HR@10": 0.20965625819994751,
+      "MRR@10": 0.12720069237059528,
+      "HR@20": 0.2414501880521298,
+      "MRR@20": 0.12945005102118332
+    },
+    "cold": {
+      "HR@10": 0.0,
+      "MRR@10": 0.0,
+      "HR@20": 0.0,
+      "MRR@20": 0.0
+    },
+    "n_total": 22866,
+    "n_cold": 3179
+  }
+}

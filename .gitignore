@@ -45,7 +45,15 @@ Thumbs.db
 *.pdf
 *.svg
 
+# ── Confidential: manuscript under review + reviewer documents (repo is public) ─
+paper/
+reviewer_reply/
+CLAUDE.local.md
+
 # ── Temp / scratch ────────────────────────────────────────────────────────────
 *.tmp
 *.bak
 ~$*
+
+# ── Release artifacts of the resubmission (results per run, partition lists) ─
+!artifacts/results/

@@ -1,0 +1,41 @@
+{
+  "dataset": "cellphones_fullen",
+  "ablation": "M2TRec",
+  "seed": 0,
+  "best_epoch": 10,
+  "test": {
+    "HR@10": 0.03863649126747908,
+    "MRR@10": 0.03533854173630666,
+    "Cold_HR@10": 0.0010185892538833714,
+    "Cold_MRR@10": 0.00022635316752963813,
+    "StrictCold_HR@10": 0.0010185892538833714,
+    "StrictCold_MRR@10": 0.00022635316752963813,
+    "RevisitCold_HR@10": 0.0,
+    "RevisitCold_MRR@10": 0.0,
+    "HR@20": 0.04150053349806256,
+    "MRR@20": 0.03553043788100018,
+    "Cold_HR@20": 0.006366182836771072,
+    "Cold_MRR@20": 0.0005929559995303939,
+    "StrictCold_HR@20": 0.006366182836771072,
+    "StrictCold_MRR@20": 0.0005929559995303939,
+    "RevisitCold_HR@20": 0.0,
+    "RevisitCold_MRR@20": 0.0,
+    "n_overall": 17807,
+    "n_cold": 3927,
+    "n_strict_cold": 3927,
+    "n_revisit_cold": 0
+  },
+  "config": {
+    "d": 128,
+    "n_heads": 2,
+    "n_layers": 2,
+    "dropout": 0.1,
+    "mask_prob": 0.15,
+    "lambda_mask": 0.5,
+    "epochs": 30,
+    "batch_size": 100,
+    "lr": 0.001,
+    "wd": 1e-05,
+    "patience": 5
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "model": "DC2R_official",
+  "dataset": "yoochoose_1_64",
+  "use_cat_as_attr": true,
+  "seed": 3,
+  "best_epoch": 5,
+  "best_val_hr20": 0.544,
+  "n_epochs_run": 10,
+  "hparams": {
+    "hiddenSize": 128,
+    "n_attr1": 18,
+    "n_taxo": 18,
+    "n_node": 7204,
+    "temperature": 0.005,
+    "sentinel": false,
+    "lr": 0.001,
+    "l2": 1e-05,
+    "gama": 1.0,
+    "n_layers": 2,
+    "n_heads": 2
+  },
+  "training_history": [
+    {
+      "epoch": 1,
+      "loss": 6.858443,
+      "val_hr20": 0.407833,
+      "val_mrr20": 0.168072,
+      "elapsed_s": 27.8,
+      "best": true
+    },
+    {
+      "epoch": 2,
+      "loss": 5.783732,
+      "val_hr20": 0.523,
+      "val_mrr20": 0.232447,
+      "elapsed_s": 27.4,
+      "best": true
+    },
+    {
+      "epoch": 3,
+      "loss": 5.464041,
+      "val_hr20": 0.531167,
+      "val_mrr20": 0.239945,
+      "elapsed_s": 27.5,
+      "best": true
+    },
+    {
+      "epoch": 4,
+      "loss": 5.425839,
+      "val_hr20": 0.538333,
+      "val_mrr20": 0.245328,
+      "elapsed_s": 27.4,
+      "best": true
+    },
+    {
+      "epoch": 5,
+      "loss": 5.392035,
+      "val_hr20": 0.544,
+      "val_mrr20": 0.248864,
+      "elapsed_s": 27.4,
+      "best": true
+    },
+    {
+      "epoch": 6,
+      "loss": 5.36393,
+      "val_hr20": 0.542833,
+      "val_mrr20": 0.247786,
+      "elapsed_s": 27.5,
+      "best": false
+    },
+    {
+      "epoch": 7,
+      "loss": 5.360096,
+      "val_hr20": 0.543667,
+      "val_mrr20": 0.247824,
+      "elapsed_s": 27.4,
+      "best": false
+    },
+    {
+      "epoch": 8,
+      "loss": 5.356722,
+      "val_hr20": 0.543,
+      "val_mrr20": 0.248181,
+      "elapsed_s": 27.4,
+      "best": false
+    },
+    {
+      "epoch": 9,
+      "loss": 5.353922,
+      "val_hr20": 0.543667,
+      "val_mrr20": 0.249256,
+      "elapsed_s": 27.4,
+      "best": false
+    },
+    {
+      "epoch": 10,
+      "loss": 5.353525,
+      "val_hr20": 0.5435,
+      "val_mrr20": 0.249095,
+      "elapsed_s": 27.4,
+      "best": false
+    }
+  ],
+  "results": {
+    "overall": {
+      "HR@10": 0.3689637170451579,
+      "MRR@10": 0.20498947599574066,
+      "HR@20": 0.4382667710780475,
+      "MRR@20": 0.20986910831552938
+    },
+    "cold": {
+      "HR@10": 0.0,
+      "MRR@10": 0.0,
+      "HR@20": 0.0,
+      "MRR@20": 0.0
+    },
+    "n_total": 7662,
+    "n_cold": 1391
+  }
+}

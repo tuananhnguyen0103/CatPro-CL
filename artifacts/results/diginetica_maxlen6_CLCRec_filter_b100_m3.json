@@ -1,0 +1,42 @@
+{
+  "dataset": "diginetica_maxlen6",
+  "ablation": "CLCRec",
+  "seed": 3,
+  "best_epoch": 30,
+  "test": {
+    "HR@10": 0.2610287387882116,
+    "MRR@10": 0.16258999938983465,
+    "Cold_HR@10": 0.021897810218978103,
+    "Cold_MRR@10": 0.004207507820646507,
+    "StrictCold_HR@10": 0.021897810218978103,
+    "StrictCold_MRR@10": 0.004207507820646507,
+    "RevisitCold_HR@10": 0.0,
+    "RevisitCold_MRR@10": 0.0,
+    "HR@20": 0.2980962840929892,
+    "MRR@20": 0.1651409459760772,
+    "Cold_HR@20": 0.05012165450121654,
+    "Cold_MRR@20": 0.0060676251539169895,
+    "StrictCold_HR@20": 0.05012165450121654,
+    "StrictCold_MRR@20": 0.0060676251539169895,
+    "RevisitCold_HR@20": 0.0,
+    "RevisitCold_MRR@20": 0.0,
+    "n_overall": 10926,
+    "n_cold": 2055,
+    "n_strict_cold": 2055,
+    "n_revisit_cold": 0
+  },
+  "config": {
+    "d": 128,
+    "n_mlp_layers": 2,
+    "dropout": 0.1,
+    "tau": 0.1,
+    "lambda1": 0.1,
+    "lambda2": 0.1,
+    "n_contra_sample": 64,
+    "epochs": 30,
+    "batch_size": 100,
+    "lr": 0.001,
+    "wd": 1e-05,
+    "patience": 5
+  }
+}
