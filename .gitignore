@@ -57,3 +57,7 @@ CLAUDE.local.md
 
 # ── Release artifacts of the resubmission (results per run, partition lists) ─
 !artifacts/results/
+
+# ── Internal project records (not released) ──
+revision/decisions.md
+revision/meetings/

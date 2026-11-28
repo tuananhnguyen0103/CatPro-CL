@@ -10,7 +10,7 @@ This release accompanies the revised manuscript *Category-Prototype Transfer for
 | Preprocessing, with the fixed Yoochoose 1/64 category mapping, and the validation-cold protocol (VCP) builder | `preprocessing/`, `preprocessing/build_vcp.py` |
 | Cold-item lists of the development split (seed 42) and of the ten partitions (seeds 101–110): field `cold_items` of each `meta.json` | `artifacts/partitions/<dataset>/<split>/meta.json`, `artifacts/partitions/SHA256SUMS`; partition hashes in `revision/g3/partitions/partition_hashes.csv` |
 | Tie-aware evaluator (Section IV-D) with its 12 unit tests (70 tests in total) | `evaluation/evaluator.py`, `tests/test_tieaware.py`, `tests/` |
-| Evaluation and selection protocol in three versions | `revision/protocol.md` at commits `5b63c40` (v1), `8232bd0` (v2, before any selection run) and `dfe9f1f` (v3, locked configurations, before the partitions were generated); `revision/locked_config.json` |
+| Evaluation and selection protocol in three versions | `revision/protocol.md` at commits `5b63c40` (v1), `4fddf49` (v2, before any selection run) and `dd8f2ce` (v3, locked configurations, before the partitions were generated); `revision/locked_config.json`; summary in `revision/PROTOCOL_LOCKS.md` |
 | Selection and statistics tables | `revision/g3/selection/`, `revision/g3/stats/`, `revision/g3/analysis/` |
 | Run manifest, with one result file (or one result folder for the re-evaluations of archived checkpoints) per run | `revision/runs_manifest.csv` (columns `release_file`, `release_sha256`) and `artifacts/results/` |
 | G3 tooling (partitions, task generation, selection, statistics) | `tools/g3/` (see `tools/g3/README.md`) |
@@ -76,7 +76,7 @@ We use four datasets: **RetailRocket**, **Diginetica**, **Yoochoose 1/64**, and 
 | Dataset | Source |
 |---|---|
 | RetailRocket | [Kaggle](https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset) |
-| Diginetica | [RecSys 2016 Challenge](https://cikm2016.cs.iupui.edu/cikm-cup/) |
+| Diginetica | [CIKM Cup 2016](https://cikm2016.cs.iupui.edu/cikm-cup/) |
 | Yoochoose | [RecSys 2015 Challenge](https://recsys.acm.org/recsys15/challenge/) |
 | Amazon CellPhones | [Amazon Review Data (2018)](https://cseweb.ucsd.edu/~jmcauley/datasets/amazon_v2/) |
 
@@ -200,7 +200,7 @@ bash scripts/run_baselines_5seeds.sh
 
 Evaluation is **full-ranking** (scores over all ~45k items, no sampled negatives).
 Metrics: **HR@10, HR@20, MRR@10, MRR@20** — reported separately for **Overall** and **Cold** sessions.
-Statistical results use 5 seeds (42, 0, 1, 2, 3); report sample std (ddof=1).
+Development-split results use five model seeds (42, 0, 1, 2, 3); the main results use ten cold-item partitions (partition seeds 101–110, model seed 10 + p); standard deviations are sample standard deviations (ddof = 1).
 
 ```bash
 python scripts/aggregate_results.py
@@ -254,4 +254,4 @@ CatPro-CL/
 
 ## License
 
-The license file is not yet included in this repository; the license will be stated here when the file is added.
+Released under the MIT License (see `LICENSE`).
