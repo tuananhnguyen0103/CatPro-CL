@@ -1,0 +1,13 @@
+{
+  "title": "CatPro-CL v2.0: code, protocol and results for the IEEE Access resubmission (Access-2026-44737)",
+  "upload_type": "software",
+  "version": "v2.0-resubmission",
+  "license": "MIT",
+  "description": "<p>Code, evaluation and selection protocol (three locked versions), cold-item partitions with checksums, and per-run results (1,551 runs) of the paper <em>Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information</em> (T. H. Nguyen, T. A. Nguyen Duc, V.-H. Nguyen; submitted to IEEE Access, manuscript Access-2026-44737).</p><p>Run <code>python tools/verify_release.py</code> to recompute the paper's main comparison from the raw run files (standard library only, no GPU). <code>RELEASE_MANIFEST.md</code> maps every item of the paper's reproducibility statement to its files.</p>",
+  "creators": [
+    {"name": "Nguyen, Thu Ha", "affiliation": "Faculty of Information Technology, Hung Yen University of Technology and Engineering, Vietnam"},
+    {"name": "Nguyen Duc, Tuan Anh", "affiliation": "Faculty of Information Technology, Hung Yen University of Technology and Engineering, Vietnam"},
+    {"name": "Nguyen, Van-Hau", "affiliation": "Faculty of Information Technology, Hung Yen University of Technology and Engineering, Vietnam"}
+  ],
+  "keywords": ["session-based recommendation", "item cold-start", "category prototypes", "contrastive learning", "graph neural networks", "reproducibility"]
+}

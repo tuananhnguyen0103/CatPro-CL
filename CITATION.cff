@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and this release."
+title: "CatPro-CL: code, protocol and results for Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information"
+type: software
+version: v2.0-resubmission
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/tuananhnguyen0103/CatPro-CL"
+keywords:
+  - session-based recommendation
+  - item cold-start
+  - category prototypes
+  - contrastive learning
+  - graph neural networks
+authors:
+  - family-names: Nguyen
+    given-names: Thu Ha
+    affiliation: "Faculty of Information Technology, Hung Yen University of Technology and Engineering, Vietnam"
+  - family-names: Nguyen Duc
+    given-names: Tuan Anh
+    affiliation: "Faculty of Information Technology, Hung Yen University of Technology and Engineering, Vietnam"
+  - family-names: Nguyen
+    given-names: Van-Hau
+    affiliation: "Faculty of Information Technology, Hung Yen University of Technology and Engineering, Vietnam"
