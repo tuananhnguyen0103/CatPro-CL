@@ -11,7 +11,7 @@ Repository: https://github.com/tuananhnguyen0103/CatPro-CL. Each row is one item
 | 5 | Log of the 12 unit tests of the tie-aware evaluator (70 tests in total) | `revision/tests_log_2026-11-29.txt` (`tests/test_tieaware.py`: 12 passed) | `python tools/run_tests.py` |
 | 6 | Configuration-selection log (Supplementary Table S4) | `revision/g3/selection/` (`stage1_table.csv`, `stage2_candidates.csv`, `final_candidates.csv` sha256 aef2f561b0bbe290…, `stability_table.csv`) | 196 selection runs; 12 selections equal Table S4 |
 | 7 | Cold-item lists and checksums per partition | `artifacts/partitions/<dataset>/<split>/meta.json` (field `cold_items`), `artifacts/partitions/SHA256SUMS`, `revision/g3/partitions/partition_hashes.csv` | `sha256sum -c artifacts/partitions/SHA256SUMS` |
-| 8 | DOI | Zenodo record of this release: [DOI] | — |
+| 8 | DOI | Zenodo record of this release: https://doi.org/10.5281/zenodo.24646027 | — |
 
 One-command check of the main comparison from the raw run files: `python tools/verify_release.py`.
 

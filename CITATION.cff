@@ -5,6 +5,7 @@ type: software
 version: v2.0-resubmission
 date-released: 2026-11-29
 license: MIT
+doi: 10.5281/zenodo.24646027
 repository-code: "https://github.com/tuananhnguyen0103/CatPro-CL"
 keywords:
   - session-based recommendation
