@@ -1,0 +1,2 @@
+comparison,query_set,mean_pp,ci95_lo,ci95_hi,k_higher_of_10,ci_contains_0,k_le_7,branch,rule
+"CatPro-CL S-Cold − fallback (M2TRec-style, tuned)","cold queries, target not one of the 39 relabelled items",2.793874240398604,1.1287451391669203,4.459003341630288,9,False,False,robust: only the Section VI sentence,/home/ds_server/catprocl_v4/work/release_wt/revision/g3/B1v2_yoochoose_unaffected_rule.md

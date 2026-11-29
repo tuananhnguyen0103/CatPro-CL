@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the paper and this release."
 title: "CatPro-CL: code, protocol and results for Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information"
 type: software
-version: v2.0-resubmission
+version: v2.0.1-resubmission
 date-released: 2026-11-29
 license: MIT
-doi: 10.5281/zenodo.24646027
+doi: 10.5281/zenodo.24646026
 repository-code: "https://github.com/tuananhnguyen0103/CatPro-CL"
 keywords:
   - session-based recommendation

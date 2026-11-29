@@ -1,0 +1,9 @@
+dataset,control,mean_diff_pp,ci95_lo,ci95_hi,k_higher_of_10,ci_above_0,k_ge_9,both_conditions,outcome,rule_dataset,rule_verdict_RR_and_Digi
+retailrocket,CatPop-ColdFirst,44.41585773182064,43.93636330271143,44.895352160929846,10,True,True,True,outperforms,True,outperforms
+retailrocket,SessCat-ColdFirst,1.6260639675704716,1.3544967164550785,1.8976312186858646,10,True,True,True,outperforms,True,outperforms
+diginetica,CatPop-ColdFirst,42.157166796970515,41.53559073806268,42.77874285587835,10,True,True,True,outperforms,True,outperforms
+diginetica,SessCat-ColdFirst,1.5659439253592695,1.1348576977656,1.997030152952939,10,True,True,True,outperforms,True,outperforms
+yoochoose,CatPop-ColdFirst,-2.8097460748405325,-3.4796517928991997,-2.1398403567818653,0,False,False,False,does not outperform,False,outperforms
+yoochoose,SessCat-ColdFirst,-3.7159382365693823,-4.461103343783996,-2.970773129354768,0,False,False,False,does not outperform,False,outperforms
+cellphones,CatPop-ColdFirst,1.4748687108631475,0.991769780783168,1.957967640943127,10,True,True,True,outperforms,False,outperforms
+cellphones,SessCat-ColdFirst,-0.5759231738941316,-0.7929261720555446,-0.3589201757327186,0,False,False,False,does not outperform,False,outperforms

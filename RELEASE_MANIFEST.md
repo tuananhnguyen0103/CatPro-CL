@@ -1,4 +1,4 @@
-# Release manifest: `v2.0-resubmission`
+# Release manifest: `v2.0.1-resubmission`
 
 Repository: https://github.com/tuananhnguyen0103/CatPro-CL. Each row is one item that Section V of the manuscript and Supplementary Section S12 promise.
 
@@ -11,7 +11,8 @@ Repository: https://github.com/tuananhnguyen0103/CatPro-CL. Each row is one item
 | 5 | Log of the 12 unit tests of the tie-aware evaluator (70 tests in total) | `revision/tests_log_2026-11-29.txt` (`tests/test_tieaware.py`: 12 passed) | `python tools/run_tests.py` |
 | 6 | Configuration-selection log (Supplementary Table S4) | `revision/g3/selection/` (`stage1_table.csv`, `stage2_candidates.csv`, `final_candidates.csv` sha256 aef2f561b0bbe290…, `stability_table.csv`) | 196 selection runs; 12 selections equal Table S4 |
 | 7 | Cold-item lists and checksums per partition | `artifacts/partitions/<dataset>/<split>/meta.json` (field `cold_items`), `artifacts/partitions/SHA256SUMS`, `revision/g3/partitions/partition_hashes.csv` | `sha256sum -c artifacts/partitions/SHA256SUMS` |
-| 8 | DOI | Zenodo record of this release: https://doi.org/10.5281/zenodo.24646027 | — |
+| 8 | DOI | Zenodo concept DOI (all versions): https://doi.org/10.5281/zenodo.24646026; version DOIs: v2.0-resubmission https://doi.org/10.5281/zenodo.24646027, v2.0.1-resubmission on its Zenodo record | — |
+| 9 | Analyses of the last revision round, rebuilt from the partition files: the two cold-first rows of Table 6, SessCat CategoryHit (Table 5), random-within-category expected value (B7) | `revision/g3/review_2026-11-29/` (`README.md`, `scripts/coldfirst_controls.py`, `results/`) | `python revision/g3/review_2026-11-29/scripts/coldfirst_controls.py --data-root <data> --out <out>`; acceptance 2026-11-29: copy of this release without `.git`, CPU only, Python 3.10.20, numpy 2.2.6, the authors' ten partition folders of the four datasets, 181 s; 9 of 9 output CSV files (1,456 rows) byte-identical to `results/`, exit code 0. B3: `python revision/g3/review_2026-11-29/scripts/b3_check.py` |
 
 One-command check of the main comparison from the raw run files: `python tools/verify_release.py`.
 

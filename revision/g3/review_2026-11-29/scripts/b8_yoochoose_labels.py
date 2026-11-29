@@ -1,14 +1,22 @@
 """B8: Yoochoose 1/64 category labels that depend on test-period (non-training) clicks. CPU only, reads raw clicks.
 
+    python revision/g3/review_2026-11-29/scripts/b8_yoochoose_labels.py --raw-clicks <yoochoose-clicks.dat> \
+        --data-root <data> [--out <out>]
+
+--raw-clicks is the click file of the public RecSys Challenge 2015 dataset (the full file or the 1/64 subset that
+preprocessing/preprocess_yoochoose.py reads); <data> holds yoochoose_unified/ with cold_20/ and cold_20_p101..p110/ built
+by preprocessing/ (see docs/USAGE.md). --out defaults to ../results.
+
 1. Rebuild the unified Yoochoose files in memory with the code of preprocessing/preprocess_yoochoose.py (copied below,
-   unchanged logic; the raw file is already the 1/64 subset, so both --skip_subset and the subset branch are tried and
-   the one that reproduces work/data/yoochoose_unified is used).
+   unchanged logic; the file may already be the 1/64 subset, so both --skip_subset and the subset branch are tried and
+   the one that reproduces <data>/yoochoose_unified is used).
 2. Relabel every catalogue item with the most frequent valid category over the clicks of TRAINING sessions only
    (G0 leakage_check.md section 1: "nếu chỉ dùng click của các phiên train"); list items whose label changes or vanishes.
 3. Count, per partition (cold_20_p101..p110) and on the development split (cold_20), the test queries and the cold test
    queries whose target is one of these items.
-Outputs (RUN/results): b8_relabelled_items.csv, b8_partition_counts.csv, b8_summary.json.
+Outputs (--out): b8_relabelled_items.csv, b8_partition_counts.csv, b8_summary.json.
 """
+import argparse
 import csv
 import json
 import os
@@ -19,9 +27,6 @@ import numpy as np
 import pandas as pd
 
 RUN = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(RUN, "results")
-RAW = "/home/ds_server/catprocl_v4/work/data/raw/yoochoose/yoochoose-clicks.dat"
-UNI = "/home/ds_server/catprocl_v4/work/data/yoochoose_unified"
 INVALID = {"0", ""}
 MIN_LEN, MAX_LEN, MIN_FREQ, FRACTION = 2, 50, 5, 64
 
@@ -80,6 +85,12 @@ def read_lines(p):
 
 
 def main():
+    ap = argparse.ArgumentParser(description="B8: Yoochoose 1/64 category labels that depend on test-period clicks")
+    ap.add_argument("--raw-clicks", required=True, help="yoochoose-clicks.dat (full file or 1/64 subset)")
+    ap.add_argument("--data-root", required=True, help="folder holding yoochoose_unified/ built by preprocessing/")
+    ap.add_argument("--out", default=os.path.join(RUN, "results"), help="output folder (default: ../results)")
+    a = ap.parse_args()
+    RAW, UNI, OUT = a.raw_clicks, os.path.join(a.data_root, "yoochoose_unified"), a.out
     os.makedirs(OUT, exist_ok=True)
     df = pd.read_csv(RAW, header=None, names=["session_id", "timestamp", "item_id", "category"],
                      dtype={"session_id": int, "item_id": int, "category": str})

@@ -1,0 +1,97 @@
+branch,unit,dataset,method,quantity,K,tie_policy,mean,sample_std,n_partitions
+corrected,partition,retailrocket,SessCat,CatHit,1,tie_aware_expected,0.7391354711115252,0.003310736785232816,10
+corrected,partition,retailrocket,SessCat,CatHit,5,tie_aware_expected,0.7884169460802201,0.005439344295634635,10
+corrected,partition,retailrocket,SessCat,CatHit,10,tie_aware_expected,0.801688477866261,0.004694668864480024,10
+corrected,partition,retailrocket,SessCat,CatHit,20,tie_aware_expected,0.8185417071859684,0.0058696112728376425,10
+corrected,partition,retailrocket,SessCat,CatHit,1,optimistic,0.7391354711115252,0.003310736785232816,10
+corrected,partition,retailrocket,SessCat,CatHit,5,optimistic,0.7884169460802201,0.005439344295634635,10
+corrected,partition,retailrocket,SessCat,CatHit,10,optimistic,0.801688477866261,0.004694668864480024,10
+corrected,partition,retailrocket,SessCat,CatHit,20,optimistic,0.8185417071859684,0.0058696112728376425,10
+corrected,partition,retailrocket,SessCat,CatHit,1,pessimistic,0.7391354711115252,0.003310736785232816,10
+corrected,partition,retailrocket,SessCat,CatHit,5,pessimistic,0.7884169460802201,0.005439344295634635,10
+corrected,partition,retailrocket,SessCat,CatHit,10,pessimistic,0.801688477866261,0.004694668864480024,10
+corrected,partition,retailrocket,SessCat,CatHit,20,pessimistic,0.8185417071859684,0.0058696112728376425,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,1,tie_aware_expected,0.04319573410642781,0.004867822960475315,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,5,tie_aware_expected,0.13291609415279493,0.005141052787563974,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,10,tie_aware_expected,0.21313179758028994,0.00627456823496745,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,20,tie_aware_expected,0.3191084976491192,0.007436634487617906,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,1,optimistic,0.04319573410642781,0.004867822960475315,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,5,optimistic,0.13291609415279493,0.005141052787563974,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,10,optimistic,0.21313179758028994,0.00627456823496745,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,20,optimistic,0.3191084976491192,0.007436634487617906,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,1,pessimistic,0.04319573410642781,0.004867822960475315,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,5,pessimistic,0.13291609415279493,0.005141052787563974,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,10,pessimistic,0.21313179758028994,0.00627456823496745,10
+corrected,partition,retailrocket,"CatPop (prior, recomputed)",CatHit,20,pessimistic,0.3191084976491192,0.007436634487617906,10
+corrected,partition,diginetica,SessCat,CatHit,1,tie_aware_expected,0.7989229006258287,0.009840820496094424,10
+corrected,partition,diginetica,SessCat,CatHit,5,tie_aware_expected,0.8631509918739206,0.0073631195913565,10
+corrected,partition,diginetica,SessCat,CatHit,10,tie_aware_expected,0.8716427991141661,0.006170350535141901,10
+corrected,partition,diginetica,SessCat,CatHit,20,tie_aware_expected,0.8830113659226777,0.00616951142670424,10
+corrected,partition,diginetica,SessCat,CatHit,1,optimistic,0.7989797555009643,0.009821701939501484,10
+corrected,partition,diginetica,SessCat,CatHit,5,optimistic,0.8631509918739206,0.0073631195913565,10
+corrected,partition,diginetica,SessCat,CatHit,10,optimistic,0.8716427991141661,0.006170350535141901,10
+corrected,partition,diginetica,SessCat,CatHit,20,optimistic,0.8830113659226777,0.00616951142670424,10
+corrected,partition,diginetica,SessCat,CatHit,1,pessimistic,0.7988660457506931,0.009861533005840752,10
+corrected,partition,diginetica,SessCat,CatHit,5,pessimistic,0.8631509918739206,0.0073631195913565,10
+corrected,partition,diginetica,SessCat,CatHit,10,pessimistic,0.8716427991141661,0.006170350535141901,10
+corrected,partition,diginetica,SessCat,CatHit,20,pessimistic,0.8830113659226777,0.00616951142670424,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,1,tie_aware_expected,0.05110781860926698,0.005069557683707009,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,5,tie_aware_expected,0.18432161697230215,0.010378330013755944,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,10,tie_aware_expected,0.2780399223644678,0.015095251630189665,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,20,tie_aware_expected,0.3931715246808814,0.008742881754410998,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,1,optimistic,0.05110781860926698,0.005069557683707009,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,5,optimistic,0.18432161697230215,0.010378330013755944,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,10,optimistic,0.2780399223644678,0.015095251630189665,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,20,optimistic,0.3931715246808814,0.008742881754410998,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,1,pessimistic,0.05110781860926698,0.005069557683707009,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,5,pessimistic,0.18432161697230215,0.010378330013755944,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,10,pessimistic,0.2780399223644678,0.015095251630189665,10
+corrected,partition,diginetica,"CatPop (prior, recomputed)",CatHit,20,pessimistic,0.3931715246808814,0.008742881754410998,10
+corrected,partition,yoochoose,SessCat,CatHit,1,tie_aware_expected,0.8192034765916517,0.014997433338876882,10
+corrected,partition,yoochoose,SessCat,CatHit,5,tie_aware_expected,0.9803894644293688,0.00420481560734124,10
+corrected,partition,yoochoose,SessCat,CatHit,10,tie_aware_expected,0.9963973591204205,0.002008338582612725,10
+corrected,partition,yoochoose,SessCat,CatHit,20,tie_aware_expected,1.0,0.0,10
+corrected,partition,yoochoose,SessCat,CatHit,1,optimistic,0.8192034765916517,0.014997433338876882,10
+corrected,partition,yoochoose,SessCat,CatHit,5,optimistic,0.9803894644293688,0.00420481560734124,10
+corrected,partition,yoochoose,SessCat,CatHit,10,optimistic,0.9963973591204205,0.002008338582612725,10
+corrected,partition,yoochoose,SessCat,CatHit,20,optimistic,1.0,0.0,10
+corrected,partition,yoochoose,SessCat,CatHit,1,pessimistic,0.8192034765916517,0.014997433338876882,10
+corrected,partition,yoochoose,SessCat,CatHit,5,pessimistic,0.9803894644293688,0.00420481560734124,10
+corrected,partition,yoochoose,SessCat,CatHit,10,pessimistic,0.9963973591204205,0.002008338582612725,10
+corrected,partition,yoochoose,SessCat,CatHit,20,pessimistic,1.0,0.0,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,1,tie_aware_expected,0.7566913034167528,0.02753355503698501,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,5,tie_aware_expected,0.9479992282602202,0.007709393652716272,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,10,tie_aware_expected,0.995665982864972,0.0024037070902929213,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,20,tie_aware_expected,1.0,0.0,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,1,optimistic,0.7566913034167528,0.02753355503698501,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,5,optimistic,0.9479992282602202,0.007709393652716272,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,10,optimistic,0.995665982864972,0.0024037070902929213,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,20,optimistic,1.0,0.0,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,1,pessimistic,0.7566913034167528,0.02753355503698501,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,5,pessimistic,0.9479992282602202,0.007709393652716272,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,10,pessimistic,0.995665982864972,0.0024037070902929213,10
+corrected,partition,yoochoose,"CatPop (prior, recomputed)",CatHit,20,pessimistic,1.0,0.0,10
+corrected,partition,cellphones,SessCat,CatHit,1,tie_aware_expected,0.23202711148859284,0.017369944742599668,10
+corrected,partition,cellphones,SessCat,CatHit,5,tie_aware_expected,0.6113653317373456,0.01493028835890771,10
+corrected,partition,cellphones,SessCat,CatHit,10,tie_aware_expected,0.7557778304340037,0.018899636272755618,10
+corrected,partition,cellphones,SessCat,CatHit,20,tie_aware_expected,0.9028667325676224,0.020821175388173695,10
+corrected,partition,cellphones,SessCat,CatHit,1,optimistic,0.23202711148859284,0.017369944742599668,10
+corrected,partition,cellphones,SessCat,CatHit,5,optimistic,0.6113653317373456,0.01493028835890771,10
+corrected,partition,cellphones,SessCat,CatHit,10,optimistic,0.7557778304340037,0.018899636272755618,10
+corrected,partition,cellphones,SessCat,CatHit,20,optimistic,0.9028667325676224,0.020821175388173695,10
+corrected,partition,cellphones,SessCat,CatHit,1,pessimistic,0.23202711148859284,0.017369944742599668,10
+corrected,partition,cellphones,SessCat,CatHit,5,pessimistic,0.6113653317373456,0.01493028835890771,10
+corrected,partition,cellphones,SessCat,CatHit,10,pessimistic,0.7557778304340037,0.018899636272755618,10
+corrected,partition,cellphones,SessCat,CatHit,20,pessimistic,0.9028667325676224,0.020821175388173695,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,1,tie_aware_expected,0.22408414641685304,0.017358957579841097,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,5,tie_aware_expected,0.5488401882880208,0.028920699866323524,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,10,tie_aware_expected,0.7242540393624208,0.024335463870087705,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,20,tie_aware_expected,0.88461846782081,0.022285611458426398,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,1,optimistic,0.22408414641685304,0.017358957579841097,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,5,optimistic,0.5488401882880208,0.028920699866323524,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,10,optimistic,0.7242540393624208,0.024335463870087705,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,20,optimistic,0.88461846782081,0.022285611458426398,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,1,pessimistic,0.22408414641685304,0.017358957579841097,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,5,pessimistic,0.5488401882880208,0.028920699866323524,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,10,pessimistic,0.7242540393624208,0.024335463870087705,10
+corrected,partition,cellphones,"CatPop (prior, recomputed)",CatHit,20,pessimistic,0.88461846782081,0.022285611458426398,10

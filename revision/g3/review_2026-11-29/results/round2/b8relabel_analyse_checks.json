@@ -1,0 +1,295 @@
+{
+ "mode": "full",
+ "labels": "/home/ds_server/catprocl_v4/work/g4_draft/out/20261129_b8c2/results/b8_training_labels.csv",
+ "gate": {
+  "units": 20,
+  "all_exact": true,
+  "device": [
+   "NVIDIA GeForce RTX 3090 Ti"
+  ]
+ },
+ "original_vs_run_json_max_abs": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "table3_yoochoose_row": {
+  "per_partition_d_6dp_equal": true,
+  "mean_abs_diff": 0.0,
+  "ci_abs_diff": 4.696332212006382e-11,
+  "k_equal": true,
+  "p_equal": true,
+  "table3": {
+   "mean": "2.4423862078655",
+   "ci95_lo": "0.5416861515932787",
+   "ci95_hi": "4.343086264137721",
+   "k_higher": "8",
+   "p_exact_enum": "0.01953125"
+  },
+  "pass": true
+ },
+ "relabelled_control_checks": {
+  "p1": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 393
+   }
+  },
+  "p2": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 396
+   }
+  },
+  "p3": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 394
+   }
+  },
+  "p4": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 389
+   }
+  },
+  "p5": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 395
+   }
+  },
+  "p6": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 397
+   }
+  },
+  "p7": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 396
+   }
+  },
+  "p8": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 396
+   }
+  },
+  "p9": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 398
+   }
+  },
+  "p10": {
+   "e3": {
+    "n_items_eq_npz": true,
+    "is_cold_item_eq_npz": true,
+    "targets_equal_npz_in_order": true,
+    "sess_len_equal_npz": true,
+    "is_cold_query_equal_npz": true,
+    "bruteforce_300q_CatPop": true,
+    "bruteforce_300q_SessCat": true,
+    "bruteforce_300q_CatPopRand": true
+   },
+   "cf": {
+    "targets_eq_dump": true,
+    "is_cold_eq_dump": true,
+    "is_cold_item_eq_dump": true,
+    "cold_items_with_train_pop": 0,
+    "n_uncategorised": 2,
+    "analytic_cold_CatPopColdFirst": true,
+    "bruteforce_CatPopColdFirst": true,
+    "bruteforce_SessCatColdFirst": true,
+    "n_bruteforce_queries": 395
+   }
+  }
+ },
+ "controls_original_max_abs_diff_vs_b1_per_seed": 0.0,
+ "controls_run_json_checks_pass": true,
+ "controls_original_equal_b1_summary": {
+  "CatPop": true,
+  "SessCat": true,
+  "CatPop-ColdFirst": true,
+  "SessCat-ColdFirst": true
+ },
+ "paired_original_equal_b1_stats": {
+  "CatPop": true,
+  "SessCat": true,
+  "CatPop-ColdFirst": true,
+  "SessCat-ColdFirst": true
+ },
+ "all_pass": true
+}

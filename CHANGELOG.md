@@ -1,5 +1,24 @@
 # Changelog
 
+## v2.0.1-resubmission (2026-11-29)
+
+This version makes the analyses of the last revision round checkable from the release; the code and results of v2.0 are unchanged.
+
+### Added
+- **Results of the review analyses** (`revision/g3/review_2026-11-29/results/`): the cold-first controls, SessCat CategoryHit, the random-within-category expected value, the warm-loss decomposition and the Yoochoose 1/64 label counts. Before this version they were excluded by `.gitignore`.
+- **`scripts/coldfirst_controls.py`**: rebuilds the two cold-first rows of Table 6, SessCat CategoryHit@1/5/20 (Table 5) and the random-within-category values from the partition files alone, without per-query dumps. Its outputs are byte-identical to `results/` (manifest row 9).
+- **`scripts/b3_check.py`**: checks the Table 8 decomposition from the released `revision/g3/analysis/partition_e9_decomposition_per_seed.csv`.
+- **Yoochoose 1/64 label sensitivity** (`results/round2/`): two analyses, with the decision rule committed beforehand (`revision/g3/B1v2_yoochoose_unaffected_rule.md`):
+  - the main comparison on the cold queries whose target label does not depend on test-period clicks;
+  - an inference-only re-scoring with training-period labels.
+
+### Changed
+- `scripts/b8_yoochoose_labels.py` takes its paths as arguments.
+- Scripts that needed server-only files were removed from the folder; they remain in `v2.0-resubmission`.
+- `RELEASE_MANIFEST.md`:
+  - row 8 gives the concept DOI;
+  - row 9 records the acceptance test.
+
 ## v2.0-resubmission (2026-11-29)
 
 This release accompanies the revised manuscript. Compared with the public commit of the original submission (`d81d8b7`), it corrects the code and adds what is needed to check every reported number.

@@ -1,0 +1,87 @@
+{
+ "raw_clicks": 482357,
+ "raw_sessions": 144527,
+ "pandas": "3.0.3",
+ "reproduce_skip_subset": {
+  "n_items": 7203,
+  "n_train": 83495,
+  "n_val": 6946,
+  "n_test": 8535,
+  "sessions_identical_to_unified": true
+ },
+ "reproduce_subset_1over64": {
+  "n_items": 260,
+  "n_train": 808,
+  "n_val": 71,
+  "n_test": 72,
+  "sessions_identical_to_unified": false
+ },
+ "mode_used": "skip_subset",
+ "category_partition_identical_to_item2cat_json": true,
+ "n_categories": 17,
+ "n_items_relabelled": 39,
+ "n_lost": 2,
+ "n_catalogue_items_with_tied_mode_all_clicks": 0,
+ "n_relabelled_with_tie": 0,
+ "partitions_n_test_target_relabelled": {
+  "mean": 688.6,
+  "sd": 24.26336973940576,
+  "min": 640.0,
+  "max": 723.0
+ },
+ "partitions_n_cold_test_target_relabelled": {
+  "mean": 148.3,
+  "sd": 106.53955968454994,
+  "min": 34.0,
+  "max": 352.0
+ },
+ "partitions_share_test_pct": {
+  "mean": 8.956045447509627,
+  "sd": 0.31814792184681956,
+  "min": 8.34419817470665,
+  "max": 9.548335974643424
+ },
+ "partitions_share_cold_test_pct": {
+  "mean": 10.82071899802296,
+  "sd": 7.228423552104106,
+  "min": 2.5757575757575757,
+  "max": 23.357664233576642
+ },
+ "partitions_n_relabelled_items_cold": {
+  "mean": 9.2,
+  "sd": 3.2249030993194197,
+  "min": 5.0,
+  "max": 14.0
+ },
+ "partitions_n_test": {
+  "mean": 7689.2,
+  "sd": 93.9903068288309,
+  "min": 7560.0,
+  "max": 7842.0
+ },
+ "partitions_n_cold_test": {
+  "mean": 1332.1,
+  "sd": 92.45233005897327,
+  "min": 1196.0,
+  "max": 1507.0
+ },
+ "partitions_n_test_prefix_contains_relabelled": {
+  "mean": 1359.3,
+  "sd": 173.1557102725752,
+  "min": 943.0,
+  "max": 1520.0
+ },
+ "development_split": {
+  "split": "cold_20",
+  "partition_seed": 42,
+  "n_test": 7662,
+  "n_cold_test": 1391,
+  "n_test_target_relabelled": 629,
+  "n_cold_test_target_relabelled": 219,
+  "share_test_pct": 8.209344818585226,
+  "share_cold_test_pct": 15.744069015097052,
+  "n_relabelled_items_cold": 8,
+  "n_cold_items": 1440,
+  "n_test_prefix_contains_relabelled": 1200
+ }
+}

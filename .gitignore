@@ -55,8 +55,9 @@ CLAUDE.local.md
 *.bak
 ~$*
 
-# ── Release artifacts of the resubmission (results per run, partition lists) ─
+# ── Release artifacts of the resubmission (results per run, partition lists, review analyses) ─
 !artifacts/results/
+!revision/g3/review_2026-11-29/results/
 
 # ── Internal project records (not released) ──
 revision/decisions.md

@@ -1,6 +1,6 @@
 # CatPro-CL: Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24646027.svg)](https://doi.org/10.5281/zenodo.24646027)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24646026.svg)](https://doi.org/10.5281/zenodo.24646026)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 ![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)
 ![Tests](https://img.shields.io/badge/tests-70%20passed-brightgreen.svg)
@@ -9,7 +9,7 @@ This repository holds the code, evaluation protocol, cold-item partitions and pe
 
 > T. H. Nguyen, T. A. Nguyen Duc and V.-H. Nguyen, "Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information," submitted to *IEEE Access* (manuscript Access-2026-44737, revised version).
 
-Release **`v2.0-resubmission`** (archived on Zenodo, DOI [10.5281/zenodo.24646027](https://doi.org/10.5281/zenodo.24646027)) is the exact state used for the revised manuscript. Every number of the main comparison can be recomputed from the files in this repository with one command and no GPU (see [Verify the paper's numbers](#verify-the-papers-numbers)).
+Release **`v2.0.1-resubmission`** is the exact state used for the revised manuscript. It is archived on Zenodo; the concept DOI [10.5281/zenodo.24646026](https://doi.org/10.5281/zenodo.24646026) resolves to the latest version, and `v2.0-resubmission` is [10.5281/zenodo.24646027](https://doi.org/10.5281/zenodo.24646027). Every number of the main comparison can be recomputed from the files in this repository with one command and no GPU (see [Verify the paper's numbers](#verify-the-papers-numbers)).
 
 ## The setting and the method
 
@@ -124,10 +124,10 @@ Please cite the paper (reference above) and this software release:
   title     = {{CatPro-CL}: code, protocol and results for "Category-Prototype Transfer for
                Simulated Item Cold-Start in Session-Based Recommendation Under Restricted
                Side Information"},
-  version   = {v2.0-resubmission},
+  version   = {v2.0.1-resubmission},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.24646027},
+  doi       = {10.5281/zenodo.24646026},
   url       = {https://github.com/tuananhnguyen0103/CatPro-CL}
 }
 ```
