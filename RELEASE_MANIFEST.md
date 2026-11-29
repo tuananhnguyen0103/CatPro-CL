@@ -13,4 +13,6 @@ Repository: https://github.com/tuananhnguyen0103/CatPro-CL. Each row is one item
 | 7 | Cold-item lists and checksums per partition | `artifacts/partitions/<dataset>/<split>/meta.json` (field `cold_items`), `artifacts/partitions/SHA256SUMS`, `revision/g3/partitions/partition_hashes.csv` | `sha256sum -c artifacts/partitions/SHA256SUMS` |
 | 8 | DOI | Zenodo record of this release: [DOI] | — |
 
+One-command check of the main comparison from the raw run files: `python tools/verify_release.py`.
+
 Analyses added after the internal review: `revision/g3/review_2026-11-29/`. Licence: MIT (`LICENSE`).
