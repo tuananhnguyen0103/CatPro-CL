@@ -1,27 +1,99 @@
-# CatPro-CL: Category-Prototype Alignment for Cold-Start Session-Based Recommendation via Contrastive Learning
+# CatPro-CL: Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation
 
-## Resubmission release (`v2.0-resubmission`)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)
+![Tests](https://img.shields.io/badge/tests-70%20passed-brightgreen.svg)
 
-This release accompanies the revised manuscript *Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information* (IEEE Access, manuscript Access-2026-44737). The public commit `d81d8b7` of the original submission did not run (wrong import paths) and contained no result files. This release fixes both and adds everything that Section V of the manuscript lists.
+This repository holds the code, evaluation protocol, cold-item partitions and per-run results of the paper:
 
-| Item (manuscript Section V; Supplementary Material, Section S12) | Where |
+> T. H. Nguyen, T. A. Nguyen Duc and V.-H. Nguyen, "Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information," submitted to *IEEE Access* (manuscript Access-2026-44737, revised version).
+
+Release **`v2.0-resubmission`** is the exact state used for the revised manuscript. Every number of the main comparison can be recomputed from the files in this repository with one command and no GPU (see [Verify the paper's numbers](#verify-the-papers-numbers)).
+
+## The setting and the method
+
+*Simulated train-excluded item cold-start.* Designated cold items are absent from the training and validation sessions but occur in the complete log. The only side information is one flat category label per item.
+
+CatPro-CL extends SR-GNN with four parts:
+- an exponential-moving-average **category prototype bank**;
+- an **item–prototype InfoNCE** loss that aligns warm item representations with their prototypes;
+- **Prototype Simulation Masking (PSM)**, which trains the recommendation loss on prototype-valued targets;
+- **prototype-based cold inference**, which scores every cold item through its category prototype.
+
+All cold items of one category therefore share one score: the cold-start ability is **category-level**.
+
+<p align="center"><img src="docs/architecture.png" width="420" alt="CatPro-CL architecture"></p>
+
+## Main results (ten partitions)
+
+Ten cold-item partitions per dataset (partition seeds 101–110, model seed 10 + p). Both methods were tuned on a validation-cold protocol (20 and 9 configurations) that was locked before the partitions were drawn. The values below are Cold HR@20 (%), mean ± sample SD over the partitions.
+
+| Dataset | CatPro-CL (S-Cold) | M2TRec-style fallback (tuned) | Δ (pp) | 95% CI | k/10 | Holm p |
+|---|---|---|---|---|---|---|
+| RetailRocket | 44.89 ± 0.67 | 37.26 ± 0.62 | +7.63 | [7.06, 8.19] | 10/10 | 0.0078 |
+| Diginetica | 42.73 ± 0.86 | 30.48 ± 1.69 | +12.25 | [11.19, 13.31] | 10/10 | 0.0078 |
+| Yoochoose 1/64 | 7.49 ± 1.05 | 5.04 ± 2.39 | +2.44 | [0.54, 4.34] | 8/10 | 0.0195 |
+| CellPhones | 1.81 ± 0.67 | 0.69 ± 0.22 | +1.12 | [0.60, 1.64] | 10/10 | 0.0078 |
+
+The paper also reports the limits of this result:
+- The Overall cost is large. Overall HR@20 is 39.9 / 32.6 / 59.2 / 58.1% of untuned SR-GNN.
+- A training-free control is close. SessCat-ColdFirst ranks categories by their frequency in the session and places their cold items first; it comes within 1.6 pp of CatPro-CL on RetailRocket and Diginetica, and it is higher on Yoochoose 1/64 and CellPhones. The decision rule for this comparison was fixed before the control was computed: `revision/g3/B1_coldfirst_rule.md`.
+- CellPhones is a boundary case at a very low absolute level.
+
+## Verify the paper's numbers
+
+```bash
+python tools/verify_release.py
+```
+
+The script uses the Python standard library only. In about one second it:
+1. checks the SHA-256 of the 44 released cold-item partition files;
+2. checks that each of the 380 per-partition values of Supplementary Table S7 equals the test metric stored in its run file;
+3. recomputes Table 3 from the raw run files (mean difference, 95% t-interval, k/10, exact Wilcoxon signed-rank test with Holm correction);
+4. checks that the three protocol versions are in the git history.
+
+## What is in this release
+
+| Item (paper Section V, Supplementary S12) | Where |
 |---|---|
-| CatPro-CL and baseline code with corrected import paths; run and checkpoint names that encode λ, ρ, σ, the partition seed and the model seed | `catprocl/`, `baselines/`, `catprocl/run_meta.py` |
-| Preprocessing, with the fixed Yoochoose 1/64 category mapping, and the validation-cold protocol (VCP) builder | `preprocessing/`, `preprocessing/build_vcp.py` |
-| Cold-item lists of the development split (seed 42) and of the ten partitions (seeds 101–110): field `cold_items` of each `meta.json` | `artifacts/partitions/<dataset>/<split>/meta.json`, `artifacts/partitions/SHA256SUMS`; partition hashes in `revision/g3/partitions/partition_hashes.csv` |
-| Tie-aware evaluator (Section IV-D) with its 12 unit tests (70 tests in total) | `evaluation/evaluator.py`, `tests/test_tieaware.py`, `tests/` |
-| Evaluation and selection protocol in three versions | `revision/protocol.md` at commits `5b63c40` (v1), `4fddf49` (v2, before any selection run) and `dd8f2ce` (v3, locked configurations, before the partitions were generated); `revision/locked_config.json`; summary in `revision/PROTOCOL_LOCKS.md` |
-| Selection and statistics tables | `revision/g3/selection/`, `revision/g3/stats/`, `revision/g3/analysis/` |
-| Run manifest, with one result file (or one result folder for the re-evaluations of archived checkpoints) per run | `revision/runs_manifest.csv` (columns `release_file`, `release_sha256`) and `artifacts/results/` |
-| G3 tooling (partitions, task generation, selection, statistics) | `tools/g3/` (see `tools/g3/README.md`) |
+| CatPro-CL and baseline code, corrected import paths; run names encode λ, ρ, σ, partition seed and model seed | `catprocl/`, `baselines/`, `catprocl/run_meta.py` |
+| Tie-aware evaluator (expected HR@K and MRR@K with optimistic and pessimistic bounds) and its 12 unit tests; 70 tests in total | `evaluation/evaluator.py`, `tests/`, log `revision/tests_log_2026-11-29.txt` |
+| Preprocessing, the validation-cold protocol builder, partition generation | `preprocessing/`, `preprocessing/build_vcp.py`, `tools/g3/make_partitions.py` |
+| Evaluation and selection protocol, three locked versions | `revision/protocol.md`, `revision/locked_config.json`, `revision/PROTOCOL_LOCKS.md` |
+| Configuration selection (Supplementary Table S4) and statistics (Table 3, Table S7) | `revision/g3/selection/`, `revision/g3/stats/` |
+| Cold-item lists of the development split and of the ten partitions, with checksums | `artifacts/partitions/`, `revision/g3/partitions/partition_hashes.csv` |
+| One result file or folder per run (1,551 runs) | `artifacts/results/`, indexed by `revision/runs_manifest.csv` |
+| Analyses added in the last revision round (cold-first controls, warm-loss decomposition, random-within-category control, Yoochoose labels) | `revision/g3/review_2026-11-29/` |
+| Item-by-item map of this release | `RELEASE_MANIFEST.md` |
 
-**Corrected pipeline.** The default options follow the original code path, which produced the development-split numbers. The ten-partition results use the corrected pipeline, enabled by explicit options:
-- category ids shifted by one (`--cat_offset`);
-- one checkpoint-selection rule for every method (`--ckpt_rule corrected`);
-- mixed precision disabled (`--use_amp false`);
-- no inference-time perturbation (`--perturbation_std 0`).
+## Protocol timeline
 
-Example, CatPro-CL on CellPhones, partition 101, model seed 11 (the `command` column of the manifest lists every run):
+The protocol was fixed in steps, and each step is a commit made before the results it governs:
+
+| Commit | Date (UTC) | Locked before |
+|---|---|---|
+| `5b63c40` | 2026-11-06 | protocol v1: every run of the corrected pipeline |
+| `4fddf49` | 2026-11-06 | protocol v2: every selection run on the validation-cold protocol |
+| `dd8f2ce` | 2026-11-08 | protocol v3 and `locked_config.json`: generation of the ten partitions |
+| `ca4f16f` | 2026-11-29 | decision rule for the cold-first controls, before they were computed |
+
+`git log -- revision/protocol.md revision/locked_config.json` lists the protocol commits.
+
+## Quick start
+
+```bash
+pip install -r requirements.txt   # Python 3.10; install PyTorch for your CUDA version first
+python tools/run_tests.py         # 70 tests
+python tools/verify_release.py    # recompute the paper's main comparison
+```
+
+**Corrected pipeline.** The ten-partition results use these options:
+- `--cat_offset`: RetailRocket category ids shifted by one;
+- `--ckpt_rule corrected`: one checkpoint rule for every method;
+- `--use_amp false`: mixed precision disabled;
+- `--perturbation_std 0`: no inference-time noise.
+
+The `command` column of `revision/runs_manifest.csv` gives the exact command of every run. Example (CatPro-CL, CellPhones, partition 101):
 
 ```bash
 python catprocl/train.py --config configs/catprocl_cellphones_a11.yaml \
@@ -30,228 +102,35 @@ python catprocl/train.py --config configs/catprocl_cellphones_a11.yaml \
   --cat_offset --ckpt_rule corrected --output_dir <out> --checkpoint_dir <ckpt>
 ```
 
-**Configurations selected on the validation-cold protocol** (`revision/locked_config.json`): (λ, ρ) = (0.30, 0.50) on RetailRocket and Diginetica, (0.50, 0.50) on Yoochoose 1/64 and (0.10, 0.50) on CellPhones. The values λ = 0.5, ρ = 0.05 used below are the former operating point of the development analyses.
+**Configurations selected on the validation-cold protocol** (λ, ρ):
+- (0.30, 0.50) on RetailRocket and Diginetica;
+- (0.50, 0.50) on Yoochoose 1/64;
+- (0.10, 0.50) on CellPhones.
 
-**Tests.** `python tools/run_tests.py` (standard library runner; the evaluator tests need NumPy and PyTorch).
+The raw datasets are not redistributed. [docs/USAGE.md](docs/USAGE.md) explains where to download them and how to build the data, train the models and run the baselines and ablations.
 
-**Data.** The raw datasets are not redistributed. Build the unified bases with the scripts below. `tools/g3/make_partitions.py` regenerates the partitions from `revision/locked_config.json`; their files can be checked against `revision/g3/partitions/partition_hashes.csv`.
+## Changes since the original submission
 
----
+The public commit of the original submission (`d81d8b7`) did not run, because of wrong import paths, and contained no results. [CHANGELOG.md](CHANGELOG.md) lists what this release corrects and adds.
 
----
+## Citation
 
-## Overview
+Please cite the paper (reference above) and this software release:
 
-CatPro-CL addresses the cold-start problem in session-based recommendation. Cold items here are designated train-excluded items: retained catalogue items whose interactions are removed from training and validation (they appear only as test targets). Standard session graph models have no learned embedding for them. Our approach:
-
-1. **SR-GNN backbone** — models each session as a directed graph with a gated GNN
-2. **EMA Category Prototype Bank** — maintains one prototype vector per item category, updated online with momentum 0.99
-3. **Item-Prototype InfoNCE loss** — aligns warm item embeddings toward their category prototypes during training (temperature τ = 0.1)
-4. **Prototype Simulation Masking (PSM)** — during training, randomly replaces a warm target's embedding with its category prototype (probability ρ = 0.05, restricted to categories containing cold items), so the model learns to score prototype-represented cold items correctly
-5. **Cold inference** — at test time, substitutes cold item embeddings with their category prototype
-
-The former development operating point was λ = 0.5, ρ = 0.05, τ = 0.1; see "Resubmission release" above for the configurations selected on the validation-cold protocol.
-
----
-
-## Requirements
-
-```bash
-# Python 3.10+, CUDA 12.x recommended
-pip install -r requirements.txt
-
-# Install PyTorch separately (match your CUDA version):
-# https://pytorch.org/get-started/locally/
-# e.g. pip install torch==2.1.0 --index-url https://download.pytorch.org/whl/cu121
+```bibtex
+@software{catprocl_v2_2026,
+  author    = {Nguyen, Thu Ha and Nguyen Duc, Tuan Anh and Nguyen, Van-Hau},
+  title     = {{CatPro-CL}: code, protocol and results for "Category-Prototype Transfer for
+               Simulated Item Cold-Start in Session-Based Recommendation Under Restricted
+               Side Information"},
+  version   = {v2.0-resubmission},
+  year      = {2026},
+  publisher = {Zenodo},
+  note      = {The Zenodo DOI of this release is given on the GitHub release page and in the paper},
+  url       = {https://github.com/tuananhnguyen0103/CatPro-CL}
+}
 ```
-
----
-
-## Datasets
-
-We use four datasets: **RetailRocket**, **Diginetica**, **Yoochoose 1/64**, and **Amazon CellPhones**.
-
-### Download raw data
-
-| Dataset | Source |
-|---|---|
-| RetailRocket | [Kaggle](https://www.kaggle.com/datasets/retailrocket/ecommerce-dataset) |
-| Diginetica | [CIKM Cup 2016](https://cikm2016.cs.iupui.edu/cikm-cup/) |
-| Yoochoose | [RecSys 2015 Challenge](https://recsys.acm.org/recsys15/challenge/) |
-| Amazon CellPhones | [Amazon Review Data (2018)](https://cseweb.ucsd.edu/~jmcauley/datasets/amazon_v2/) |
-
-### Preprocess
-
-```bash
-bash prepare_datasets.sh both
-
-# Or individually:
-python preprocessing/preprocess_retailrocket.py   --input_dir ~/data/raw/retailrocket --output_dir ~/data/retailrocket_unified
-python preprocessing/preprocess_diginetica.py     --input_dir ~/data/raw/diginetica   --output_dir ~/data/diginetica_unified
-python preprocessing/preprocess_yoochoose.py      --input_dir ~/data/raw/yoochoose    --output_dir ~/data/yoochoose_unified
-python preprocessing/preprocess_amazon_cellphones.py \
-    --review_file ~/data/raw/cellphones/Cell_Phones_and_Accessories_5.json.gz \
-    --meta_file   ~/data/raw/cellphones/meta_Cell_Phones_and_Accessories.json.gz \
-    --output_dir  ~/data/amazon_cellphones_unified
-
-# Submitted layout (partition seed 42 → cold_20/):
-python preprocessing/cold_start_split.py --data_dir ~/data/retailrocket_unified --ratios 20 --legacy_dirname
-# New partitions (revision): writes cold_20_p{seed}/
-python preprocessing/cold_start_split.py --data_dir ~/data/retailrocket_unified --ratios 20 --seed 7
-python preprocessing/sanity_check.py --data_dir ~/data/retailrocket_unified/cold_20
-```
-
-### Data format
-
-Each `cold_NN/` directory contains 7 files:
-
-```
-sessions_train.txt   # one session per line, space-separated item ids, last id = target
-sessions_val.txt
-sessions_test.txt
-item2cat.json        # {item_id: cat_id}
-cat2items.json       # {cat_id: [item_ids]}
-cat_parent.json      # {cat_id: parent_cat_id}
-meta.json            # dataset statistics
-```
-
-Cold items are **non-leaking**: they are removed from all training/validation sessions and appear only as prediction targets in the test set.
-
-Yoochoose: the non-numeric category string (`S`) is mapped to an integer with a deterministic
-sha256-based id (`--cat_map sha256`, default). The legacy `--cat_map hash` used Python `hash()`,
-which depends on `PYTHONHASHSEED`.
-
----
-
-## Training
-
-All hyperparameters come from the YAML config. No script edits needed.
-
-```bash
-# CatPro-CL full model — single seed
-python catprocl/train.py \
-    --config configs/catprocl_retailrocket_a11.yaml \
-    --ablation A11 --seed 42   # A11 = CatPro-CL full model
-
-# Override hyperparameters
-python catprocl/train.py \
-    --config configs/catprocl_diginetica_a11.yaml \
-    --ablation A11 --seed 0 \
-    --lambda_proto 0.5 --mask_prob 0.05 --temperature 0.1 \
-    --output_dir ~/results/diginetica
-
-# Plain SR-GNN baseline
-python catprocl/train.py \
-    --config configs/catprocl_retailrocket_a11.yaml \
-    --ablation A1 --seed 42
-
-# 5-seed sweep (seeds 42, 0, 1, 2, 3)
-bash scripts/run_catprocl_5seeds.sh
-```
-
-### Revision-branch flags (all off by default = submitted behaviour)
-
-| Flag | Scripts | Effect |
-|---|---|---|
-| `--cat_offset` | `train.py`, `m2trec.py`, `letitgo.py` | Shifts 0-based category ids by +1 at load time (RetailRocket Full only); checks 1 ≤ id ≤ n_cats. Marks the run `branch=corrected` |
-| `--skip_test` | same | No test metric is computed or written (validation-only runs) |
-| `--deterministic` | same | `torch.use_deterministic_algorithms(True)`, cuDNN deterministic, `CUBLAS_WORKSPACE_CONFIG=:4096:8` |
-| `--partition_seed` | same | Partition seed for the run name (default: from `cold_NN_p{seed}`, else 42) |
-| `--checkpoint_dir` / `--ckpt_out` | `m2trec.py`, `letitgo.py` | Save the best checkpoint (`train.py` always saves) |
-| `--ckpt_rule {legacy,corrected}` | `train.py`, `m2trec.py`, `letitgo.py` | `legacy` (default): original checkpoint selection. `corrected`: common rule — tie-aware expected HR@20 on validation queries with a warm target, every cold candidate removed, strict improvement, patience from the config (5); then a full-catalogue tie-aware evaluation (σ = 0, cold scores broadcast per category) of the selected checkpoint (`val_at_best` + per-query `.npz`). Requires `--cat_offset` (and `--perturbation_std 0` in `train.py`). LetItGo: the cold vector of category c is the row `cat_emb[c] + δ` of its lowest-id cold item (cold δ are identical within a category, plan v4 S12); JSON key `cold_vector` |
-| `--use_amp {true,false}` | `train.py` | Overrides the config; when the config has no `use_amp` key the corrected branch defaults to `false` |
-
-Checkpoints are named `{dataset}_{method}_{branch}_l{λ}_r{ρ}_s{σ}_p{partition_seed}_m{model_seed}_best.pt`
-(corrected-branch M2TRec: `mp{mask_prob}_lm{λ_mask}` instead of `l…_r…`; LetItGo: `l` = λ_delta, `r` = 0.00,
-both branches; validation-cold runs:
-`p` = `vcp4242`) and never overwrite an existing file. Every result JSON carries `branch`,
-`data_hash` (+ `data_hash_full`), `use_amp`, `ckpt_rule`, `evaluator_version`, `protocol_version`,
-`commit` and `train_commit`; check it with `python tools/check_run.py <result.json>`.
-
-Validation-cold protocol (VCP) directory, built next to the development split (never overwrites,
-never writes into the source):
-
-```bash
-python preprocessing/build_vcp.py --src_dir ~/data/retailrocket_unified/cold_20 \
-    --out_dir ~/data/retailrocket_unified/vcp      # C_val seed 4242; sessions_test.txt is empty
-```
-
-Tests (no pytest needed): `python tools/run_tests.py` (CPU only).
-
-**Graph cache**: on first run, `data_loader.py` builds a session-graph cache under `data_dir/cache/` (~5–10 min). Subsequent runs load it in seconds.
-
----
-
-## Baselines
-
-```bash
-python baselines/popularity.py  --data_dir ~/data/retailrocket_unified/cold_20 --output_dir ~/results/baselines --dataset retailrocket --seed 42
-python baselines/content_knn.py --data_dir ~/data/retailrocket_unified/cold_20 --output_dir ~/results/baselines --dataset retailrocket --seed 42
-python baselines/gcegnn.py      --data_dir ~/data/retailrocket_unified/cold_20 --output_dir ~/results/baselines --dataset retailrocket --seed 42
-python baselines/m2trec.py      --data_dir ~/data/retailrocket_unified/cold_20 --output_dir ~/results/baselines --dataset retailrocket --seed 42
-python baselines/letitgo.py     --data_dir ~/data/retailrocket_unified/cold_20 --output_dir ~/results/baselines --dataset retailrocket --seed 42
-
-bash scripts/run_baselines_5seeds.sh
-```
-
----
-
-## Evaluation
-
-Evaluation is **full-ranking** (scores over all ~45k items, no sampled negatives).
-Metrics: **HR@10, HR@20, MRR@10, MRR@20** — reported separately for **Overall** and **Cold** sessions.
-Development-split results use five model seeds (42, 0, 1, 2, 3); the main results use ten cold-item partitions (partition seeds 101–110, model seed 10 + p); standard deviations are sample standard deviations (ddof = 1).
-
-```bash
-python scripts/aggregate_results.py
-python scripts/report_results.py
-python scripts/validate_paper_numbers.py
-```
-
----
-
-## Ablation Study
-
-```bash
-bash scripts/run_ablation_components.sh
-python scripts/collect_ablation_results.py
-```
-
-| `--ablation` | Description |
-|---|---|
-| `A11` | CatPro-CL full model (EMA bank + InfoNCE + PSM + cold inference) |
-| `A1` | Plain SR-GNN backbone only |
-| `A4` | + EMA prototype bank + InfoNCE (no cold inference) |
-| `A7` | A4 + cold inference at eval |
-
----
-
-## Repository Structure
-
-```
-CatPro-CL/
-├── catprocl/
-│   ├── model.py                # SR-GNN backbone
-│   ├── prototype_bank.py       # EMA category prototype bank
-│   ├── losses.py               # InfoNCE + rec loss
-│   ├── cold_inference.py       # Cold item embedding substitution
-│   ├── data_loader.py          # Dataloader + graph cache
-│   ├── dataset.py              # SessionGraphDataset
-│   ├── train.py                # Training entrypoint
-│   └── ablation/               # Variant modules
-├── baselines/
-├── preprocessing/
-├── evaluation/
-│   └── evaluator.py            # Full-ranking HR@k / MRR@k
-├── configs/
-│   └── ablation_components/
-├── scripts/
-├── prepare_datasets.sh
-└── requirements.txt
-```
-
----
 
 ## License
 
-Released under the MIT License (see `LICENSE`).
+MIT (see [LICENSE](LICENSE)).
