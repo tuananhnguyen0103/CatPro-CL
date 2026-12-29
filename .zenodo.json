@@ -1,9 +1,9 @@
 {
-  "title": "CatPro-CL v2.0.1: code, protocol and results for the IEEE Access resubmission (Access-2026-44737)",
+  "title": "CatPro-CL v2.0.2: code, protocol and results for the IEEE Access article (Access-2026-63863)",
   "upload_type": "software",
-  "version": "v2.0.1-resubmission",
+  "version": "v2.0.2",
   "license": "MIT",
-  "description": "<p>Code, evaluation and selection protocol (three locked versions), cold-item partitions with checksums, and per-run results (1,551 runs) of the paper <em>Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information</em> (T. H. Nguyen, T. A. Nguyen Duc, V.-H. Nguyen; submitted to IEEE Access, manuscript Access-2026-44737).</p><p>Version v2.0.1 adds the results and a self-contained script for the analyses of the last revision round (<code>revision/g3/review_2026-11-29/</code>). Run <code>python tools/verify_release.py</code> to recompute the paper's main comparison from the raw run files (standard library only, no GPU). <code>RELEASE_MANIFEST.md</code> maps every item of the paper's reproducibility statement to its files.</p>",
+  "description": "<p>Code, evaluation and selection protocol (three locked versions), cold-item partitions with checksums, and per-run results (1,591 runs) of the paper <em>Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information</em> (T. H. Nguyen, T. A. Nguyen Duc, V.-H. Nguyen; accepted for publication in IEEE Access, manuscript Access-2026-63863; first submitted as Access-2026-44737).</p><p>Version v2.0.2 adds the result files of one analysis made after acceptance: 40 runs of PSM alone, (&lambda;, &rho;) = (0, 0.50), on the ten partitions, with a script that compares them with S-Cold (<code>revision/postaccept/PA1_psm_only_rho050/</code>). The code and the results of v2.0.1-resubmission, the version that was peer reviewed, are unchanged.</p><p>Version v2.0.1 added the results and a self-contained script for the analyses of the last revision round (<code>revision/g3/review_2026-11-29/</code>). Run <code>python tools/verify_release.py</code> to recompute the paper's main comparison from the raw run files (standard library only, no GPU). <code>RELEASE_MANIFEST.md</code> maps every item of the paper's reproducibility statement to its files.</p>",
   "creators": [
     {
       "name": "Nguyen, Thu Ha",

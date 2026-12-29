@@ -1,5 +1,18 @@
 # Changelog
 
+## v2.0.2 (2026-12-29)
+
+This version adds the result files of one experiment made after the paper was accepted. The code and every result of v2.0.1 are unchanged.
+
+### Added
+- **PSM alone at the final setting** (Section IV-H of the paper): 40 runs of CatPro-CL with (λ, ρ) = (0, 0.50) on the ten partitions of the four datasets, with the code (commit `9345fbf`), model seeds and checkpoint rule of the S-Cold runs. The result files are in `artifacts/results/` and the 40 runs are listed in `revision/runs_manifest.csv` (`exp_code` = `PA1`).
+- **`revision/postaccept/PA1_psm_only_rho050/`**: `compare_pa1.py`, which compares these runs with S-Cold and with the tuned fallback from the released run files, its output `pa1_summary.csv`, and a README.
+
+- `revision/g3/B8R_yoochoose_retrain_rule.md` (commit `a7410df`): the decision rule for retraining Yoochoose 1/64 with training-period labels. It was on the release branch after `v2.0.1-resubmission` and is part of a tagged version for the first time.
+
+### Changed
+- `README.md`, `RELEASE_MANIFEST.md`, `CITATION.cff` and `.zenodo.json` name this version and the accepted manuscript (Access-2026-63863).
+
 ## v2.0.1-resubmission (2026-11-29)
 
 This version makes the analyses of the last revision round checkable from the release; the code and results of v2.0 are unchanged.

@@ -7,9 +7,9 @@
 
 This repository holds the code, evaluation protocol, cold-item partitions and per-run results of the paper:
 
-> T. H. Nguyen, T. A. Nguyen Duc and V.-H. Nguyen, "Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information," submitted to *IEEE Access* (manuscript Access-2026-44737, revised version).
+> T. H. Nguyen, T. A. Nguyen Duc and V.-H. Nguyen, "Category-Prototype Transfer for Simulated Item Cold-Start in Session-Based Recommendation Under Restricted Side Information," accepted for publication in *IEEE Access* (manuscript Access-2026-63863; first submitted as Access-2026-44737).
 
-Release **`v2.0.1-resubmission`** is the exact state used for the revised manuscript. It is archived on Zenodo; the concept DOI [10.5281/zenodo.24646026](https://doi.org/10.5281/zenodo.24646026) resolves to the latest version, and `v2.0-resubmission` is [10.5281/zenodo.24646027](https://doi.org/10.5281/zenodo.24646027). Every number of the main comparison can be recomputed from the files in this repository with one command and no GPU (see [Verify the paper's numbers](#verify-the-papers-numbers)).
+Release **`v2.0.1-resubmission`** is the exact state used for the revised manuscript that was peer reviewed. Release **`v2.0.2`** adds the result files of one analysis made after acceptance (PSM alone at the final setting, Section IV-H; see `revision/postaccept/PA1_psm_only_rho050/`) and changes nothing else in the code or the results. The releases are archived on Zenodo; the concept DOI [10.5281/zenodo.24646026](https://doi.org/10.5281/zenodo.24646026) resolves to the latest version, and `v2.0-resubmission` is [10.5281/zenodo.24646027](https://doi.org/10.5281/zenodo.24646027). Every number of the main comparison can be recomputed from the files in this repository with one command and no GPU (see [Verify the paper's numbers](#verify-the-papers-numbers)).
 
 ## The setting and the method
 
@@ -63,8 +63,9 @@ The script uses the Python standard library only. In about one second it:
 | Evaluation and selection protocol, three locked versions | `revision/protocol.md`, `revision/locked_config.json`, `revision/PROTOCOL_LOCKS.md` |
 | Configuration selection (Supplementary Table S4) and statistics (Table 3, Table S7) | `revision/g3/selection/`, `revision/g3/stats/` |
 | Cold-item lists of the development split and of the ten partitions, with checksums | `artifacts/partitions/`, `revision/g3/partitions/partition_hashes.csv` |
-| One result file or folder per run (1,551 runs) | `artifacts/results/`, indexed by `revision/runs_manifest.csv` |
+| One result file or folder per run (1,551 runs of the revision and 40 post-acceptance runs) | `artifacts/results/`, indexed by `revision/runs_manifest.csv` |
 | Analyses added in the last revision round (cold-first controls, warm-loss decomposition, random-within-category control, Yoochoose labels) | `revision/g3/review_2026-11-29/` |
+| PSM alone at (λ, ρ) = (0, 0.50) on the ten partitions (Section IV-H; post hoc, after acceptance) | `revision/postaccept/PA1_psm_only_rho050/` |
 | Item-by-item map of this release | `RELEASE_MANIFEST.md` |
 
 ## Protocol timeline
@@ -124,7 +125,7 @@ Please cite the paper (reference above) and this software release:
   title     = {{CatPro-CL}: code, protocol and results for "Category-Prototype Transfer for
                Simulated Item Cold-Start in Session-Based Recommendation Under Restricted
                Side Information"},
-  version   = {v2.0.1-resubmission},
+  version   = {v2.0.2},
   year      = {2026},
   publisher = {Zenodo},
   doi       = {10.5281/zenodo.24646026},
